@@ -81,7 +81,7 @@ Hình~\ref{fig:telecom-12router} minh họa cấu trúc mạng lõi 12 router g�
 
 \begin{itemize}
     \item \emph{Về định tuyến trễ cực tiểu:} Thuật toán Dijkstra cùng $A^*$, $A^*$ hai chiều và Bellman--Ford đều chọn chính xác tuyến \texttt{R0 -> R3 -> R10 -> R6 -> R9 -> R11} gồm $5$ bước nhảy với tổng độ trễ $26\text{ ms}$ và thời gian thực thi trung vị $0{,}32\ \mu\text{s}$. Ngược lại, chiến lược ít bước nhảy bằng BFS đi qua tuyến \texttt{R0 -> R2 -> R8 -> R11} tuy chỉ qua $3$ hop nhưng chịu độ trễ lên tới $75\text{ ms}$, cao gấp $2{,}88$ lần so với Dijkstra.
-    \item \emph{Về thông lượng cực đại và nghẽn cổ chai:} Ford--Fulkerson đạt cùng thông lượng cực đại $140\text{ Gbps}$ với Edmonds--Karp và Dinic, nhanh nhất trên quy mô nhỏ với $1{,}20\ \mu\text{s}$. Lát cắt cực tiểu chỉ ra chính xác bốn liên kết bão hòa gồm \texttt{R2->R8} dung lượng $20\text{ Gbps}$, \texttt{R4->R7} dung lượng $40\text{ Gbps}$, \texttt{R5->R8} dung lượng $45\text{ Gbps}$ và \texttt{R6->R9} dung lượng $35\text{ Gbps}$.
+    \item \emph{Về thông lượng cực đại và nghẽn cổ chai:} Ford--Fulkerson đạt cùng thông lượng cực đại $140\text{ Gbps}$ với Edmonds--Karp và Dinic, nhanh nhất trên quy mô nhỏ với $1{,}20\ \mu\text{s}$ sau $8$ lần tăng luồng theo thứ tự danh sách kề chuẩn; trên giao diện mô phỏng ưu tiên nhánh còn dư lớn nhất như Hình~\ref{fig:gui-telecom-maxflow}, thuật toán đạt cùng kết quả $140\text{ Gbps}$ trong $6$ bước. Lát cắt cực tiểu chỉ ra chính xác bốn liên kết bão hòa gồm \texttt{R2->R8} dung lượng $20\text{ Gbps}$, \texttt{R4->R7} dung lượng $40\text{ Gbps}$, \texttt{R5->R8} dung lượng $45\text{ Gbps}$ và \texttt{R6->R9} dung lượng $35\text{ Gbps}$.
     \item \emph{Về sự cố đứt tuyến $N-1$:} Khi ngắt liên kết \texttt{R10 -> R6} trên đường đi ngắn nhất, Dijkstra tái định tuyến trong $0{,}33\ \mu\text{s}$ sang tuyến \texttt{R0 -> R3 -> R6 -> R9 -> R11} với độ trễ $34\text{ ms}$ và thông lượng đạt $130\text{ Gbps}$. Ngược lại, khi ngắt liên kết \texttt{R4 -> R7} thuộc lát cắt cực tiểu, độ trễ định tuyến giữ nguyên $26\text{ ms}$ nhưng thông lượng toàn mạng sụt $28{,}6\%$ xuống còn $100\text{ Gbps}$.
 \end{itemize}
 
@@ -119,20 +119,21 @@ Dinic & 140 Gbps & 140 Gbps & Đạt $100\%$ & 6 & 1,53 \\
 \end{tabularx}
 \end{table}
 
-\begin{figure}[htbp]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{Images/gui_01_telecom_ospf_dijkstra.png}
 \caption{Giao diện chạy Dijkstra định tuyến trễ cực tiểu $26\text{ ms}$ trên mạng lõi 12 router.}
 \label{fig:gui-telecom-dijkstra}
 \end{figure}
 
-\begin{figure}[htbp]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{Images/gui_02_telecom_maxflow_mincut.png}
 \caption{Giao diện chạy Ford--Fulkerson phân tích thông lượng $140\text{ Gbps}$ và 4 liên kết cắt cực tiểu.}
 \label{fig:gui-telecom-maxflow}
 \end{figure}
 
+\FloatBarrier
 \subsubsection{Đánh giá mở rộng quy mô Luồng cực đại trên mạng lõi nhiều tầng}
 Bảng~\ref{tab:maxflow-scale} và Hình~\ref{fig:maxflow-plot} trình bày thời gian thực thi của ba thuật toán luồng cực đại khi tăng số router từ $N = 20$ lên $N = 400$ với dung lượng liên kết từ $10$ đến $100\text{ Gbps}$.
 
@@ -184,6 +185,7 @@ $400 / 1765$ & 1.182 Gbps & 13.111,43 & 1.104 & 2.255,75 & 202 & 344,16 & 202 \\
 
 Trên mạng nhỏ 12 nút, Ford--Fulkerson đạt thời gian nhanh nhất nhờ không tốn chi phí xây đồ thị tầng hoặc hàng đợi BFS. Tuy nhiên khi mở rộng lên $N = 400$ nút với $|f^*| = 1.182\text{ Gbps}$, số đường tăng luồng của Ford--Fulkerson tăng lên $1.104$ lượt, khiến thời gian đạt $13.111{,}43\ \mu\text{s}$. Ở cùng quy mô này, Dinic chỉ mất $344{,}16\ \mu\text{s}$ với $202$ đường tăng luồng qua $7$ pha phân tầng, nhanh hơn Ford--Fulkerson $38{,}1$ lần và nhanh hơn Edmonds--Karp $6{,}55$ lần.
 
+\FloatBarrier
 \subsubsection{So sánh Định tuyến trên Mạng cảm biến không dây WSN và 5G Backhaul}
 Bảng~\ref{tab:wsn-scale} và Hình~\ref{fig:wsn-plot} tổng hợp kết quả đo trung bình trên $20$ cặp nút cự ly xa ở mạng hình học 2D. Tất cả các thuật toán định tuyến có trọng số đều cho cùng chi phí tối ưu tuyệt đối.
 
@@ -241,20 +243,22 @@ Tại quy mô $N \le 150$, tuy Dijkstra mở rộng nhiều đỉnh hơn nhưng 
 \label{fig:gui-astar-dijkstra}
 \end{figure}
 
+\FloatBarrier
 \subsubsection{Kiểm chứng trọng số âm và phát hiện vòng lặp định tuyến}
 Trên mạng truyền dẫn quang $10$ nút có đặt bộ khuếch đại tạo các cạnh độ lợi âm $-3\text{ dB}$, $-4\text{ dB}$ và $-2\text{ dB}$, bộ kiểm tra điều kiện đầu vào của Dijkstra chủ động từ chối cạnh âm để tránh kết quả sai, trong khi đối chứng Bellman--Ford tìm được tuyến tối ưu \texttt{0 -> 1 -> 2 -> 3 -> 4 -> 9} với suy hao ròng $14\text{ dB}$ như minh họa ở Hình~\ref{fig:gui-optical-edfa}. Khi chèn thêm liên kết cấu hình sai \texttt{4 -> 2} trọng số $-5\text{ dB}$, Bellman--Ford phát hiện chính xác chu trình âm \texttt{2 -> 3 -> 4 -> 2} tổng $-2\text{ dB}$.
 
-\begin{figure}[htbp]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{Images/gui_04_optical_edfa_neg.png}
 \caption{Giao diện chạy bài toán tuyến quang có độ lợi khuếch đại âm.}
 \label{fig:gui-optical-edfa}
 \end{figure}
 
+\FloatBarrier
 \subsubsection{Thực nghiệm trên mạng đường phố thực Làng Đại học ĐHQG-HCM}
 Bảng~\ref{tab:osm-bench} tổng hợp kết quả chạy trên hai tập dữ liệu thực địa là mạng $54$ điểm nổi bật và mạng đường phố đầy đủ $13.174$ nút giao thông.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering\scriptsize
 \setlength{\tabcolsep}{3pt}
 \caption{Kết quả kiểm chứng và đo hiệu năng trên mạng Làng Đại học ĐHQG-HCM.}
@@ -274,20 +278,21 @@ $13.174$V / $26.019$E & Thời gian đi & $0$ & 232,1 / 5.091,9 & 218,9 / 3.511,
 
 Trên tuyến mẫu thực tế từ Phúc Đạt Tower đến Trường ĐH Công nghệ Thông tin, quãng đường tối ưu đo được dài $5.215{,}9\text{ m}$ tương ứng $629{,}4\text{ s}$ đi qua $169$ nút đường phố. Ở quy mô $54$ nút, Dijkstra vẫn đạt tốc độ cao nhất từ $0{,}96$ đến $1{,}46\ \mu\text{s}$; khi sang bản đồ đầy đủ $13.174$ nút, $A^*$ hai chiều giảm $67{,}1\%$ số đỉnh mở rộng và rút thời gian xuống còn $153{,}6\ \mu\text{s}$. Hình~\ref{fig:gui-osm-map} hiển thị kết quả định tuyến thực địa trực tiếp trên thẻ Bản đồ thực tế của ứng dụng.
 
-\begin{figure}[htbp]
+\begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{Images/gui_05_osm_real_map.png}
 \caption{Giao diện định tuyến thực tế trên mạng đường phố Làng Đại học ĐHQG-HCM.}
 \label{fig:gui-osm-map}
 \end{figure}
 
-\subsubsection{Bảng khuyến nghị lựa chọn thuật toán cho kỹ sư Kỹ thuật -- Viễn thông}
+\FloatBarrier
+\subsubsection{Bảng khuyến nghị lựa chọn thuật toán}
 Từ toàn bộ kết quả thực nghiệm trên, Bảng~\ref{tab:decision-matrix} đúc kết hướng dẫn lựa chọn thuật toán phù hợp theo từng bài toán kỹ thuật.
 
-\begin{table}[htbp]
+\begin{table}[!htbp]
 \centering\footnotesize
 \setlength{\tabcolsep}{4pt}
-\caption{Bảng khuyến nghị lựa chọn thuật toán trong kỹ thuật Điện tử -- Viễn thông và định tuyến.}
+\caption{Khuyến nghị lựa chọn thuật toán trong kỹ thuật Điện tử -- Viễn thông và định tuyến.}
 \label{tab:decision-matrix}
 \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{4.3cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}X}
 \toprule

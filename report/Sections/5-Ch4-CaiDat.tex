@@ -16,7 +16,7 @@ Bảng~\ref{tab:main-funcs} tổng hợp chức năng và độ phức tạp c�
 \setlength{\tabcolsep}{4pt}
 \caption{Đặc tả các cấu trúc và hàm lõi của thuật toán Dijkstra và Ford--Fulkerson.}
 \label{tab:main-funcs}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{4.0cm} >{\raggedright\arraybackslash}p{2.7cm} >{\raggedright\arraybackslash}X}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{4.45cm} >{\raggedright\arraybackslash}p{2.65cm} >{\raggedright\arraybackslash}X}
 \toprule
 \textbf{Tên hàm / Cấu trúc} & \textbf{Tệp (\texttt{nav-core/src/})} & \textbf{Chức năng và độ phức tạp} \\
 \midrule
@@ -299,7 +299,8 @@ pub fn mf_ford_fulkerson(
         for i in 0..adj[u].len() {
             let arc = adj[u][i];
             if arc.cap > 0 && visited[arc.to] != epoch {
-                let tr = dfs_augment(arc.to, t, pushed.min(arc.cap), adj, visited, epoch);
+                let b = pushed.min(arc.cap);
+                let tr = dfs_augment(arc.to, t, b, adj, visited, epoch);
                 if tr > 0 {
                     adj[u][i].cap -= tr;
                     let rev = adj[u][i].rev;
@@ -319,7 +320,8 @@ pub fn mf_ford_fulkerson(
             visited.fill(0);
             epoch = 1;
         }
-        let pushed = dfs_augment(s, t, i64::MAX, &mut net.adj, &mut visited, epoch);
+        let pushed =
+            dfs_augment(s, t, i64::MAX, &mut net.adj, &mut visited, epoch);
         if pushed == 0 { break; }
         total_flow = total_flow.saturating_add(pushed);
         augmentations += 1;

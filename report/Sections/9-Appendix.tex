@@ -44,8 +44,10 @@ Người dùng trên Windows có thể chạy theo một trong hai cách sau:
     \item Cài đặt bộ biên dịch Rust cho Windows và môi trường MSYS2.
     \item Mở terminal MSYS2 UCRT64 và cài các gói GTK4 cho Python:
 \begin{verbatim}
-pacman -S --needed mingw-w64-ucrt-x86_64-gtk4 mingw-w64-ucrt-x86_64-libadwaita \
-  mingw-w64-ucrt-x86_64-python-gobject mingw-w64-ucrt-x86_64-python-cairo
+pacman -S --needed mingw-w64-ucrt-x86_64-gtk4 \
+  mingw-w64-ucrt-x86_64-libadwaita \
+  mingw-w64-ucrt-x86_64-python-gobject \
+  mingw-w64-ucrt-x86_64-python-cairo
 \end{verbatim}
     \item Mở PowerShell tại thư mục mã nguồn và chạy \texttt{.\textbackslash run\_windows\_demo.ps1} để tự động biên dịch \texttt{nav\_ffi.dll} và khởi chạy giao diện.
 \end{enumerate}
