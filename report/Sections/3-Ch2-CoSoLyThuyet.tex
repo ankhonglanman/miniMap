@@ -98,7 +98,7 @@ Phương pháp Ford--Fulkerson công bố năm 1956 \cite{ford1956} khởi tạo
     \item Xác định nút thắt $b = \min_{(u,v)\in p} c_f(u,v) > 0$, cộng $|f| \leftarrow |f| + b$, đồng thời trừ $c_f(u, v)$ đi $b$ và cộng $c_f(v, u)$ thêm $b$ dọc theo $p$.
     \item Sau khi kết thúc, duyệt BFS trên $G_f$ từ $s$ qua các cung $c_f > 0$ để thu tập đỉnh $S^*$ và trích xuất lát cắt cực tiểu thỏa mãn $|f| = c(S^*, T^*)$.
 \end{enumerate}
-Với dung lượng nguyên, mỗi lượt tăng ít nhất $1$ đơn vị nên độ phức tạp xấu nhất là $O(E \cdot |f^*|)$. Ưu điểm của Ford--Fulkerson là cấu trúc trực quan, dễ cài đặt, nhưng tốc độ có thể chậm đi nếu $|f^*|$ lớn và DFS chọn các đường tăng luồng dài qua nhiều cạnh dung lượng nhỏ.
+Với dung lượng nguyên, mỗi lượt tăng ít nhất $1$ đơn vị nên độ phức tạp xấu nhất là $O(E \cdot |f^*|)$. Ưu điểm của Ford--Fulkerson là cấu trúc đơn giản, dễ cài đặt, nhưng tốc độ có thể chậm đi nếu $|f^*|$ lớn và DFS chọn các đường tăng luồng dài qua nhiều cạnh dung lượng nhỏ.
 
 \subsubsection{Các thuật toán đối chứng}
 Bảng~\ref{tab:algo-comparison} đối chiếu hai giải thuật trọng tâm với sáu biến thể phổ biến dùng làm mốc so sánh ở Chương~5: $A^*$ \cite{hart1968} và $A^*$ hai chiều \cite{goldberg2005} dẫn hướng bằng hàm ước lượng khoảng cách nhất quán; Bellman--Ford \cite{bellman1958} xử lý cạnh âm và phát hiện chu trình âm; BFS \cite{clrs} tìm đường ít bước nhảy; Edmonds--Karp \cite{edmonds1972} dùng BFS chọn đường tăng luồng ít cạnh nhất; và Dinic \cite{dinic1970} dùng đồ thị tầng kết hợp tối ưu con trỏ duyệt hiện hành.

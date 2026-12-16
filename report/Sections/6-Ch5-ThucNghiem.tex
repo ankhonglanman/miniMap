@@ -122,14 +122,14 @@ Dinic & 140 Gbps & 140 Gbps & Đạt $100\%$ & 6 & 1,53 \\
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{Images/gui_01_telecom_ospf_dijkstra.png}
-\caption{Giao diện trực quan chạy Dijkstra định tuyến trễ cực tiểu $26\text{ ms}$ trên mạng lõi 12 router.}
+\caption{Giao diện chạy Dijkstra định tuyến trễ cực tiểu $26\text{ ms}$ trên mạng lõi 12 router.}
 \label{fig:gui-telecom-dijkstra}
 \end{figure}
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{Images/gui_02_telecom_maxflow_mincut.png}
-\caption{Giao diện trực quan chạy Ford--Fulkerson phân tích thông lượng $140\text{ Gbps}$ và 4 liên kết cắt cực tiểu.}
+\caption{Giao diện chạy Ford--Fulkerson phân tích thông lượng $140\text{ Gbps}$ và 4 liên kết cắt cực tiểu.}
 \label{fig:gui-telecom-maxflow}
 \end{figure}
 
@@ -232,12 +232,12 @@ $1.000 / 4.886$ & 161,74 / 997,4 & 111,50 / 386,6 & 99,52 / 281,6 & 487,30 $\mu\
 \label{fig:wsn-plot}
 \end{figure}
 
-Tại quy mô $N \le 150$, tuy Dijkstra mở rộng nhiều đỉnh hơn nhưng nhờ không tốn chi phí tính hàm ước lượng khoảng cách trên mỗi cạnh nên tốc độ vẫn nhanh hơn $A^*$. Từ $N \ge 400$ trở lên, chi phí thăm dò đẳng hướng tăng nhanh khiến Dijkstra chạm ngưỡng $997{,}4$ nút mở rộng và $161{,}74\ \mu\text{s}$ ở $N = 1.000$, trong khi $A^*$ hai chiều chỉ mở rộng $281{,}6$ nút và mất $99{,}52\ \mu\text{s}$, còn Bellman--Ford chậm hơn rõ rệt ở mức $487{,}30\ \mu\text{s}$. Hình~\ref{fig:gui-astar-dijkstra} minh họa trực quan cơ chế cắt tỉa nhánh bẫy của $A^*$ so với Dijkstra trên ứng dụng.
+Tại quy mô $N \le 150$, tuy Dijkstra mở rộng nhiều đỉnh hơn nhưng nhờ không tốn chi phí tính hàm ước lượng khoảng cách trên mỗi cạnh nên tốc độ vẫn nhanh hơn $A^*$. Từ $N \ge 400$ trở lên, chi phí thăm dò đẳng hướng tăng nhanh khiến Dijkstra chạm ngưỡng $997{,}4$ nút mở rộng và $161{,}74\ \mu\text{s}$ ở $N = 1.000$, trong khi $A^*$ hai chiều chỉ mở rộng $281{,}6$ nút và mất $99{,}52\ \mu\text{s}$, còn Bellman--Ford chậm hơn rõ rệt ở mức $487{,}30\ \mu\text{s}$. Hình~\ref{fig:gui-astar-dijkstra} minh họa cơ chế cắt tỉa nhánh bẫy của $A^*$ so với Dijkstra trên ứng dụng.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{Images/gui_03_astar_vs_dijkstra.png}
-\caption{Trực quan hóa đối chiếu số nút mở rộng giữa $A^*$ và Dijkstra.}
+\caption{Giao diện đối chiếu số nút mở rộng giữa $A^*$ và Dijkstra.}
 \label{fig:gui-astar-dijkstra}
 \end{figure}
 
@@ -247,7 +247,7 @@ Trên mạng truyền dẫn quang $10$ nút có đặt bộ khuếch đại tạ
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{Images/gui_04_optical_edfa_neg.png}
-\caption{Trực quan hóa bài toán tuyến quang có độ lợi khuếch đại âm.}
+\caption{Giao diện chạy bài toán tuyến quang có độ lợi khuếch đại âm.}
 \label{fig:gui-optical-edfa}
 \end{figure}
 
@@ -277,7 +277,7 @@ Trên tuyến mẫu thực tế từ Phúc Đạt Tower đến Trường ĐH Cô
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{Images/gui_05_osm_real_map.png}
-\caption{Giao diện trực quan hóa định tuyến thực tế trên mạng đường phố Làng Đại học ĐHQG-HCM.}
+\caption{Giao diện định tuyến thực tế trên mạng đường phố Làng Đại học ĐHQG-HCM.}
 \label{fig:gui-osm-map}
 \end{figure}
 
@@ -297,7 +297,7 @@ Mạng IP/OSPF lõi quy mô vừa $N \le 150$, không tọa độ địa lý, tr
 Mạng WSN, 5G Backhaul hoặc bản đồ lớn $N \ge 400$ có tọa độ địa lý & $A^*$ hoặc $A^*$ hai chiều & Giảm $59\%$--$67\%$ số đỉnh mở rộng, giữ tốc độ $153{,}6\ \mu\text{s}$ trên $13.174$ nút. \\
 Tuyến quang có độ lợi âm hoặc cần phát hiện vòng lặp định tuyến & Bellman--Ford & Xử lý an toàn cạnh âm và phát hiện chu trình âm mà Dijkstra phải từ chối. \\
 Đếm chặng tối giản không phân biệt băng thông hay độ trễ & BFS & Chi phí $O(V+E)$ thấp, nhưng độ trễ tuyến có thể cao hơn Dijkstra tới $2{,}88$ lần. \\
-Mạng dung lượng nhỏ cần trực quan hóa luồng và lát cắt nghẽn cổ chai & Ford--Fulkerson & Cấu trúc đơn giản, nhanh nhất trên mạng nhỏ $1{,}20\ \mu\text{s}$ ở $12$ router. \\
+Mạng dung lượng nhỏ cần mô phỏng luồng và lát cắt nghẽn cổ chai & Ford--Fulkerson & Cấu trúc đơn giản, nhanh nhất trên mạng nhỏ $1{,}20\ \mu\text{s}$ ở $12$ router. \\
 Quy hoạch mạng lõi MPLS-TE/WDM lớn $N \ge 60$ hoặc băng thông rộng & Dinic hoặc Edmonds--Karp & Nhanh hơn Ford--Fulkerson tới $38{,}1$ lần ở $N = 400$, tránh phụ thuộc $|f^*|$. \\
 \bottomrule
 \end{tabularx}
