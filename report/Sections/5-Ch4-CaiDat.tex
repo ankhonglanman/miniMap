@@ -408,14 +408,3 @@ pub fn mf_ford_fulkerson(
     Ok(net.finalize(graph, s, t, total_flow, augmentations, augmentations))
 }
 \end{lstlisting}
-
-\subsection{Xử lý lỗi và các trường hợp đặc biệt}
-Để tránh sai sót hoặc treo hệ thống khi đưa vào vận hành thực tế, cả hai giải thuật đều xử lý tường minh sáu tình huống biên sau:
-\begin{enumerate}
-    \item \textbf{Đỉnh nguồn trùng đích ($s = t$) hoặc vượt biên chỉ mục:} Đối với Dijkstra, $s = t$ trả về kết quả hợp lệ ngay với chi phí $0$ và $0$ bước nhảy; nếu chỉ mục vượt ngoài $|V|-1$, hệ thống trả về \texttt{None} hoặc lỗi biên. Đối với Ford--Fulkerson, $s = t$ là vô nghĩa về mặt lát cắt nên bị từ chối với thông báo lỗi rõ ràng.
-    \item \textbf{Đồ thị không liên thông (đích $t$ không tới được từ $s$):} Dijkstra trả về \texttt{reachable = false}, còn Ford--Fulkerson kết thúc an toàn với $\text{max\_flow} = 0$, $S^* = \{v : s \leadsto v\}$ và $\text{min\_cut\_capacity} = 0$.
-    \item \textbf{Cạnh có trọng số âm hoặc dung lượng âm:} Nếu đồ thị chứa cạnh có $w < 0$, Dijkstra phát hiện qua \texttt{has\_negative\_weight()} và từ chối chạy ngay để không trả về đường đi sai; tương tự, mạng luồng từ chối mọi cạnh có $c < 0$.
-    \item \textbf{Khuyên tự lặp (\textit{self-loop}) và đa cạnh song song:} Mạng thặng dư bỏ qua khuyên $(u, u)$ mà không làm sai lệch bậc cắt; với nhiều cạnh song song đi cùng giữa $(u, v)$, hệ thống bảo toàn từng cặp cung độc lập trong danh sách kề để cộng dồn đúng tổng băng thông.
-    \item \textbf{Liên kết vô hướng (hai chiều) trong bài toán Luồng cực đại:} Khi $G$ chứa cạnh vô hướng dung lượng $c$, mạng thặng dư khởi tạo $c_f(u, v) = c_f(v, u) = c$. Trong \texttt{finalize()}, lưu lượng ròng qua cạnh vô hướng được tính chuẩn xác theo công thức $f = (c_f^{\text{ngược}} - c_f^{\text{xuôi}}) / 2$, luôn bảo toàn $0 \le |f| \le c$ dù dòng chảy thực tế đổi chiều trong quá trình tăng luồng.
-    \item \textbf{Tràn số học và tràn bộ đếm \texttt{epoch}:} Phép cộng khoảng cách và luồng dùng \texttt{saturating\_add} thay cho phép cộng thô để loại trừ tràn số nguyên có dấu/không dấu khi gặp đồ thị lớn; riêng bộ đếm \texttt{epoch} tự động xóa mảng khi tiến sát ngưỡng \texttt{u32::MAX - 1}.
-\end{enumerate}
