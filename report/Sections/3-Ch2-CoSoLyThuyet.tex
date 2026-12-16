@@ -40,7 +40,7 @@ d(s, v) \le d(s, u) + w(u, v).
 \end{equation}
 
 \subsubsection{Bài toán luồng cực đại và Định lý Max-Flow Min-Cut}
-Cho mạng có hướng $G = (V, E, c)$ với dung lượng $c(u, v) \ge 0$, nguồn phát $s$ và đích thu $t$ ($s \neq t$). Một hàm luồng $f: V \times V \to \mathbb{R}$ là hợp lệ nếu thỏa mãn đồng thời ba tiên đề \cite{clrs}:
+Cho mạng có hướng $G = (V, E, c)$ với dung lượng $c(u, v) \ge 0$, nguồn phát $s$ và đích thu $t$ ($s \neq t$). Một hàm luồng $f: V \times V \to \mathbb{R}$ là hợp lệ nếu thỏa mãn đồng thời ba tiên đề \cite{clrs, ahuja1993}:
 \begin{enumerate}
     \item \textbf{Ràng buộc dung lượng}: $0 \le f(u, v) \le c(u, v)$ với mọi $(u, v) \in E$.
     \item \textbf{Bảo toàn luồng tại nút trung gian}: với mọi $u \in V \setminus \{s, t\}$, tổng luồng đi vào bằng tổng luồng đi ra:
@@ -75,7 +75,7 @@ Một \textbf{lát cắt $s$--$t$} là phân hoạch $(S, T)$ của tập đỉn
 Trong kỹ thuật, lát cắt cực tiểu $(S^*, T^*)$ chỉ ra chính xác tập các liên kết bão hòa ($f = c$) đang giới hạn toàn bộ thông lượng của hệ thống.
 
 \subsection{Ứng dụng thực tế trong Kỹ thuật và Điện tử -- Viễn thông}
-Hai bài toán tối ưu trên đồ thị xuất hiện trực tiếp trong nhiều lớp hạ tầng của ngành Điện tử -- Viễn thông và kỹ thuật hệ thống:
+Hai bài toán tối ưu trên đồ thị xuất hiện trực tiếp trong nhiều lớp hạ tầng của ngành Điện tử -- Viễn thông và kiến trúc mạng truyền tải hiện đại \cite{medhi2017}:
 \begin{itemize}
     \item \textbf{Định tuyến mạng IP / OSPF và IS-IS \cite{rfc2328}:} Mỗi bộ định tuyến duy trì cơ sở dữ liệu trạng thái liên kết (\textit{Link-State Database}) dưới dạng đồ thị có trọng số tỷ lệ nghịch với băng thông tham chiếu hoặc tỷ lệ thuận với độ trễ truyền dẫn ($\text{ms}$). Giao thức OSPF chạy thuật toán \textbf{Dijkstra} (\textit{Shortest Path First -- SPF}) để tính bảng định tuyến hội tụ nhanh và tránh vòng lặp. Ngược lại, các giao thức đếm chặng đơn thuần như RIP (tương ứng BFS) dễ dẫn lưu lượng qua tuyến ít bước nhảy nhưng băng thông thấp hoặc trễ cao.
     \item \textbf{Kỹ thuật lưu lượng MPLS-TE và mạng quang WDM \cite{rfc3209}:} Khi quy hoạch dung lượng đường trục lõi hoặc đánh giá khả năng phục hồi khi đứt tuyến cáp quang ($N-1$ \textit{Link Failure}), kỹ sư mạng mô hình hóa hệ thống thành mạng dung lượng $c(u,v)$ (đơn vị $\text{Gbps}$ hoặc số bước sóng). Bài toán \textbf{Luồng cực đại} xác định thông lượng đỉnh có thể truyền giữa hai trung tâm dữ liệu, còn \textbf{Lát cắt cực tiểu} định vị ngay các tuyến liên kết nghẽn cổ chai cần ưu tiên nâng cấp phần cứng thu phát.
@@ -105,7 +105,7 @@ Phương pháp Ford--Fulkerson (1956) \cite{ford1956} tính luồng cực đại
 \end{enumerate}
 Với dung lượng nguyên, mỗi bước tăng ít nhất $1$ đơn vị luồng nên số lần lặp tối đa là $|f^*|$, cho độ phức tạp xấu nhất $O(E \cdot |f^*|)$. Đây là thuật toán nền tảng dễ cài đặt và giải thích trực quan khái niệm cạnh ngược thặng dư, nhưng thời gian chạy phụ thuộc vào giá trị số của dung lượng nếu DFS chọn đường tăng luồng bất lợi.
 
-\subsubsection{Định vị các thuật toán đối chứng trong thực nghiệm}
+\subsubsection{Các thuật toán đối chứng}
 Để làm rõ bối cảnh ra quyết định ở Chương~5, Bảng~\ref{tab:algo-comparison} đối chiếu đặc trưng độ phức tạp của hai giải thuật chính (\textbf{Dijkstra} và \textbf{Ford--Fulkerson}) cùng các biến thể tiêu chuẩn trong lý thuyết đồ thị:
 \begin{itemize}
     \item \textbf{$A^*$ \cite{hart1968} và $A^*$ hai chiều \cite{goldberg2005}:} Mở rộng trực tiếp từ Dijkstra bằng hàm ước lượng khoảng cách $h(v)$ thỏa mãn điều kiện nhất quán $h(u) \le w(u, v) + h(v)$ nhằm thu hẹp không gian tìm kiếm khi nút có tọa độ hình học.
