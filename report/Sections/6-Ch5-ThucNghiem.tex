@@ -5,13 +5,43 @@ Toàn bộ thực nghiệm được thực thi ở chế độ tối ưu phát h
 
 Bốn bộ dữ liệu thực nghiệm đại diện cho các bài toán kỹ thuật trọng điểm gồm:
 \begin{enumerate}
+    \item \emph{Mạng đường phố thực địa Làng Đại học ĐHQG-HCM:} Gồm mạng rút gọn $54$ địa điểm nổi bật với $378$ cạnh và mạng đường phố OpenStreetMap đầy đủ với $13.174$ nút giao thông và $26.019$ đoạn đường, kiểm chứng toàn bộ $2.862$ cặp điểm.
     \item \emph{Mạng lõi IP/OSPF và kỹ thuật lưu lượng MPLS-TE:} Gồm mạng lõi 12 router phân cấp, kịch bản giả lập sự cố đứt tuyến cáp $N-1$, và chuỗi mạng lõi nhiều tầng mở rộng từ $N = 20$ đến $N = 400$ router.
     \item \emph{Mạng cảm biến không dây WSN và 5G Backhaul 2D:} Các đồ thị hình học trên vùng $10\text{ km} \times 10\text{ km}$ với quy mô $N \in \{50, 150, 400, 1000\}$ trạm, mỗi quy mô lấy trung bình trên $20$ cặp nguồn -- đích cự ly xa.
     \item \emph{Tuyến truyền dẫn quang có bộ khuếch đại và vòng lặp định tuyến:} Mạng $10$ nút có độ lợi âm theo $\text{dB}$ và kịch bản cấu hình sai tạo chu trình âm.
-    \item \emph{Mạng đường phố thực địa Làng Đại học ĐHQG-HCM:} Gồm mạng rút gọn $54$ địa điểm nổi bật với $378$ cạnh và mạng đường phố OpenStreetMap đầy đủ với $13.174$ nút giao thông và $26.019$ đoạn đường, kiểm chứng toàn bộ $2.862$ cặp điểm.
 \end{enumerate}
 
 \subsection{Kết quả chạy chương trình, Demo và So sánh hiệu năng}
+
+\subsubsection{Thực nghiệm trên mạng đường phố thực Làng Đại học ĐHQG-HCM}
+Bảng~\ref{tab:osm-bench} tổng hợp kết quả chạy trên hai tập dữ liệu thực địa là mạng $54$ điểm nổi bật và mạng đường phố đầy đủ $13.174$ nút giao thông.
+
+\begin{table}[htbp]
+\centering\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Kết quả kiểm chứng và đo hiệu năng trên mạng Làng Đại học ĐHQG-HCM.}
+\label{tab:osm-bench}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.4cm} >{\raggedright\arraybackslash}X c c c c}
+\toprule
+\textbf{Tập dữ liệu} & \textbf{Trọng số trên 2.862 cặp} & \textbf{Sai khác} & \textbf{Dijkstra ($\mu\text{s}$/nút)} & \textbf{$A^*$ ($\mu\text{s}$/nút)} & \textbf{Bi-$A^*$ ($\mu\text{s}$/nút)} \\
+\midrule
+Mạng 54 POI & Khoảng cách & $0$ & 1,46 / 28,0 & 2,47 / 19,5 & 3,58 / 17,2 \\
+$54$ V / $378$ E & Thời gian đi & $0$ & 0,96 / 28,0 & 1,89 / 23,1 & 2,77 / 18,3 \\
+\midrule
+Đường phố OSM & Khoảng cách & $0$ & 237,5 / 5.248,6 & 157,0 / 2.149,5 & 153,6 / 1.729,2 \\
+$13.174$V / $26.019$E & Thời gian đi & $0$ & 232,1 / 5.091,9 & 218,9 / 3.511,7 & 189,1 / 2.022,8 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Trên tuyến mẫu thực tế từ Phúc Đạt Tower đến Trường ĐH Công nghệ Thông tin, quãng đường tối ưu đo được dài $5.215{,}9\text{ m}$ tương ứng $629{,}4\text{ s}$ đi qua $169$ nút đường phố. Ở quy mô $54$ nút, Dijkstra đạt tốc độ cao nhất từ $0{,}96$ đến $1{,}46\ \mu\text{s}$; khi sang bản đồ đầy đủ $13.174$ nút, $A^*$ hai chiều giảm $67{,}1\%$ số đỉnh mở rộng và rút thời gian xuống còn $153{,}6\ \mu\text{s}$. Hình~\ref{fig:gui-osm-map} hiển thị kết quả định tuyến thực địa trực tiếp trên thẻ Bản đồ thực tế của ứng dụng.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{Images/gui_05_osm_real_map.png}
+\caption{Giao diện định tuyến thực tế trên mạng đường phố Làng Đại học ĐHQG-HCM.}
+\label{fig:gui-osm-map}
+\end{figure}
 
 \subsubsection{Demo mạng lõi IP/OSPF và MPLS-TE trên 12 router}
 Hình~\ref{fig:telecom-12router} minh họa cấu trúc mạng lõi 12 router gồm tầng nhập \texttt{R0}, tầng tổng hợp \texttt{R1--R3}, nút vượt quang \texttt{R10}, tầng lõi \texttt{R4--R6}, tầng phân phối \texttt{R7--R9} và tầng xuất \texttt{R11}. Kết quả thực nghiệm khi định tuyến và tính thông lượng từ \texttt{R0} tới \texttt{R11} được tổng hợp tại Bảng~\ref{tab:suite1a-sp} và Bảng~\ref{tab:suite1a-mf}.
@@ -251,37 +281,7 @@ Trên mạng truyền dẫn quang $10$ nút có đặt bộ khuếch đại tạ
 \label{fig:gui-optical-edfa}
 \end{figure}
 
-\subsubsection{Thực nghiệm trên mạng đường phố thực Làng Đại học ĐHQG-HCM}
-Bảng~\ref{tab:osm-bench} tổng hợp kết quả chạy trên hai tập dữ liệu thực địa là mạng $54$ điểm nổi bật và mạng đường phố đầy đủ $13.174$ nút giao thông.
-
-\begin{table}[htbp]
-\centering\scriptsize
-\setlength{\tabcolsep}{3pt}
-\caption{Kết quả kiểm chứng và đo hiệu năng trên mạng Làng Đại học ĐHQG-HCM.}
-\label{tab:osm-bench}
-\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.4cm} >{\raggedright\arraybackslash}X c c c c}
-\toprule
-\textbf{Tập dữ liệu} & \textbf{Trọng số trên 2.862 cặp} & \textbf{Sai khác} & \textbf{Dijkstra ($\mu\text{s}$/nút)} & \textbf{$A^*$ ($\mu\text{s}$/nút)} & \textbf{Bi-$A^*$ ($\mu\text{s}$/nút)} \\
-\midrule
-Mạng 54 POI & Khoảng cách & $0$ & 1,46 / 28,0 & 2,47 / 19,5 & 3,58 / 17,2 \\
-$54$ V / $378$ E & Thời gian đi & $0$ & 0,96 / 28,0 & 1,89 / 23,1 & 2,77 / 18,3 \\
-\midrule
-Đường phố OSM & Khoảng cách & $0$ & 237,5 / 5.248,6 & 157,0 / 2.149,5 & 153,6 / 1.729,2 \\
-$13.174$V / $26.019$E & Thời gian đi & $0$ & 232,1 / 5.091,9 & 218,9 / 3.511,7 & 189,1 / 2.022,8 \\
-\bottomrule
-\end{tabularx}
-\end{table}
-
-Trên tuyến mẫu thực tế từ Phúc Đạt Tower đến Trường ĐH Công nghệ Thông tin, quãng đường tối ưu đo được dài $5.215{,}9\text{ m}$ tương ứng $629{,}4\text{ s}$ đi qua $169$ nút đường phố. Ở quy mô $54$ nút, Dijkstra vẫn đạt tốc độ cao nhất từ $0{,}96$ đến $1{,}46\ \mu\text{s}$; khi sang bản đồ đầy đủ $13.174$ nút, $A^*$ hai chiều giảm $67{,}1\%$ số đỉnh mở rộng và rút thời gian xuống còn $153{,}6\ \mu\text{s}$. Hình~\ref{fig:gui-osm-map} hiển thị kết quả định tuyến thực địa trực tiếp trên thẻ Bản đồ thực tế của ứng dụng.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.95\linewidth]{Images/gui_05_osm_real_map.png}
-\caption{Giao diện định tuyến thực tế trên mạng đường phố Làng Đại học ĐHQG-HCM.}
-\label{fig:gui-osm-map}
-\end{figure}
-
-\subsubsection{Bảng khuyến nghị lựa chọn thuật toán cho kỹ sư Kỹ thuật -- Viễn thông}
+\subsubsection{Bảng khuyến nghị lựa chọn thuật toán}
 Từ toàn bộ kết quả thực nghiệm trên, Bảng~\ref{tab:decision-matrix} đúc kết hướng dẫn lựa chọn thuật toán phù hợp theo từng bài toán kỹ thuật.
 
 \begin{table}[htbp]
