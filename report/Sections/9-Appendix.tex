@@ -1,7 +1,7 @@
 \clearpage
 \phantomsection
-\addcontentsline{toc}{section}{Phụ lục}
-\section*{Phụ lục A: Kho mã nguồn dự án}
+\addcontentsline{toc}{section}{Phụ lục A: Kho mã nguồn GitHub}
+\section*{Phụ lục A: Kho mã nguồn GitHub}
 
 Toàn bộ mã nguồn hoàn chỉnh của dự án gồm lõi thuật toán \texttt{nav-core} bằng Rust, bộ thực nghiệm đối chứng \texttt{nav-bench}, dữ liệu đồ thị Làng Đại học ĐHQG-HCM, ứng dụng mô phỏng tương tác và mã nguồn báo cáo \LaTeX\ được lưu trữ công khai tại:
 
@@ -9,10 +9,14 @@ Toàn bộ mã nguồn hoàn chỉnh của dự án gồm lõi thuật toán \te
 \large \url{https://github.com/ankhonglanman/miniMap}
 \end{center}
 
-\section*{Phụ lục B: Hướng dẫn cài đặt và chạy ứng dụng trên Linux và Windows}
+\phantomsection
+\addcontentsline{toc}{section}{Phụ lục B: Hướng dẫn chạy và tái hiện thực nghiệm}
+\section*{Phụ lục B: Hướng dẫn chạy và tái hiện thực nghiệm}
 
 Ứng dụng hỗ trợ song song hai chế độ trong cùng một cửa sổ: thẻ Bản đồ thực tế trên mạng đường phố Làng Đại học $13.174$ nút và thẻ Tự dựng đồ thị cho phép tự thêm đỉnh, gán trọng số hoặc chọn các mẫu Viễn thông dựng sẵn để quan sát từng bước chạy của thuật toán.
 
+\phantomsection
+\addcontentsline{toc}{subsection}{B.1. Chạy trên Linux}
 \subsection*{B.1. Chạy trên Linux}
 Trên Ubuntu hoặc Debian, mở terminal và cài đặt bộ công cụ biên dịch Rust cùng thư viện đồ họa GTK4 và Cairo:
 \begin{verbatim}
@@ -24,6 +28,8 @@ cd miniMap
 \end{verbatim}
 Kịch bản \texttt{run\_linux\_demo.sh} tự động biên dịch thư viện lõi ở chế độ tối ưu nếu chưa tồn tại và mở trực tiếp giao diện ứng dụng.
 
+\phantomsection
+\addcontentsline{toc}{subsection}{B.2. Chạy trên Windows 10 và Windows 11}
 \subsection*{B.2. Chạy trên Windows 10 và Windows 11}
 Người dùng trên Windows có thể chạy theo một trong hai cách sau:
 
@@ -44,6 +50,8 @@ pacman -S --needed mingw-w64-ucrt-x86_64-gtk4 mingw-w64-ucrt-x86_64-libadwaita \
     \item Mở PowerShell tại thư mục mã nguồn và chạy \texttt{.\textbackslash run\_windows\_demo.ps1} để tự động biên dịch \texttt{nav\_ffi.dll} và khởi chạy giao diện.
 \end{enumerate}
 
+\phantomsection
+\addcontentsline{toc}{subsection}{B.3. Chạy lại bộ kiểm chứng và thực nghiệm}
 \subsection*{B.3. Chạy lại bộ kiểm chứng và thực nghiệm}
 Để tái lập toàn bộ số liệu thực nghiệm trong Chương 5 trên cả Linux và Windows:
 \begin{verbatim}
