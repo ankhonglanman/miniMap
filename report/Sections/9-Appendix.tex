@@ -1,10 +1,55 @@
 \clearpage
 \phantomsection
-\addcontentsline{toc}{section}{Phụ lục: Kho mã nguồn dự án}
-\section*{Phụ lục: Kho mã nguồn dự án}
+\addcontentsline{toc}{section}{Phụ lục}
+\section*{Phụ lục A: Kho mã nguồn dự án}
 
-Toàn bộ mã nguồn hoàn chỉnh của dự án gồm lõi thuật toán \texttt{nav-core} bằng Rust, bộ thực nghiệm đối chứng \texttt{nav-bench}, dữ liệu đồ thị Làng Đại học ĐHQG-HCM và mã nguồn báo cáo \LaTeX\ được lưu trữ công khai tại:
+Toàn bộ mã nguồn hoàn chỉnh của dự án gồm lõi thuật toán \texttt{nav-core} bằng Rust, bộ thực nghiệm đối chứng \texttt{nav-bench}, dữ liệu đồ thị Làng Đại học ĐHQG-HCM, ứng dụng trực quan hóa tương tác và mã nguồn báo cáo \LaTeX\ được lưu trữ công khai tại:
 
 \begin{center}
 \large \url{https://github.com/ankhonglanman/miniMap}
 \end{center}
+
+\section*{Phụ lục B: Hướng dẫn cài đặt và chạy ứng dụng trực quan trên Linux và Windows}
+
+Ứng dụng trực quan hóa hỗ trợ song song hai chế độ trong cùng một cửa sổ: thẻ Bản đồ thực tế trên mạng đường phố Làng Đại học $13.174$ nút và thẻ Tự dựng đồ thị cho phép tự thêm đỉnh, gán trọng số hoặc chọn các mẫu Viễn thông dựng sẵn để quan sát từng bước chạy của thuật toán.
+
+\subsection*{B.1. Chạy trên Linux}
+Trên Ubuntu hoặc Debian, mở terminal và cài đặt bộ công cụ biên dịch Rust cùng thư viện đồ họa GTK4 và Cairo:
+\begin{verbatim}
+sudo apt update
+sudo apt install -y python3-gi python3-cairo gir1.2-gtk-4.0 gir1.2-adw-1
+git clone https://github.com/ankhonglanman/miniMap.git
+cd miniMap
+./run_linux_demo.sh
+\end{verbatim}
+Kịch bản \texttt{run\_linux\_demo.sh} tự động biên dịch thư viện lõi ở chế độ tối ưu nếu chưa tồn tại và mở trực tiếp giao diện ứng dụng.
+
+\subsection*{B.2. Chạy trên Windows 10 và Windows 11}
+Người dùng trên Windows có thể chạy theo một trong hai cách sau:
+
+\emph{Cách 1 -- Dùng WSL2 kèm WSLg:}
+\begin{enumerate}
+    \item Mở PowerShell với quyền quản trị và chạy \texttt{wsl -{}-install} để cài đặt Ubuntu trên Windows, sau đó khởi động lại máy.
+    \item Mở cửa sổ Ubuntu vừa cài, cài đặt Rust và thực hiện đúng các lệnh ở Mục B.1. Nhờ cơ chế WSLg tích hợp sẵn trong Windows 11 và Windows 10 bản mới, cửa sổ ứng dụng Linux sẽ hiển thị trực tiếp trên màn hình desktop Windows.
+\end{enumerate}
+
+\emph{Cách 2 -- Chạy thuần Windows qua MSYS2 UCRT64:}
+\begin{enumerate}
+    \item Cài đặt bộ biên dịch Rust cho Windows và môi trường MSYS2.
+    \item Mở terminal MSYS2 UCRT64 và cài các gói GTK4 cho Python:
+\begin{verbatim}
+pacman -S --needed mingw-w64-ucrt-x86_64-gtk4 mingw-w64-ucrt-x86_64-libadwaita \
+  mingw-w64-ucrt-x86_64-python-gobject mingw-w64-ucrt-x86_64-python-cairo
+\end{verbatim}
+    \item Mở PowerShell tại thư mục mã nguồn và chạy \texttt{.\textbackslash run\_windows\_demo.ps1} để tự động biên dịch \texttt{nav\_ffi.dll} và khởi chạy giao diện.
+\end{enumerate}
+
+\subsection*{B.3. Chạy lại bộ kiểm chứng và thực nghiệm}
+Để tái lập toàn bộ số liệu thực nghiệm trong Chương 5 trên cả Linux và Windows:
+\begin{verbatim}
+cargo test --workspace --release --manifest-path rust/Cargo.toml
+cargo run --release --bin telecom_bench --manifest-path rust/Cargo.toml
+cargo run --release --bin nav-bench --manifest-path rust/Cargo.toml \
+  -- --poi54 data/compiled/lang_dai_hoc_poi54.navbin \
+     --roads data/compiled/lang_dai_hoc_roads.navbin
+\end{verbatim}

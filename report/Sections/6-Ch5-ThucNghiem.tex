@@ -119,6 +119,20 @@ Dinic & 140 Gbps & 140 Gbps & Đạt $100\%$ & 6 & 1,53 \\
 \end{tabularx}
 \end{table}
 
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{Images/gui_01_telecom_ospf_dijkstra.png}
+\caption{Giao diện trực quan trên Linux chạy Dijkstra định tuyến trễ cực tiểu $26\text{ ms}$ trên mạng lõi 12 router.}
+\label{fig:gui-telecom-dijkstra}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{Images/gui_02_telecom_maxflow_mincut.png}
+\caption{Giao diện trực quan trên Linux chạy Ford--Fulkerson phân tích thông lượng $140\text{ Gbps}$ và 4 liên kết cắt cực tiểu.}
+\label{fig:gui-telecom-maxflow}
+\end{figure}
+
 \subsubsection{Đánh giá mở rộng quy mô Luồng cực đại trên mạng lõi nhiều tầng}
 Bảng~\ref{tab:maxflow-scale} và Hình~\ref{fig:maxflow-plot} trình bày thời gian thực thi của ba thuật toán luồng cực đại khi tăng số router từ $N = 20$ lên $N = 400$ với dung lượng liên kết từ $10$ đến $100\text{ Gbps}$.
 
@@ -218,10 +232,24 @@ $1.000 / 4.886$ & 161,74 / 997,4 & 111,50 / 386,6 & 99,52 / 281,6 & 487,30 $\mu\
 \label{fig:wsn-plot}
 \end{figure}
 
-Tại quy mô $N \le 150$, tuy Dijkstra mở rộng nhiều đỉnh hơn nhưng nhờ không tốn chi phí tính hàm ước lượng khoảng cách trên mỗi cạnh nên tốc độ vẫn nhanh hơn $A^*$. Từ $N \ge 400$ trở lên, chi phí thăm dò đẳng hướng tăng nhanh khiến Dijkstra chạm ngưỡng $997{,}4$ nút mở rộng và $161{,}74\ \mu\text{s}$ ở $N = 1.000$, trong khi $A^*$ hai chiều chỉ mở rộng $281{,}6$ nút và mất $99{,}52\ \mu\text{s}$, còn Bellman--Ford chậm hơn rõ rệt ở mức $487{,}30\ \mu\text{s}$.
+Tại quy mô $N \le 150$, tuy Dijkstra mở rộng nhiều đỉnh hơn nhưng nhờ không tốn chi phí tính hàm ước lượng khoảng cách trên mỗi cạnh nên tốc độ vẫn nhanh hơn $A^*$. Từ $N \ge 400$ trở lên, chi phí thăm dò đẳng hướng tăng nhanh khiến Dijkstra chạm ngưỡng $997{,}4$ nút mở rộng và $161{,}74\ \mu\text{s}$ ở $N = 1.000$, trong khi $A^*$ hai chiều chỉ mở rộng $281{,}6$ nút và mất $99{,}52\ \mu\text{s}$, còn Bellman--Ford chậm hơn rõ rệt ở mức $487{,}30\ \mu\text{s}$. Hình~\ref{fig:gui-astar-dijkstra} minh họa trực quan cơ chế cắt tỉa nhánh bẫy của $A^*$ so với Dijkstra trên ứng dụng Linux.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{Images/gui_03_astar_vs_dijkstra.png}
+\caption{Trực quan hóa đối chiếu số nút mở rộng giữa $A^*$ và Dijkstra trên ứng dụng Linux.}
+\label{fig:gui-astar-dijkstra}
+\end{figure}
 
 \subsubsection{Kiểm chứng trọng số âm và phát hiện vòng lặp định tuyến}
-Trên mạng truyền dẫn quang $10$ nút có đặt bộ khuếch đại tạo các cạnh độ lợi âm $-3\text{ dB}$, $-4\text{ dB}$ và $-2\text{ dB}$, bộ kiểm tra điều kiện đầu vào của Dijkstra chủ động từ chối cạnh âm để tránh kết quả sai, trong khi đối chứng Bellman--Ford tìm được tuyến tối ưu \texttt{0 -> 1 -> 2 -> 3 -> 4 -> 9} với suy hao ròng $14\text{ dB}$. Khi chèn thêm liên kết cấu hình sai \texttt{4 -> 2} trọng số $-5\text{ dB}$, Bellman--Ford phát hiện chính xác chu trình âm \texttt{2 -> 3 -> 4 -> 2} tổng $-2\text{ dB}$.
+Trên mạng truyền dẫn quang $10$ nút có đặt bộ khuếch đại tạo các cạnh độ lợi âm $-3\text{ dB}$, $-4\text{ dB}$ và $-2\text{ dB}$, bộ kiểm tra điều kiện đầu vào của Dijkstra chủ động từ chối cạnh âm để tránh kết quả sai, trong khi đối chứng Bellman--Ford tìm được tuyến tối ưu \texttt{0 -> 1 -> 2 -> 3 -> 4 -> 9} với suy hao ròng $14\text{ dB}$ như minh họa ở Hình~\ref{fig:gui-optical-edfa}. Khi chèn thêm liên kết cấu hình sai \texttt{4 -> 2} trọng số $-5\text{ dB}$, Bellman--Ford phát hiện chính xác chu trình âm \texttt{2 -> 3 -> 4 -> 2} tổng $-2\text{ dB}$.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{Images/gui_04_optical_edfa_neg.png}
+\caption{Trực quan hóa bài toán tuyến quang có độ lợi khuếch đại âm trên ứng dụng Linux.}
+\label{fig:gui-optical-edfa}
+\end{figure}
 
 \subsubsection{Thực nghiệm trên mạng đường phố thực Làng Đại học ĐHQG-HCM}
 Bảng~\ref{tab:osm-bench} tổng hợp kết quả chạy trên hai tập dữ liệu thực địa là mạng $54$ điểm nổi bật và mạng đường phố đầy đủ $13.174$ nút giao thông.
@@ -244,15 +272,22 @@ $13.174$V / $26.019$E & Thời gian đi & $0$ & 232,1 / 5.091,9 & 218,9 / 3.511,
 \end{tabularx}
 \end{table}
 
-Trên tuyến mẫu thực tế từ Phúc Đạt Tower đến Trường ĐH Công nghệ Thông tin, quãng đường tối ưu đo được dài $5.215{,}9\text{ m}$ tương ứng $629{,}4\text{ s}$ đi qua $169$ nút đường phố. Ở quy mô $54$ nút, Dijkstra vẫn đạt tốc độ cao nhất từ $0{,}96$ đến $1{,}46\ \mu\text{s}$; khi sang bản đồ đầy đủ $13.174$ nút, $A^*$ hai chiều giảm $67{,}1\%$ số đỉnh mở rộng và rút thời gian xuống còn $153{,}6\ \mu\text{s}$.
+Trên tuyến mẫu thực tế từ Phúc Đạt Tower đến Trường ĐH Công nghệ Thông tin, quãng đường tối ưu đo được dài $5.215{,}9\text{ m}$ tương ứng $629{,}4\text{ s}$ đi qua $169$ nút đường phố. Ở quy mô $54$ nút, Dijkstra vẫn đạt tốc độ cao nhất từ $0{,}96$ đến $1{,}46\ \mu\text{s}$; khi sang bản đồ đầy đủ $13.174$ nút, $A^*$ hai chiều giảm $67{,}1\%$ số đỉnh mở rộng và rút thời gian xuống còn $153{,}6\ \mu\text{s}$. Hình~\ref{fig:gui-osm-map} hiển thị kết quả định tuyến thực địa trực tiếp trên thẻ Bản đồ thực tế của ứng dụng Linux.
 
-\subsubsection{Ma trận khuyến nghị lựa chọn thuật toán cho kỹ sư Kỹ thuật -- Viễn thông}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{Images/gui_05_osm_real_map.png}
+\caption{Giao diện trực quan hóa định tuyến thực tế trên mạng đường phố Làng Đại học ĐHQG-HCM.}
+\label{fig:gui-osm-map}
+\end{figure}
+
+\subsubsection{Bảng khuyến nghị lựa chọn thuật toán cho kỹ sư Kỹ thuật -- Viễn thông}
 Từ toàn bộ kết quả thực nghiệm trên, Bảng~\ref{tab:decision-matrix} đúc kết hướng dẫn lựa chọn thuật toán phù hợp theo từng bài toán kỹ thuật.
 
 \begin{table}[htbp]
 \centering\footnotesize
 \setlength{\tabcolsep}{4pt}
-\caption{Ma trận khuyến nghị lựa chọn thuật toán trong kỹ thuật Điện tử -- Viễn thông và định tuyến.}
+\caption{Bảng khuyến nghị lựa chọn thuật toán trong kỹ thuật Điện tử -- Viễn thông và định tuyến.}
 \label{tab:decision-matrix}
 \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{4.3cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}X}
 \toprule

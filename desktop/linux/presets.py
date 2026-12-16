@@ -13,8 +13,10 @@ if TYPE_CHECKING:
 
 PRESET_NAMES: list[str] = [
     "Làng Đại học ĐHQG-HCM (11 đỉnh - mét thật)",
+    "Mạng lõi IP/OSPF & MPLS-TE (12 router)",
     "Mạng Luồng Cực Đại CLRS (6 đỉnh)",
     "So sánh A* và Dijkstra (9 đỉnh)",
+    "Tuyến quang EDFA trọng số âm (10 nút)",
     "Trọng số âm - Bellman-Ford (6 đỉnh)",
     "Đồ thị trống",
 ]
@@ -172,6 +174,60 @@ def load_preset(
     category: 0 = Đường đi ngắn nhất, 1 = Luồng cực đại.
     """
     graph.clear()
+
+    if preset_name == "Mạng lõi IP/OSPF & MPLS-TE (12 router)":
+        coords = [
+            ("R0", 75.0, 295.0),
+            ("R1", 250.0, 115.0),
+            ("R2", 250.0, 245.0),
+            ("R3", 250.0, 480.0),
+            ("R10", 390.0, 415.0),
+            ("R4", 510.0, 115.0),
+            ("R5", 510.0, 325.0),
+            ("R6", 510.0, 480.0),
+            ("R7", 700.0, 115.0),
+            ("R8", 700.0, 265.0),
+            ("R9", 700.0, 480.0),
+            ("R11", 865.0, 295.0),
+        ]
+        vs = [graph.add_vertex(lbl, x, y) for lbl, x, y in coords]
+        links = [
+            (0, 1, 14, 80), (0, 2, 22, 70), (0, 3, 7, 70),
+            (1, 4, 15, 50), (1, 5, 19, 30), (2, 5, 21, 40),
+            (2, 8, 42, 20), (3, 10, 4, 60), (10, 6, 4, 55),
+            (3, 6, 16, 25), (4, 5, 8, 25), (6, 5, 9, 25),
+            (4, 7, 13, 40), (5, 8, 12, 45), (6, 9, 5, 35),
+            (7, 8, 9, 20), (7, 11, 12, 75), (8, 11, 11, 80),
+            (9, 11, 6, 75),
+        ]
+        # Ánh xạ theo thứ tự: R0..R3 (0..3), R10 (4), R4..R6 (5..7), R7..R9 (8..10), R11 (11)
+        idx_map = {0: 0, 1: 1, 2: 2, 3: 3, 10: 4, 4: 5, 5: 6, 6: 7, 7: 8, 8: 9, 9: 10, 11: 11}
+        for u, v, w, c in links:
+            graph.add_edge(vs[idx_map[u]], vs[idx_map[v]], w, c, True)
+        return vs[0], vs[11], 0, 0, "ms"
+
+    if preset_name == "Tuyến quang EDFA trọng số âm (10 nút)":
+        coords = [
+            ("N0", 75.0, 295.0),
+            ("N1", 210.0, 135.0),
+            ("N2", 345.0, 135.0),
+            ("N3", 615.0, 135.0),
+            ("N4", 755.0, 135.0),
+            ("N5", 210.0, 455.0),
+            ("N6", 345.0, 455.0),
+            ("N7", 635.0, 455.0),
+            ("N8", 765.0, 455.0),
+            ("N9", 870.0, 295.0),
+        ]
+        vs = [graph.add_vertex(lbl, x, y) for lbl, x, y in coords]
+        edges_edfa = [
+            (0, 1, 8), (1, 2, -3), (2, 3, 7), (3, 4, -4), (4, 9, 6),
+            (0, 5, 11), (5, 6, 4), (6, 7, -2), (7, 8, 5), (8, 9, 3),
+            (1, 5, 5), (2, 6, 6), (3, 7, 2), (6, 4, 4),
+        ]
+        for u, v, w in edges_edfa:
+            graph.add_edge(vs[u], vs[v], w, 10, True)
+        return vs[0], vs[9], 0, 3, "dB"
 
     if preset_name == "Làng Đại học ĐHQG-HCM (11 đỉnh - mét thật)":
         nodes_out, edges_out = _load_real_11_nodes_and_edges(map_engine)

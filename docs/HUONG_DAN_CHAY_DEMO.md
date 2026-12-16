@@ -4,8 +4,9 @@ Tài liệu này hướng dẫn nhanh cách khởi chạy và trình diễn **H�
 
 ---
 
-## 1. Chạy nhanh ứng dụng (1 lệnh)
+## 1. Chạy nhanh ứng dụng trên Linux và Windows
 
+### Trên Linux (Ubuntu / Debian)
 ```bash
 cd /home/an-vu/CodingCoding/ktrqd
 ./run_linux_demo.sh
@@ -17,6 +18,15 @@ cd /home/an-vu/CodingCoding/ktrqd
 > sudo apt update
 > sudo apt install -y python3-gi python3-cairo gir1.2-gtk-4.0 gir1.2-adw-1
 > ```
+
+### Trên Windows 10 / 11
+- **Cách 1 (WSL2 + WSLg — khuyến nghị):** chạy `wsl --install` trong PowerShell, mở Ubuntu WSL2, cài các gói GTK4/Cairo ở trên rồi chạy `./run_linux_demo.sh` để cửa sổ hiển thị trực tiếp trên Windows.
+- **Cách 2 (Thuần Windows qua MSYS2 UCRT64):** cài Rust cho Windows và MSYS2, chạy trong MSYS2 UCRT64:
+  ```bash
+  pacman -S --needed mingw-w64-ucrt-x86_64-gtk4 mingw-w64-ucrt-x86_64-libadwaita \
+    mingw-w64-ucrt-x86_64-python-gobject mingw-w64-ucrt-x86_64-python-cairo
+  ```
+  Sau đó chạy `.\run_windows_demo.ps1` trong PowerShell tại thư mục gốc dự án.
 
 ---
 
@@ -51,11 +61,13 @@ Tab này cho phép bạn tự vẽ đồ thị tùy ý hoặc nạp mẫu dựng
 5. Ở chế độ **`Chọn / Kéo`**, bạn có thể kéo đỉnh di chuyển tự do, hoặc chạm vào bất kỳ đỉnh/cạnh nào để **Đổi tên**, sửa **Khoảng cách / Dung lượng**, **Đảo chiều** hay **Xóa**.
 6. Chọn **`Đặt S / T`** (hoặc chuột phải vào đỉnh bất kỳ) để đặt Nguồn `S` và Đích `T`, sau đó bấm **`Chạy từng bước`** hoặc **`So sánh tất cả`**.
 
-### Kịch bản 4 mẫu dựng sẵn đáng thử
+### Kịch bản các mẫu dựng sẵn đáng thử
 1. **`Làng Đại học ĐHQG-HCM (11 đỉnh - mét thật)`**: Tọa độ các đỉnh chiếu theo GPS thật từ `lang_dai_hoc_coordinates.geojson` và trọng số từng cạnh là **khoảng cách đường bộ thực tế bằng mét** lấy từ mạng đường thật.
-2. **`So sánh A* và Dijkstra (9 đỉnh)`**: Cùng tìm đường tối ưu `29`, thấy rõ Dijkstra mở `9` đỉnh (kể cả `Bẫy 1, Bẫy 2, Bẫy 3`), A\* mở `5` đỉnh và A\* Hai chiều chỉ mở `3` đỉnh.
-3. **`Trọng số âm - Bellman-Ford (6 đỉnh)`**: Đường ngắn nhất qua cạnh âm (`0`); thử sửa cạnh `A -> C` từ `5` thành `1` để xem Bellman-Ford phát hiện chu trình âm (`A -> C -> A`).
-4. **`Mạng Luồng Cực Đại CLRS (6 đỉnh)`**: Chuyển sang **`Luồng cực đại`**, bấm **`|<`** rồi **`Chạy`** để xem từng pha đồ thị tầng `Tầng 0..3`, đẩy luồng `flow/cap` và phân hoạch lát cắt cực tiểu **`Luồng cực đại = 23 | Lát cắt cực tiểu = 23 (Khớp)`**.
+2. **`Mạng lõi IP/OSPF & MPLS-TE (12 router)`**: Mô hình 12 router phân tầng minh họa tuyến Dijkstra độ trễ cực tiểu `26 ms` và Max-Flow `140 Gbps` cùng 4 tuyến Min-Cut.
+3. **`Tuyến quang EDFA trọng số âm (10 nút)`**: Minh họa Dijkstra từ chối cạnh âm và Bellman-Ford tìm suy hao tối ưu `14 dB`.
+4. **`So sánh A* và Dijkstra (9 đỉnh)`**: Cùng tìm đường tối ưu `29`, thấy rõ Dijkstra mở `9` đỉnh (kể cả `Bẫy 1, Bẫy 2, Bẫy 3`), A\* mở `5` đỉnh và A\* Hai chiều chỉ mở `3` đỉnh.
+5. **`Trọng số âm - Bellman-Ford (6 đỉnh)`**: Đường ngắn nhất qua cạnh âm (`0`); thử sửa cạnh `A -> C` từ `5` thành `1` để xem Bellman-Ford phát hiện chu trình âm (`A -> C -> A`).
+6. **`Mạng Luồng Cực Đại CLRS (6 đỉnh)`**: Chuyển sang **`Luồng cực đại`**, bấm **`|<`** rồi **`Chạy`** để xem từng pha đồ thị tầng `Tầng 0..3`, đẩy luồng `flow/cap` và phân hoạch lát cắt cực tiểu **`Luồng cực đại = 23 | Lát cắt cực tiểu = 23 (Khớp)`**.
 
 ---
 

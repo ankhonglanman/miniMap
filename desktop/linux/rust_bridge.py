@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import ctypes
 import json
+import sys
 import time
 from dataclasses import dataclass
 from pathlib import Path
@@ -55,7 +56,13 @@ class EdgeItem:
 
 def default_ffi_lib_path() -> Path:
     repo_root = Path(__file__).resolve().parents[2]
-    return repo_root / "rust" / "target" / "release" / "libnav_ffi.so"
+    if sys.platform == "win32":
+        lib_name = "nav_ffi.dll"
+    elif sys.platform == "darwin":
+        lib_name = "libnav_ffi.dylib"
+    else:
+        lib_name = "libnav_ffi.so"
+    return repo_root / "rust" / "target" / "release" / lib_name
 
 
 def default_roads_navbin_path() -> Path:
