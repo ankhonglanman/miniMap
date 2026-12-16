@@ -1,0 +1,780 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\usepackage{amsmath}
+\usepackage[left=1.85cm,right=1.85cm,top=2.2cm,bottom=2.2cm,headheight=15pt]{geometry}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{titlesec}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit}
+\usepackage{parskip}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+
+% System Vietnamese fonts (Noto Sans / Noto Sans Mono)
+\setmainfont{Noto Sans}[
+  BoldFont = Noto Sans Bold,
+  ItalicFont = Noto Sans Italic,
+  BoldItalicFont = Noto Sans Bold Italic
+]
+\setsansfont{Noto Sans}[
+  BoldFont = Noto Sans Bold,
+  ItalicFont = Noto Sans Italic,
+  BoldItalicFont = Noto Sans Bold Italic
+]
+\setmonofont[Scale=0.83]{Noto Sans Mono}[
+  BoldFont = Noto Sans Mono Bold
+]
+
+% Localization
+\renewcommand{\contentsname}{Mục lục}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+
+% Color palette matching application UI
+\definecolor{NavyDark}{HTML}{0F172A}
+\definecolor{BluePrimary}{HTML}{2563EB}
+\definecolor{BlueDeep}{HTML}{1E3A8A}
+\definecolor{BlueSoft}{HTML}{DBEAFE}
+\definecolor{EmeraldDark}{HTML}{065F46}
+\definecolor{EmeraldSoft}{HTML}{D1FAE5}
+\definecolor{SlateMuted}{HTML}{475569}
+\definecolor{BorderGray}{HTML}{CBD5E1}
+\definecolor{BgLight}{HTML}{F8FAFC}
+\definecolor{AmberDark}{HTML}{B45309}
+\definecolor{AmberSoft}{HTML}{FEF3C7}
+\definecolor{RedAccent}{HTML}{DC2626}
+
+% Color swatch badges for POI category table
+\definecolor{PoiBlue}{HTML}{2563EB}
+\definecolor{PoiSky}{HTML}{0284C7}
+\definecolor{PoiPurple}{HTML}{7C3AED}
+\definecolor{PoiRed}{HTML}{EF4444}
+\definecolor{PoiAmber}{HTML}{D97706}
+\definecolor{PoiOrange}{HTML}{EA580C}
+\definecolor{PoiTeal}{HTML}{0D9488}
+\definecolor{PoiCrimson}{HTML}{DC2626}
+\definecolor{PoiGreen}{HTML}{16A34A}
+
+\newcommand{\swatch}[1]{\textcolor{#1}{\rule{9pt}{9pt}}}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=BlueDeep,
+  urlcolor=BluePrimary,
+  citecolor=BlueDeep,
+  pdftitle={Ứng dụng Định tuyến GPS Offline Khu vực Làng Đại học ĐHQG-HCM và Phúc Đạt Tower},
+  pdfauthor={Dự án KTRQD - Lõi Rust và Android Native},
+  pdfsubject={Tài liệu Kỹ thuật Hệ thống và Hướng dẫn Sử dụng}
+}
+
+% Header & Footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{SlateMuted}{Định tuyến Offline Làng Đại học ĐHQG-HCM \& Phúc Đạt Tower}}
+\fancyhead[R]{\small\textcolor{SlateMuted}{Tài liệu Kỹ thuật \& Hướng dẫn Sử dụng}}
+\fancyfoot[L]{\small\textcolor{SlateMuted}{Phiên bản 1.0.0 • Lõi Rust + Android Native}}
+\fancyfoot[R]{\small\textcolor{NavyDark}{\textbf{Trang \thepage}}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% Section formatting
+\titleformat{\section}
+  {\Large\bfseries\color{NavyDark}}
+  {\colorbox{BluePrimary}{\textcolor{white}{\,\thesection\,}}}{0.6em}{}
+  [\vspace{-0.4em}\textcolor{BlueSoft}{\rule{\linewidth}{1.5pt}}]
+
+\titleformat{\subsection}
+  {\large\bfseries\color{BlueDeep}}
+  {\thesubsection}{0.6em}{}
+
+\titleformat{\subsubsection}
+  {\normalsize\bfseries\color{NavyDark}}
+  {\thesubsubsection}{0.5em}{}
+
+% Callout boxes
+\newtcolorbox{notebox}[1][Ghi chú kỹ thuật]{
+  enhanced,
+  breakable,
+  colback=BlueSoft!35,
+  colframe=BluePrimary,
+  coltitle=white,
+  fonttitle=\bfseries\small,
+  title=#1,
+  boxrule=0.8pt,
+  arc=4pt,
+  left=8pt,right=8pt,top=6pt,bottom=6pt
+}
+
+\newtcolorbox{warnbox}[1][Lưu ý quan trọng]{
+  enhanced,
+  breakable,
+  colback=AmberSoft!55,
+  colframe=AmberDark,
+  coltitle=white,
+  fonttitle=\bfseries\small,
+  title=#1,
+  boxrule=0.8pt,
+  arc=4pt,
+  left=8pt,right=8pt,top=6pt,bottom=6pt
+}
+
+\newtcolorbox{kpicard}[2]{
+  enhanced,
+  colback=BgLight,
+  colframe=BorderGray,
+  boxrule=0.7pt,
+  arc=5pt,
+  top=7pt,bottom=7pt,left=8pt,right=8pt,
+  halign=center,
+  before upper={\textcolor{BlueDeep}{\Large\bfseries #1}\par\vspace{2pt}\textcolor{SlateMuted}{\footnotesize #2}}
+}
+
+% Listings (strictly ASCII inside code blocks)
+\lstset{
+  basicstyle=\ttfamily\footnotesize\color{NavyDark},
+  backgroundcolor=\color{BgLight},
+  frame=single,
+  rulecolor=\color{BorderGray},
+  breaklines=true,
+  breakatwhitespace=false,
+  showstringspaces=false,
+  columns=flexible,
+  keepspaces=true,
+  aboveskip=8pt,
+  belowskip=8pt,
+  xleftmargin=4pt,
+  xrightmargin=4pt
+}
+
+\captionsetup{font={small},labelfont={bf,color=NavyDark}}
+\setlist[itemize]{itemsep=2pt,topsep=3pt,leftmargin=1.4em}
+\setlist[enumerate]{itemsep=2pt,topsep=3pt,leftmargin=1.5em}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\begin{document}
+
+% ==============================================================================
+% TRANG BÌA (TITLE PAGE)
+% ==============================================================================
+\begin{titlepage}
+\thispagestyle{empty}
+
+\begin{tcolorbox}[
+  enhanced,
+  colback=NavyDark,
+  colframe=BluePrimary,
+  boxrule=0pt,
+  arc=8pt,
+  top=22pt,bottom=22pt,left=18pt,right=18pt
+]
+  \textcolor{BlueSoft}{\small\bfseries TÀI LIỆU KỸ THUẬT HỆ THỐNG \& HƯỚNG DẪN SỬ DỤNG}
+  \vspace{8pt}
+
+  {\color{white}\huge\bfseries Ứng dụng Định tuyến GPS Offline\\Khu vực Làng Đại học ĐHQG-HCM\\\& Phúc Đạt Tower}
+  \vspace{10pt}
+
+  {\color{BlueSoft}\large Kiến trúc Lõi Rust hiệu năng cao • Cầu nối JNI trực tiếp • Giao diện Android Kotlin/Jetpack Compose • Bản đồ Vector Offline MapLibre}
+\end{tcolorbox}
+
+\vspace{14pt}
+
+% KPI Summary Row
+\noindent
+\begin{minipage}[t]{0.32\textwidth}
+  \begin{kpicard}{54 POI}{11 nhóm địa điểm ĐHQG-HCM \& lân cận}
+  \end{kpicard}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+  \begin{kpicard}{13.174 nút}{26.019 cạnh có hướng • 262 tên đường}
+  \end{kpicard}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+  \begin{kpicard}{100\% Offline}{0 quyền INTERNET • 3,4 MB bản đồ}
+  \end{kpicard}
+\end{minipage}
+
+\vspace{8pt}
+
+\noindent
+\begin{minipage}[t]{0.49\textwidth}
+  \begin{kpicard}{399 – 769 µs}{Tìm tuyến đường thực tế trên Android Emulator}
+  \end{kpicard}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}
+  \begin{kpicard}{33 – 55 µs / nhịp GPS}{Bám đường, lọc nhiễu \& chỉ dẫn rẽ thời gian thực}
+  \end{kpicard}
+\end{minipage}
+
+\vspace{18pt}
+
+\begin{tcolorbox}[
+  enhanced,
+  colback=white,
+  colframe=BorderGray,
+  boxrule=0.8pt,
+  arc=6pt,
+  top=12pt,bottom=12pt,left=14pt,right=14pt
+]
+  \textbf{\color{BlueDeep}Thông tin phát hành}
+  \vspace{6pt}
+
+  \renewcommand{\arraystretch}{1.3}
+  \begin{tabularx}{\linewidth}{@{}lX@{}}
+    \textbf{Phiên bản ứng dụng:} & \texttt{1.0.0} (\texttt{applicationId = com.ktrqd.nav}) \\
+    \textbf{Ngày cập nhật:} & \texttt{06/12/2026} \\
+    \textbf{Nền tảng mục tiêu:} & Android 7.0 – 15 (\texttt{minSdk 24}, \texttt{targetSdk 35}; ABI \texttt{arm64-v8a}, \texttt{x86\_64}); sẵn sàng C-FFI cho iOS (\texttt{NavCore.xcframework}) \\
+    \textbf{Công nghệ cốt lõi:} & Rust (\texttt{nav-core} 0 dependency ngoài), Kotlin 2.1.21, Jetpack Compose BOM 2025.02.00, MapLibre Native 11.13.5, OpenStreetMap + MBTiles \\
+    \textbf{Trạng thái kiểm chứng:} & Đã build \texttt{app-debug.apk} (\texttt{68 MB}), kiểm thử toàn bộ trên máy ảo Android KVM ở Chế độ Máy bay và đối chiếu 8.586 + 5.724 cặp POI không sai khác. \\
+  \end{tabularx}
+\end{tcolorbox}
+
+\vfill
+\begin{center}
+  \small\textcolor{SlateMuted}{Tài liệu này tổng hợp đầy đủ hướng dẫn sử dụng dành cho người dùng cuối và tài liệu kiến trúc, đặc tả định dạng nhị phân, API cầu nối, benchmark và hướng dẫn biên dịch dành cho lập trình viên.}
+\end{center}
+\end{titlepage}
+
+% ==============================================================================
+% MỤC LỤC
+% ==============================================================================
+\tableofcontents
+\newpage
+
+% ==============================================================================
+% PHẦN 1: TỔNG QUAN HỆ THỐNG & KIẾN TRÚC
+% ==============================================================================
+\section{Tổng quan Hệ thống \& Kiến trúc}
+
+\subsection{Giới thiệu \& Phạm vi địa lý}
+
+Ứng dụng được xây dựng nhằm cung cấp khả năng \textbf{tìm đường ngắn nhất / nhanh nhất} và \textbf{dẫn đường GPS thời gian thực hoàn toàn ngoại tuyến (100\% Offline)} tại khu vực \textbf{Làng Đại học ĐHQG-HCM (TP. Thủ Đức – TP. Dĩ An) và cụm chung cư Phúc Đạt Tower}.
+
+Các đặc tính kỹ thuật nổi bật của hệ thống gồm:
+\begin{itemize}
+  \item \textbf{Dữ liệu thực tế OpenStreetMap:} Mạng lưới đường phố được trích xuất từ OpenStreetMap, chọn lọc thành phần liên thông mạnh lớn nhất (SCC) gồm \textbf{13.174 nút}, \textbf{26.019 cạnh có hướng} và \textbf{262 tên đường}, kết nối chặt chẽ \textbf{54 địa điểm (POI)} chia thành \textbf{11 nhóm}.
+  \item \textbf{Hiệu năng cấp micro-giây (µs):} Toàn bộ thuật toán tìm đường (\texttt{Bi-A*}, \texttt{A*}, \texttt{Dijkstra}), lưới chỉ mục không gian \texttt{50 m}, bộ lọc nhiễu GPS, bám đường (map matching) và phiên dẫn đường được viết bằng \textbf{Rust} biên dịch về mã máy native, thực thi với \textbf{0 lần cấp phát heap} trong quá trình truy vấn.
+  \item \textbf{Hoạt động không cần Internet:} Tệp khai báo \texttt{AndroidManifest.xml} không yêu cầu quyền \texttt{INTERNET}. Toàn bộ đồ thị định tuyến nhị phân (\texttt{732 KB}) và gói bản đồ vector nền (\texttt{3,4 MB}) nằm sẵn bên trong APK, vận hành bình thường ngay cả khi bật Chế độ Máy bay.
+  \item \textbf{Tách lớp đa nền tảng:} Lõi \texttt{nav-core} hoàn toàn độc lập với hệ điều hành; tầng \texttt{nav-android-jni} phục vụ trực tiếp Android và tầng \texttt{nav-ffi} (\texttt{nav\_ffi.h}) sẵn sàng đóng gói \texttt{NavCore.xcframework} cho iOS.
+\end{itemize}
+
+\subsection{Kiến trúc 3 tầng hiệu năng cao}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  node distance=8mm,
+  layer/.style={
+    draw=#1,
+    fill=#1!8,
+    rounded corners=5pt,
+    line width=1pt,
+    text width=15.4cm,
+    align=left,
+    inner sep=8pt
+  },
+  subbox/.style={
+    draw=BorderGray,
+    fill=white,
+    rounded corners=3pt,
+    line width=0.6pt,
+    inner sep=5pt,
+    font=\footnotesize
+  },
+  arrow/.style={-{Stealth[length=3mm,width=2mm]}, thick, color=BlueDeep}
+]
+
+\node[layer=BluePrimary] (ui) {
+  \textbf{\color{BlueDeep}Tầng 3: Giao diện Di động \& Cảm biến Thiết bị}\\[3pt]
+  \begin{minipage}[t]{0.48\linewidth}
+    \textbf{Android Native (Đã hoàn thiện):}\\
+    \footnotesize • \texttt{MainActivity.kt} / \texttt{NavController.kt}: Jetpack Compose + StateFlow\\
+    • \texttt{MapLibreView.kt}: MapLibre Native 11.13.5 (Vector + 3D)\\
+    • \texttt{OfflineMapInstaller.kt}: Giải nén \texttt{lang\_dai\_hoc.mbtiles} + fonts\\
+    • \texttt{LocationTracker.kt}: \texttt{FusedLocationProviderClient} + \texttt{LocationManager}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\linewidth}
+    \textbf{Nhánh iOS (Phase 5 – Sẵn sàng FFI):}\\
+    \footnotesize • SwiftUI + Observable controller\\
+    • MapLibre Native iOS (tái sử dụng 100\% \texttt{offline\_map/})\\
+    • \texttt{CLLocationManager} (\texttt{BestForNavigation})\\
+    • Gọi trực tiếp C-ABI từ \texttt{NavCore.xcframework}
+  \end{minipage}
+};
+
+\node[layer=AmberDark, below=9mm of ui] (bridge) {
+  \textbf{\color{AmberDark}Tầng 2: Cầu nối Native (Zero-Wrapper Overhead)}\\[3pt]
+  \begin{minipage}[t]{0.48\linewidth}
+    \textbf{Android JNI (\texttt{nav-android-jni}):}\\
+    \footnotesize • Thư viện \texttt{libnav\_android.so} (\texttt{arm64-v8a}, \texttt{x86\_64})\\
+    • Giữ \texttt{EngineState} với \texttt{Mutex<SearchScratch>} đã làm nóng
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\linewidth}
+    \textbf{C-FFI đa nền tảng (\texttt{nav-ffi}):}\\
+    \footnotesize • Header \texttt{nav\_ffi.h}, script \texttt{build\_ios\_rust.sh}\\
+    • Xuất thư viện tĩnh cho \texttt{XCFramework} \& kiểm thử C
+  \end{minipage}
+};
+
+\node[layer=EmeraldDark, below=9mm of bridge] (core) {
+  \textbf{\color{EmeraldDark}Tầng 1: Lõi Tính toán Rust (\texttt{nav-core} — 0 thư viện ngoài)}\\[3pt]
+  \footnotesize
+  • \texttt{graph.rs}: Đồ thị CSR fixed-point (\texttt{.navbin NVGR v1} + kiểm lỗi \texttt{CRC32}) \& tìm kiếm tiếng Việt không dấu\\
+  • \texttt{heap.rs} \& \texttt{routing.rs}: 4-ary Min-Heap, \texttt{Dijkstra}, \texttt{A*}, \texttt{Bidirectional A*} (0 heap alloc/query)\\
+  • \texttt{spatial.rs}: Lưới không gian \texttt{50 m} (\texttt{SpatialGrid}) và phép chiếu đoạn thẳng mặt phẳng cục bộ\\
+  • \texttt{gps.rs} \& \texttt{session.rs}: \texttt{GpsFilter} thích nghi sai số, \texttt{MapMatcher} theo góc hướng, \texttt{NavSession} reroute
+};
+
+\draw[arrow] (ui.south) -- node[right,font=\footnotesize\color{NavyDark}]{\texttt{RustNavBridge} (JNI) / \texttt{nav\_ffi.h}} (bridge.north);
+\draw[arrow] (bridge.south) -- node[right,font=\footnotesize\color{NavyDark}]{Zero-copy slice \& pre-warmed scratchpad} (core.north);
+
+\end{tikzpicture}
+\caption{Kiến trúc 3 tầng của hệ thống định tuyến Làng Đại học ĐHQG-HCM.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Cấu trúc mã nguồn \& Thành phần gói ứng dụng}
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}l L l@{}}
+\toprule
+\textbf{Đường dẫn trong dự án} & \textbf{Chức năng chính} & \textbf{Dung lượng / Quy mô} \\
+\midrule
+\texttt{lang\_dai\_hoc\_coordinates.geojson} & Tập dữ liệu 54 địa điểm (POI) chuẩn hóa từ OSM & 54 POI, 11 nhóm \\
+\texttt{scripts/fetch\_osm\_roads.py} & Tải mạng đường OSM, tách SCC \& gắn 54 POI & 13.174 nút, 26.019 cạnh \\
+\texttt{scripts/fetch\_offline\_map.py} & Tải vector tiles z10–z14, glyphs, sprites & 3,4 MB (30 tiles) \\
+\texttt{rust/crates/nav-core} & Lõi thuật toán đồ thị, định vị GPS \& dẫn đường & 0 dependency ngoài \\
+\texttt{rust/crates/nav-compiler} & Trình biên dịch JSON sang \texttt{.navbin} & CLI build đồ thị \\
+\texttt{rust/crates/nav-android-jni} & Thư viện động JNI \texttt{libnav\_android.so} & 383 KB (arm64) / 427 KB (x86\_64) \\
+\texttt{rust/crates/nav-ffi} & Giao diện C-ABI (\texttt{nav\_ffi.h}) cho iOS / C & 455 KB (\texttt{libnav\_ffi.so}) \\
+\texttt{rust/crates/nav-bench} & Công cụ benchmark \& đối chiếu Python/Rust & POI-54 + Roads + Replay \\
+\texttt{data/compiled/*.navbin} & Đồ thị biên dịch: \texttt{poi54} \& \texttt{roads} & 19 KB / 732 KB \\
+\texttt{mobile/android/.../assets/offline\_map/} & Gói \texttt{lang\_dai\_hoc.mbtiles} (1,5 MB), 18 glyph PBF, 4 sprite, \texttt{style\_template.json} (42 KB) & Tổng 3,4 MB \\
+\texttt{mobile/android/.../app-debug.apk} & Gói APK Android tích hợp đủ JNI + bản đồ offline & 68 MB \\
+\bottomrule
+\end{tabularx}
+\caption{Tổng hợp các thành phần mã nguồn và kích thước thực tế.}
+\label{tab:files}
+\end{table}
+
+% ==============================================================================
+% PHẦN 2: HƯỚNG DẪN SỬ DỤNG ỨNG DỤNG ANDROID
+% ==============================================================================
+\section{Hướng dẫn Sử dụng Ứng dụng Android}
+
+\subsection{Yêu cầu thiết bị, Cài đặt \& Khởi chạy lần đầu}
+
+\begin{itemize}
+  \item \textbf{Thiết bị hỗ trợ:} Máy Android 7.0 trở lên (\texttt{minSdk 24}, \texttt{targetSdk 35}), kiến trúc \texttt{arm64-v8a} hoặc \texttt{x86\_64}.
+  \item \textbf{Quyền ứng dụng:} Chỉ yêu cầu 2 quyền vị trí (\texttt{ACCESS\_FINE\_LOCATION}, \texttt{ACCESS\_COARSE\_LOCATION}). Không yêu cầu quyền mạng Internet.
+  \item \textbf{Khởi chạy lần đầu:} Khi mở ứng dụng lần đầu, màn hình hiện thông báo \emph{"Đang nạp lõi Rust \& bản đồ Làng Đại học..."} để giải nén thư mục \texttt{offline\_map/} vào bộ nhớ nội bộ của ứng dụng (\texttt{OfflineMapInstaller.ensureInstalled}) và nạp \texttt{lang\_dai\_hoc\_roads.navbin} vào RAM. Ngay sau đó bản đồ tự động hiển thị tuyến mặc định \textbf{Phúc Đạt Tower $\rightarrow$ UIT}.
+\end{itemize}
+
+\subsection{Giao diện bản đồ \& Bảng màu phân loại 54 địa điểm}
+
+Bản đồ nền vector hiển thị chi tiết đường giao thông, khối nhà 3D, thảm xanh, Hồ Đá và tên địa danh tiếng Việt có dấu. Trong \texttt{MapLibreView.kt}, 54 địa điểm được mã hóa màu theo nhóm:
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\textwidth}{@{}c l l c X@{}}
+\toprule
+\textbf{Màu} & \textbf{Mã Hex} & \textbf{Nhóm địa điểm} & \textbf{Số lượng} & \textbf{Ví dụ tiêu biểu} \\
+\midrule
+\swatch{PoiBlue} & \texttt{\#2563EB} & Trường thành viên ĐHQG-HCM & 7 & UIT, HCMUT CS2, HCMUS CS2, UEL, HCMIU \\
+\swatch{PoiSky} & \texttt{\#0284C7} & Trường đại học lân cận & 3 & ĐH Nông Lâm, ĐH An ninh, ĐH TDTT \\
+\swatch{PoiPurple} & \texttt{\#7C3AED} & Ký túc xá & 3 & KTX Khu A, KTX Khu B, KTX Cỏ May \\
+\swatch{PoiRed} & \texttt{\#EF4444} & Chung cư / Điểm gốc & 1 & Phúc Đạt Tower \\
+\swatch{PoiAmber} & \texttt{\#D97706} & Quán cà phê \& trà sữa & 8 & Highlands GO! Dĩ An, Jiangnam, BoBaPop \\
+\swatch{PoiOrange} & \texttt{\#EA580C} & Quán ăn \& chuỗi ẩm thực & 10 & Mì Cay Naga, Cơm Chay 8k, Bún đậu Gánh \\
+\swatch{PoiTeal} & \texttt{\#0D9488} & Giao thông / Bến xe & 4 & Ga ĐHQG, Bến xe Miền Đông Mới \\
+\swatch{PoiCrimson} & \texttt{\#DC2626} & Y tế / Bệnh viện & 2 & BV Hoàn Mỹ Thủ Đức, BV Ung bướu CS2 \\
+\swatch{PoiGreen} & \texttt{\#16A34A} & Đơn vị ĐHQG / Chợ / Giải trí & 16 & NVHSV, Thư viện Trung tâm, Hồ Đá, GO! Dĩ An \\
+\bottomrule
+\end{tabularx}
+\caption{Bảng màu phân loại 54 POI hiển thị trên lớp \texttt{pois-circle} của MapLibre.}
+\label{tab:colors}
+\end{table}
+
+Trên bản đồ, đường dẫn tuyến được vẽ bằng nét xanh dương sáng (\texttt{\#3B82F6}) viền xanh đậm (\texttt{\#1E3A8A}); điểm đi có nhãn xanh lá (\texttt{Từ: ...}) và điểm đến có nhãn đỏ (\texttt{Đến: ...}).
+
+\subsection{Tìm kiếm địa điểm \& Lập tuyến đường}
+
+\begin{enumerate}
+  \item \textbf{Chọn nhanh qua chip:} Thanh cuộn ngang dưới ô tìm kiếm chứa 8 điểm phổ biến (\texttt{UIT}, \texttt{HCMUT CS2}, \texttt{KTX Khu A}, \texttt{KTX Khu B}, \texttt{Hồ Đá}, \texttt{GO! Dĩ An}, \texttt{Ga ĐHQG}, \texttt{Chợ Đông Hòa}). Chạm bất kỳ chip nào để cập nhật ngay tuyến đường.
+  \item \textbf{Tìm kiếm tiếng Việt không dấu:} Nhấn vào ô tìm kiếm phía trên và nhập từ khóa không dấu (ví dụ: \texttt{uit}, \texttt{phuc dat}, \texttt{bach khoa}, \texttt{ktx b}, \texttt{thu vien}). Lõi Rust lọc tức thì danh sách địa điểm phù hợp.
+  \item \textbf{Đổi điểm xuất phát \& đảo chiều:} Chạm dòng màu xanh lá \texttt{Từ: ... (chạm để đổi)} trên thẻ phía dưới để chọn điểm xuất phát khác, hoặc bấm nút \textbf{đảo chiều} (\texttt{SwapVert}) bên phải để hoán đổi nhanh điểm đi và điểm đến.
+\end{enumerate}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.47\textwidth}
+  \centering
+  \includegraphics[height=0.43\textheight,keepaspectratio]{./images/android_05_offline_airplane_mode.png}
+  \captionof{figure}{Màn hình chính ở Chế độ Máy bay: tuyến mặc định \texttt{Phúc Đạt Tower} $\rightarrow$ \texttt{UIT} (\texttt{5.22 km • ~10 phút}, \texttt{769 µs}) và nhãn \texttt{Offline • 54 POI}.}
+  \label{fig:overview_offline}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\textwidth}
+  \centering
+  \includegraphics[height=0.43\textheight,keepaspectratio]{./images/android_02_route_preview.png}
+  \captionof{figure}{Chọn chip \texttt{HCMUT CS2}: lõi Rust tìm tuyến \texttt{4.08 km • ~7 phút (92 nút đường)} trong \texttt{399 µs}.}
+  \label{fig:preview_hcmut}
+\end{minipage}
+\end{figure}
+
+\subsection{Tùy chỉnh Tiêu chí \& So sánh Thuật toán}
+
+Thanh tùy chọn ở thẻ dưới cùng cho phép người dùng và lập trình viên thay đổi trực tiếp cách tìm đường:
+\begin{itemize}
+  \item \textbf{Tiêu chí tối ưu:} \texttt{Ngắn nhất} (tổng chiều dài thực tế \texttt{road\_distance\_m}) hoặc \texttt{Nhanh nhất} (thời gian di chuyển ước tính \texttt{road\_duration\_s}, ưu tiên trục đường lớn).
+  \item \textbf{Thuật toán:} \texttt{Bi-A*} (mặc định, tìm kiếm hai chiều nhanh nhất), \texttt{A*} (một chiều), hoặc \texttt{Dijkstra} (tham chiếu). Thời gian thực thi thực tế tính bằng micro-giây (µs) hiển thị trong khung xanh lá bên phải.
+\end{itemize}
+
+\subsection{Chế độ Dẫn đường GPS Thực tế (\texttt{Dẫn đường GPS})}
+
+Chạm nút xanh \textbf{Dẫn đường GPS} để chuyển sang giao diện dẫn đường từng bước (Turn-by-Turn):
+\begin{itemize}
+  \item \textbf{Banner chỉ dẫn phía trên:}
+    \begin{itemize}
+      \item \emph{Nền xanh đen (\texttt{\#0F172A}):} Đang đi đúng tuyến; hiển thị biểu tượng hướng rẽ, tên đường sắp rẽ, khoảng cách đến chỗ rẽ (\texttt{Còn X m tới chỗ rẽ}) và tốc độ tính toán (\texttt{µs}).
+      \item \emph{Nền đỏ (\texttt{\#B91C1C}):} Cảnh báo đi lệch tuyến; nếu lệch 2 nhịp GPS liên tiếp, lõi Rust tự động tính tuyến mới và tăng bộ đếm \texttt{Reroute \#n}.
+      \item \emph{Nền xanh ngọc (\texttt{\#065F46}):} Khi cách đích $\le 25\text{ m}$, hiển thị thông báo \emph{"Bạn đã đến <Tên địa điểm>"}.
+    \end{itemize}
+  \item \textbf{Thanh thông số phía dưới:} Hiển thị đích đến \texttt{(GPS Thực)}, quãng đường \& thời gian còn lại, tọa độ sau khi bám tim đường \texttt{Snap: lat, lon (rev n)}, nút tâm ngắm \texttt{MyLocation} (khóa lại camera theo chấm GPS nếu vừa kéo tay) và nút đỏ \textbf{Dừng}.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.47\textwidth}
+  \centering
+  \includegraphics[height=0.43\textheight,keepaspectratio]{./images/android_03_live_gps_nav.png}
+  \captionof{figure}{Dẫn đường GPS thực tế: chấm GPS bám đường, chỉ dẫn \texttt{Rẽ trái}, xử lý nhịp GPS hết \texttt{55 µs}, ghi nhận \texttt{Reroute \#1}.}
+  \label{fig:live_gps}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\textwidth}
+  \centering
+  \includegraphics[height=0.43\textheight,keepaspectratio]{./images/android_04_reroute_live.png}
+  \captionof{figure}{Tự động reroute khi đi lệch về phía Bcons City: tuyến mới chuyển hướng ra QL.1K (\texttt{Rẽ phải vào Lê Quý Đôn}) chỉ mất \texttt{33 µs}.}
+  \label{fig:reroute_live}
+\end{minipage}
+\end{figure}
+
+\subsection{Chế độ Mô phỏng Chạy xe (\texttt{Mô phỏng})}
+
+Khi bấm nút \textbf{Mô phỏng}, ứng dụng tạo luồng tọa độ giả lập chạy dọc theo tuyến đã chọn (chu kỳ \texttt{650 ms}/bước, vận tốc \texttt{11,0 m/s} $\approx 40\text{ km/h}$) và đẩy qua chính pipeline dẫn đường thật để kiểm thử giao diện, chỉ dẫn rẽ và bản đồ 3D ngay trong nhà.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.41\textwidth}
+  \centering
+  \includegraphics[height=0.44\textheight,keepaspectratio]{./images/android_06_offline_sim_airplane.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.55\textwidth}
+  \begin{tcolorbox}[
+    enhanced,
+    colback=BgLight,
+    colframe=BluePrimary,
+    title=\textbf{Chú thích các vùng giao diện trên màn hình},
+    coltitle=white,
+    boxrule=0.8pt,
+    arc=5pt
+  ]
+  \small
+  \begin{enumerate}
+    \item \textbf{Banner chỉ dẫn rẽ (trên cùng):} Hiển thị câu lệnh tiếng Việt (\emph{"Rẽ trái vào Tô Vĩnh Diện"}), khoảng cách còn lại tới ngã rẽ (\texttt{61 m}) và thời gian lõi Rust xử lý nhịp GPS (\texttt{36 µs}).
+    \item \textbf{Trạng thái Chế độ Máy bay:} Biểu tượng máy bay trên thanh trạng thái Android xác nhận ứng dụng vẽ đầy đủ đường nội khu, công viên và khối nhà 3D (Phúc Đạt Tower) hoàn toàn không cần mạng.
+    \item \textbf{Chấm GPS xanh \& tuyến đường:} Chấm xanh dương bám chính xác tim đường, tự cập nhật vị trí camera theo hướng đi (\texttt{rev 1}).
+    \item \textbf{Thanh thông số (dưới cùng):} Hiển thị đích \texttt{KTX Khu B (Mô phỏng)}, quãng đường còn lại (\texttt{1.29 km • ~2 phút}), nút định tâm và nút \textbf{Dừng}.
+  \end{enumerate}
+  \end{tcolorbox}
+\end{minipage}
+\caption{Chế độ mô phỏng hành trình \texttt{Phúc Đạt Tower} $\rightarrow$ \texttt{KTX Khu B} trong Chế độ Máy bay.}
+\label{fig:sim_offline}
+\end{figure}
+
+\subsection{Xử lý sự cố thường gặp}
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}p{4.3cm} p{4.8cm} X@{}}
+\toprule
+\textbf{Tình huống} & \textbf{Nguyên nhân thường gặp} & \textbf{Cách khắc phục} \\
+\midrule
+Hiện \emph{"Đang đợi tín hiệu GPS..."} kéo dài & Ở trong nhà kín sóng vệ tinh hoặc chưa bật Vị trí (GPS) & Bật Vị trí trên thanh cài đặt nhanh Android, ra nơi thoáng hơn hoặc dùng nút \textbf{Mô phỏng} \\
+Bấm \texttt{Dẫn đường GPS} hiện yêu cầu quyền & Chưa cấp quyền vị trí khi cài đặt & Chọn \emph{"Trong khi dùng ứng dụng"} và bật \emph{"Vị trí chính xác"} \\
+Bản đồ không tự trượt theo chấm xanh & Người dùng vừa chạm kéo tay để xem vùng khác & Nhấn biểu tượng tâm ngắm (\texttt{MyLocation}) ở thanh dưới \\
+Lần mở đầu tiên hơi chậm (~0,3–0,5 s) & Hệ thống đang giải nén \texttt{offline\_map/} (3,4 MB) & Chỉ xảy ra đúng 1 lần sau khi cài mới hoặc đổi \texttt{bundle\_version.txt} \\
+\bottomrule
+\end{tabularx}
+\caption{Bảng hướng dẫn xử lý nhanh các tình huống thường gặp.}
+\label{tab:troubleshoot}
+\end{table}
+
+% ==============================================================================
+% PHẦN 3: TÀI LIỆU KỸ THUẬT CHI TIẾT (DEVELOPER DOCS)
+% ==============================================================================
+\section{Tài liệu Kỹ thuật Chi tiết (Developer Docs)}
+
+\subsection{Đặc tả định dạng đồ thị nhị phân \texttt{.navbin} (\texttt{NVGR} v1)}
+
+Định dạng \texttt{.navbin} (little-endian, định nghĩa tại \texttt{rust/crates/nav-core/src/graph.rs}) lưu đồ thị dưới dạng mảng phẳng \textbf{CSR (Compressed Sparse Row)} giúp \texttt{CsrGraph::from\_bytes} nạp thẳng vào RAM mà không cần bước phân tích cú pháp JSON hay cấp phát từng đối tượng cạnh rời rạc.
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\textwidth}{@{}r r l l X@{}}
+\toprule
+\textbf{Offset} & \textbf{Cỡ} & \textbf{Kiểu} & \textbf{Tên trường} & \textbf{Ý nghĩa} \\
+\midrule
+0 & 4 B & \texttt{[u8; 4]} & \texttt{NAVBIN\_MAGIC} & Mã nhận dạng cố định \texttt{"NVGR"} \\
+4 & 4 B & \texttt{u32} & \texttt{version} & Phiên bản đặc tả (\texttt{1}) \\
+8 & 4 B & \texttt{u32} & \texttt{flags} & Cờ loại đồ thị (\texttt{1<<0}: POI-54; \texttt{1<<1}: Street Graph) \\
+12 & 4 B & \texttt{u32} & \texttt{node\_count} & Số lượng nút (\texttt{13.174} cho đồ thị đường OSM) \\
+16 & 4 B & \texttt{u32} & \texttt{edge\_count} & Số lượng cạnh có hướng (\texttt{26.019}) \\
+20 & 4 B & \texttt{u32} & \texttt{poi\_count} & Số lượng địa điểm POI (\texttt{54}) \\
+24 & 4 B & \texttt{u32} & \texttt{street\_count} & Số tên đường duy nhất (\texttt{262}) \\
+28 & 8 B & \texttt{f64} & \texttt{max\_abs\_lat\_rad} & Vĩ độ tuyệt đối cực đại (rad) của vùng đồ thị \\
+36 & 8 B & \texttt{f64} & \texttt{dist\_heuristic\_scale} & Hệ số scale bảo đảm heuristic độ dài luôn khả chấp \\
+44 & 8 B & \texttt{f64} & \texttt{dur\_heuristic\_scale} & Hệ số scale bảo đảm heuristic thời gian luôn khả chấp \\
+52 & 8 B & \texttt{f64} & \texttt{hv\_heuristic\_scale} & Hệ số scale cho trọng số Haversine \\
+60 & 8 B & \texttt{f64} & \texttt{max\_speed\_dm\_per\_ds} & Vận tốc tối đa toàn đồ thị (decimet / decigiây) \\
+68 & 4 B & \texttt{u32} & \texttt{crc32\_ieee} & Mã kiểm lỗi IEEE 802.3 CRC32 trên toàn bộ payload \\
+\bottomrule
+\end{tabularx}
+\caption{Cấu trúc Header cố định 72 byte của tệp \texttt{.navbin} (\texttt{NVGR} v1).}
+\label{tab:navbin_header}
+\end{table}
+
+Ngay sau Header 72 byte là phần \textbf{Payload} gồm:
+\begin{enumerate}\sloppy
+  \item \textbf{Mảng tọa độ nguyên fixed-point (\texttt{i32}):} \texttt{lat\_e7[N]}, \texttt{lon\_e7[N]}, \texttt{snapped\_lat\_e7[N]}, \texttt{snapped\_lon\_e7[N]} (nhân $10^7$ độ, độ phân giải $\approx 1{,}1\text{ cm}$, tiết kiệm 50\% bộ nhớ so với \texttt{f64}).
+  \item \textbf{Đồ thị CSR chiều tiến:} \texttt{fwd\_offsets[N+1]}, \texttt{fwd\_targets[E]}, \texttt{fwd\_dist\_dm[E]} (decimet), \texttt{fwd\_dur\_ds[E]} (decigiây), \texttt{fwd\_hv\_dm[E]}, \texttt{fwd\_name\_id[E]}.
+  \item \textbf{Đồ thị CSR chiều ngược (\texttt{bwd\_*}):} Không lưu trùng trên đĩa; tự động dựng lại trong RAM khi nạp \texttt{CsrGraph::from\_bytes} để phục vụ \texttt{Bidirectional A*}.
+  \item \textbf{Bảng tên đường \& bản ghi POI:} Các chuỗi tên đường UTF-8, theo sau là 54 bản ghi \texttt{PoiRecord} gồm \texttt{node\_idx}, tọa độ gốc, \texttt{snap\_distance\_dm}, \texttt{id}, \texttt{name}, \texttt{short\_name}, \texttt{category}, \texttt{category\_vi} và \texttt{search\_key} đã bỏ dấu tiếng Việt bởi \texttt{fold\_vietnamese\_ascii}.
+\end{enumerate}
+
+\subsection{Thiết kế thuật toán \& Tối ưu hiệu năng lõi Rust (\texttt{nav-core})}
+
+\begin{itemize}\sloppy
+  \item \textbf{Zero-allocation khi truy vấn (\texttt{SearchScratch} \& \texttt{BiSearchScratch}):} Thay vì cấp phát hoặc xóa sạch toàn bộ mảng \texttt{dist}/\texttt{parent} dài $13.174$ phần tử sau mỗi lần tìm đường, lõi dùng bộ đếm thế hệ \texttt{seen\_epoch} và \texttt{settled\_epoch}. Đầu mỗi truy vấn chỉ tăng \texttt{epoch += 1}, giúp khởi tạo trong $O(1)$ và đạt \textbf{0 lần cấp phát heap} khi chạy.
+  \item \textbf{Pre-warmed Scratchpad trong JNI:} Ở phiên bản đầu, lần tìm tuyến đầu tiên trên Android mất \texttt{11.676 µs} do cấp phát mới vùng nhớ đệm và lỗi trang RAM. Sau khi chuyển \texttt{Mutex<SearchScratch>} và \texttt{Mutex<BiSearchScratch>} vào \texttt{EngineState} kèm bước chạy làm nóng trong \texttt{nativeLoadBytes}, độ trễ trên Android giảm ngay còn \textbf{399–769 µs}.
+  \item \textbf{Hàng đợi ưu tiên 4-ary Min-Heap (\texttt{heap.rs}):} Mỗi nút có tối đa 4 nhánh con, giảm chiều sâu cây heap so với binary heap và tăng hiệu quả tận dụng bộ nhớ đệm L1/L2.
+  \item \textbf{Heuristic Equirectangular khả chấp tuyệt đối:} Phép tính xấp xỉ mặt phẳng cục bộ dùng hằng số bán kính cực tiểu WGS84 (\texttt{WGS84\_MIN\_RADIUS\_M = 6.335.439,0 m}) cùng các hệ số \texttt{*\_heuristic\_scale} được \texttt{nav-compiler} kiểm tra trực tiếp trên toàn bộ cạnh đồ thị. Thiết kế này loại bỏ hoàn toàn sai số cong $0{,}312\text{ m}$ từng xảy ra khi dùng bán kính cầu trung bình $6.371.000\text{ m}$, đảm bảo nghiệm tối ưu tuyệt đối.
+  \item \textbf{Bidirectional A* nhất quán:} Áp dụng hàm thế trung bình $p_f(u) = \frac{h_f(u) - h_b(u)}{2}$ (và $p_b(u) = -p_f(u)$) để hai chiều tiến – lùi dùng cùng một hàm ước lượng nhất quán, bảo đảm 100\% kết quả khớp với Dijkstra.
+  \item \textbf{Pipeline GPS thời gian thực (\texttt{spatial.rs}, \texttt{gps.rs}, \texttt{session.rs}):}
+    \begin{itemize}\sloppy
+      \item \texttt{SpatialGrid}: Lưới ô vuông cố định $50\text{ m} \times 50\text{ m}$ (\texttt{CELL\_SIZE\_M = 50.0}) lưu dưới dạng CSR để truy vấn nhanh các đoạn đường quanh điểm GPS.
+      \item \texttt{GpsFilter}: Làm mượt theo công thức trọng số thích nghi độ chính xác
+        $\alpha = \mathrm{clamp}(12 / \mathrm{clamp}(\text{acc}, 3, 60),\; 0{,}25,\; 0{,}85)$; khi tốc độ $\ge 4{,}0\text{ m/s}$ ép $\alpha \ge 0{,}65$ để bám sát chuyển động; tự reset bộ lọc nếu mất tín hiệu quá \texttt{15.000 ms}.
+      \item \texttt{MapMatcher}: Chấm điểm đoạn đường ứng viên theo $\text{score} = d_{\perp} + 0{,}35 \times \Delta\theta$ (chỉ cộng sai số hướng $\Delta\theta$ khi $\text{speed} \ge 1{,}5\text{ m/s}$), đồng thời trừ thưởng $10{,}0\text{ m}$ cho cạnh trước đó hoặc cạnh đang thuộc tuyến hiện hành để tránh nhảy nhầm ở ngã tư.
+      \item \texttt{NavSession}: Kiểm tra khoảng cách tới tuyến đang đi với ngưỡng $\max(30{,}0\text{ m},\; 1{,}5 \times \mathrm{accuracy\_m})$; chỉ kích hoạt tái định tuyến sau \textbf{2 nhịp liên tiếp} vượt ngưỡng (chống nhiễu tức thời) và báo tới đích khi khoảng cách còn lại $\le 25\text{ m}$.
+    \end{itemize}
+\end{itemize}
+
+\subsection{Kiến trúc bản đồ nền Vector Offline (\texttt{fetch\_offline\_map.py} \& \texttt{OfflineMapInstaller.kt})}
+
+\begin{enumerate}
+  \item \textbf{Đóng gói vùng dữ liệu:} Kịch bản \texttt{fetch\_offline\_map.py} trích xuất vùng $10{,}845^\circ\text{–}10{,}910^\circ\text{ N}$, $106{,}755^\circ\text{–}106{,}835^\circ\text{ E}$ ở các mức zoom \texttt{10..14}, thu được \textbf{30 vector tile} chứa trong \texttt{lang\_dai\_hoc.mbtiles} (\texttt{1.464 KB}).
+  \item \textbf{Xử lý tương thích MapLibre \texttt{mbtiles:///}:}
+    \begin{itemize}
+      \item Nén gzip (\texttt{\textbackslash x1f\textbackslash x8b}) toàn bộ MVT protobuf trước khi chèn vào SQLite do máy chủ OpenFreeMap trả về dữ liệu chưa nén.
+      \item Đảo chỉ số hàng tile từ hệ \texttt{XYZ} sang hệ \texttt{TMS} theo chuẩn MBTiles 1.3: $\text{tms\_y} = (1 \ll z) - 1 - \text{xyz\_y}$.
+      \item Loại bỏ các layer/source raster toàn cầu (\texttt{ne2\_shaded} / \texttt{natural\_earth}) khỏi style Liberty để tránh chờ kết nối mạng.
+      \item Đóng gói 4 tệp sprite (\texttt{ofm}) và 18 gói glyph PBF thuộc 3 kiểu chữ \texttt{Noto Sans Regular}, \texttt{Bold}, \texttt{Italic} cho 6 dải mã (\texttt{0-255}, \texttt{256-511}, \texttt{512-767}, \texttt{768-1023}, \texttt{7680-7935}, \texttt{8192-8447}) bảo đảm hiển thị đủ dấu tiếng Việt ngoại tuyến.
+    \end{itemize}
+  \item \textbf{Giải nén lúc chạy:} \texttt{OfflineMapInstaller.ensureInstalled} sao chép tài nguyên vào thư mục nội bộ \texttt{filesDir/offline\_map} dựa theo \texttt{bundle\_version.txt} và thay thế chuỗi \texttt{\_\_OFFLINE\_DIR\_\_} trong \texttt{style\_template.json} bằng đường dẫn tuyệt đối cục bộ để sinh \texttt{style\_local.json}.
+\end{enumerate}
+
+\subsection{Giao diện cầu nối JNI (\texttt{RustNavBridge.kt}) \& C-FFI (\texttt{nav\_ffi.h})}
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\textwidth}{@{}l l l L@{}}
+\toprule
+\textbf{Hàm JNI (\texttt{RustNavBridge})} & \textbf{Tham số} & \textbf{Trả về} & \textbf{Mô tả chức năng} \\
+\midrule
+\texttt{nativeLoadBytes} & \texttt{data: ByteArray} & \texttt{Long} & Giải mã \texttt{.navbin}, dựng \texttt{SpatialGrid}, làm nóng scratchpad \\
+\texttt{nativeGetStats} & \texttt{handle: Long} & \texttt{String?} & Trả về JSON gồm \texttt{nodes, edges, pois, streets} \\
+\texttt{nativeGetAllPois} & \texttt{handle: Long} & \texttt{String?} & Xuất GeoJSON toàn bộ 54 POI \\
+\texttt{nativeSearchPois} & \texttt{handle, query, limit} & \texttt{String?} & Tìm kiếm POI tiếng Việt không dấu \\
+\texttt{nativeRoutePois} & \texttt{handle, startId, goalId, w, a} & \texttt{String?} & Tìm tuyến; \texttt{w}: 0=ngắn, 1=nhanh, 2=hv; \texttt{a}: 0=Dijk, 1=A*, 2=Bi-A* \\
+\texttt{nativeCreateSession} & \texttt{handle, goalId, weightCode} & \texttt{Long} & Khởi tạo phiên \texttt{NavSession} cho dẫn đường live \\
+\texttt{nativePushGps} & \texttt{sess, lat, lon, acc, spd, brg, ts} & \texttt{String?} & Xử lý GPS fix, trả về JSON \texttt{NavUpdate} \\
+\texttt{nativeGetRouteGeoJson} & \texttt{session: Long} & \texttt{String?} & Lấy GeoJSON tuyến mới nhất sau khi reroute \\
+\texttt{nativeFreeSession} & \texttt{session: Long} & \texttt{Unit} & Giải phóng bộ nhớ \texttt{SessionState} \\
+\texttt{nativeFreeEngine} & \texttt{handle: Long} & \texttt{Unit} & Giải phóng bộ nhớ \texttt{EngineState} \\
+\bottomrule
+\end{tabularx}
+\caption{Danh sách 10 hàm cầu nối JNI trong \texttt{com.ktrqd.nav.RustNavBridge}.}
+\label{tab:jni_api}
+\end{table}
+
+\begin{notebox}[Giao diện C-ABI chuẩn trong \texttt{rust/crates/nav-ffi/include/nav\_ffi.h}]
+Phục vụ iOS (\texttt{NavCore.xcframework}) và các ngôn ngữ hỗ trợ C-FFI, thư viện cung cấp 9 hàm: \texttt{nav\_engine\_load\_file}, \texttt{nav\_engine\_load\_bytes}, \texttt{nav\_engine\_free}, \texttt{nav\_engine\_search\_pois\_json}, \texttt{nav\_engine\_route\_pois\_json}, \texttt{nav\_session\_create}, \texttt{nav\_session\_push\_gps\_json}, \texttt{nav\_session\_get\_route\_geojson}, \texttt{nav\_session\_free} và \texttt{nav\_string\_free}. Mọi chuỗi \texttt{char *} khác \texttt{NULL} do các hàm này trả về bắt buộc phải giải phóng qua \texttt{nav\_string\_free}.
+\end{notebox}
+
+\subsection{Tầng thu nhận GPS Android (\texttt{LocationTracker.kt})}
+
+\texttt{LocationTracker.kt} kết hợp song song \texttt{FusedLocationProviderClient} (\texttt{PRIORITY\_HIGH\_ACCURACY}, chu kỳ \texttt{1.000 ms}, tối thiểu \texttt{500 ms}) và \texttt{LocationManager.GPS\_PROVIDER}. Để loại bỏ hiện tượng vị trí bị giật lùi về cache cũ trên Emulator khi bắt đầu dẫn đường, ứng dụng chỉ nhận mẫu \texttt{lastLocation} có độ trễ dưới \texttt{10.000 ms} (\texttt{System.currentTimeMillis() - loc.time < 10\_000L}) và bỏ qua mọi mẫu có dấu thời gian cũ hơn \texttt{lastDeliveredTimeMs}.
+
+% ==============================================================================
+% PHẦN 4: KẾT QUẢ KIỂM CHỨNG & BENCHMARK
+% ==============================================================================
+\section{Kết quả Kiểm chứng \& Đánh giá Hiệu năng (Benchmark)}
+
+\subsection{Kiểm chứng độ chính xác tuyệt đối}
+
+\begin{itemize}
+  \item \textbf{Đối chiếu Python A* vs Dijkstra (\texttt{compare\_routing.py}):} Kiểm thử toàn bộ $2.862 \times 3 = 8.586$ cặp POI trên 3 loại trọng số ghi nhận \textbf{0 sai khác chi phí}; A* giảm số nút phải mở rộng lần lượt \textbf{-30,8\%} (\texttt{road\_distance\_m}: $28{,}00 \to 19{,}38$), \textbf{-17,5\%} (\texttt{road\_duration\_s}: $28{,}00 \to 23{,}10$) và \textbf{-58,6\%} (\texttt{haversine\_m}: $28{,}00 \to 11{,}58$).
+  \item \textbf{Đối chiếu chéo Rust vs Python:} Kiểm tra \texttt{5.724} cặp POI giữa \texttt{nav-core} và \texttt{dijkstra\_routing.py} đạt \texttt{mismatches = 0}, \texttt{max\_diff = 0,000000}.
+  \item \textbf{Kiểm thử tự động Rust (\texttt{cargo test --workspace --release}):} Toàn bộ unit test đồ thị, thuật toán, GPS filter, map matching và FFI C-ABI đều đạt chuẩn.
+\end{itemize}
+
+\subsection{Benchmark Lõi Rust (\texttt{nav-bench})}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\textwidth}{@{}L l l r r c c@{}}
+\toprule
+\textbf{Bộ dữ liệu kiểm thử} & \textbf{Tiêu chí} & \textbf{Thuật toán} & \textbf{TB/query} & \textbf{Thông lượng} & \textbf{Alloc} & \textbf{Sai khác} \\
+\midrule
+POI-54 (54 nút, 378 cạnh, 8.586 cặp) & Tổng hợp & Dijk / A* / Bi-A* & 1,08–2,75 µs & >360.000 q/s & 0 & 0 \\
+OSM Roads (13.174 nút, 26.019 cạnh) & \texttt{road\_distance\_m} & Dijkstra & 233,3 µs & 4.286 q/s & 0 & Tham chiếu \\
+OSM Roads (2.862 cặp POI) & \texttt{road\_distance\_m} & A* & 137,1 µs & 7.294 q/s & 0 & 0 \\
+OSM Roads (2.862 cặp POI) & \texttt{road\_distance\_m} & Bi-A* & 152,0 µs & 6.578 q/s & 0 & 0 \\
+OSM Roads (2.862 cặp POI) & \texttt{road\_duration\_s} & Dijkstra & 264,6 µs & 3.779 q/s & 0 & Tham chiếu \\
+OSM Roads (2.862 cặp POI) & \texttt{road\_duration\_s} & A* & 251,4 µs & 3.978 q/s & 0 & 0 \\
+OSM Roads (2.862 cặp POI) & \texttt{road\_duration\_s} & Bi-A* & 189,4 µs & 5.279 q/s & 0 & 0 \\
+GPS Replay (\texttt{Phúc Đạt} $\rightarrow$ \texttt{UIT}) & \texttt{road\_distance\_m} & Bi-A* & 396,7 µs & — & 0 & Về đích \\
+\bottomrule
+\end{tabularx}
+\caption{Kết quả đo hiệu năng thực tế của lõi Rust bằng \texttt{nav-bench}.}
+\label{tab:bench}
+\end{table}
+
+\subsection{Hiệu năng thực tế trên Android Emulator (Chế độ Máy bay)}
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\textwidth}{@{}L l r L@{}}
+\toprule
+\textbf{Kịch bản kiểm thử trên \texttt{emulator-5554} (API 34 \texttt{x86\_64}, KVM)} & \textbf{Thông số tuyến} & \textbf{Thời gian Rust} & \textbf{Trạng thái} \\
+\midrule
+Tìm tuyến \texttt{Phúc Đạt Tower} $\rightarrow$ \texttt{UIT} & 5,22 km • 169 nút đường & 769 µs & Chế độ Máy bay, 0 lỗi logcat \\
+Tìm tuyến \texttt{Phúc Đạt Tower} $\rightarrow$ \texttt{HCMUT CS2} & 4,08 km • 92 nút đường & 399 µs & Chế độ Máy bay, 0 lỗi logcat \\
+Xử lý GPS live \& reroute ra QL.1K & \texttt{Reroute \#1} (Bcons City) & 33 – 55 µs / fix & Bám đường chuẩn, tự đổi chỉ dẫn \\
+Mô phỏng chạy xe \texttt{Phúc Đạt} $\rightarrow$ \texttt{KTX Khu B} & 1,29 km còn lại • \texttt{rev 1} & 36 µs / fix & Chế độ Máy bay, hiển thị 3D mượt \\
+\bottomrule
+\end{tabularx}
+\caption{Kết quả kiểm thử giao diện trực tiếp trên Android Emulator ở Chế độ Máy bay.}
+\label{tab:android_perf}
+\end{table}
+
+% ==============================================================================
+% PHẦN 5: HƯỚNG DẪN BUILD, KIỂM THỬ & MỞ RỘNG SANG IOS
+% ==============================================================================
+\section{Hướng dẫn Build, Kiểm thử \& Mở rộng sang iOS}
+
+\subsection{Yêu cầu môi trường phát triển}
+
+\begin{itemize}\sloppy
+  \item \textbf{Hệ điều hành host:} Ubuntu Linux \texttt{x86\_64} (hoặc macOS nếu build iOS).
+  \item \textbf{Rust toolchain:} \texttt{rustc 1.99+} với 2 target Android: \texttt{aarch64-linux-android} và \texttt{x86\_64-linux-android}.
+  \item \textbf{Java JDK:} Bắt buộc dùng \textbf{JDK 21} (\texttt{/usr/lib/jvm/java-21-openjdk-amd64}); cần xuất \texttt{JAVA\_HOME} trước khi chạy Gradle \texttt{8.11.1}.
+  \item \textbf{Android SDK \& NDK:} Android SDK (\texttt{compileSdk 35}, \texttt{ANDROID\_HOME=\$HOME/Android/Sdk}) và Android NDK \texttt{27.3.13750724}.
+  \item \textbf{Python 3:} Phục vụ các script nạp dữ liệu OSM, đóng gói MBTiles và đối chiếu định tuyến Python.
+\end{itemize}
+
+\subsection{Quy trình biên dịch \& kiểm thử từ đầu đến cuối}
+
+\begin{lstlisting}[language=bash,aboveskip=4pt,belowskip=5pt]
+# 1. (Optional) Fetch OSM street network and compile .navbin graph
+python3 scripts/fetch_osm_roads.py
+cd rust && cargo run --release -p nav-compiler -- \
+  --mode roads --input ../data/osm_roads_lang_dai_hoc.json \
+  --output ../data/compiled/lang_dai_hoc_roads.navbin && cd ..
+# 2. (Optional) Rebuild offline vector MBTiles, sprites, and Vietnamese glyphs
+python3 scripts/fetch_offline_map.py
+# 3. Cross-compile Rust JNI libraries (x86_64 and arm64-v8a) into Android app
+./scripts/build_android_rust.sh
+# 4. Build Android debug APK and install to Emulator / device
+export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
+cd mobile/android && ~/.local/gradle-8.11.1/bin/gradle assembleDebug
+adb install -r app/build/outputs/apk/debug/app-debug.apk && cd ../..
+# 5. Run Rust workspace unit tests, FFI tests, and full benchmark suite
+cd rust && cargo test --workspace --release
+cargo run --release -p nav-bench -- \
+  --poi ../data/compiled/lang_dai_hoc_poi54.navbin \
+  --roads ../data/compiled/lang_dai_hoc_roads.navbin
+\end{lstlisting}
+
+\begin{warnbox}[Lưu ý thứ tự tọa độ khi giả lập GPS trên Android Emulator]
+Lệnh \texttt{adb emu geo fix <lon> <lat>} yêu cầu truyền \textbf{kinh độ (\texttt{lon}) trước, vĩ độ (\texttt{lat}) sau}. Ví dụ để đặt vị trí tại Phúc Đạt Tower, thực thi:\\[3pt]
+\texttt{adb -s emulator-5554 emu geo fix 106.785631 10.891243}
+\end{warnbox}
+
+\subsection{Lộ trình mở rộng sang iOS (Phase 5)}
+
+Toàn bộ tầng tính toán và bản đồ nền đã sẵn sàng dùng chung cho iOS thông qua các bước sau:
+\begin{enumerate}
+  \item Chạy \texttt{./scripts/build\_ios\_rust.sh} trên máy macOS có Xcode (hoặc runner GitHub Actions \texttt{macos-latest}) để biên dịch \texttt{nav-ffi} cho 3 kiến trúc (\texttt{aarch64-apple-ios}, \texttt{aarch64-apple-ios-sim}, \texttt{x86\_64-apple-ios}) và đóng gói thành \texttt{mobile/ios/Frameworks/NavCore.xcframework}.
+  \item Nhúng trực tiếp \texttt{lang\_dai\_hoc\_roads.navbin} cùng thư mục \texttt{offline\_map/} (\texttt{lang\_dai\_hoc.mbtiles}, glyphs và sprites) vào App Bundle iOS.
+  \item Xây dựng giao diện SwiftUI kết hợp \textbf{MapLibre Native iOS} và dịch vụ vị trí \texttt{CLLocationManager} (\texttt{kCLLocationAccuracyBestForNavigation}), gọi các hàm C-ABI trong \texttt{nav\_ffi.h}.
+\end{enumerate}
+
+% ==============================================================================
+% PHỤ LỤC A: DANH SÁCH 54 ĐỊA ĐIỂM (POI)
+% ==============================================================================
+\newpage
+\section*{Phụ lục A: Danh sách đầy đủ 54 địa điểm (POI) trong hệ thống}
+\addcontentsline{toc}{section}{Phụ lục A: Danh sách đầy đủ 54 địa điểm (POI)}
+
+Bảng dưới đây liệt kê toàn bộ 54 địa điểm trích xuất từ tệp \texttt{lang\_dai\_hoc\_}\texttt{coordinates.geojson}, sắp xếp theo nhóm chức năng và tên hiển thị ngắn gọn trên ứng dụng.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}r l P{3.1cm} P{4.6cm} l@{}}
+\toprule
+\textbf{STT} & \textbf{Mã ID} & \textbf{Tên ngắn} & \textbf{Nhóm địa điểm} & \textbf{Tọa độ (Lat, Lon)} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{STT} & \textbf{Mã ID} & \textbf{Tên ngắn} & \textbf{Nhóm địa điểm} & \textbf{Tọa độ (Lat, Lon)} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\textit{Xem tiếp trang sau...}} \\
+\endfoot
+\bottomrule
+\endlastfoot
+\input{poi_appendix_table.tex}
+\end{longtable}
+}
+
+\end{document}

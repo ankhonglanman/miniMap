@@ -1,0 +1,13 @@
+[package]
+name = "nav-android-jni"
+version = "0.1.0"
+edition = "2021"
+description = "Direct zero-overhead JNI bindings exposing nav-core to Kotlin/Android"
+
+[lib]
+name = "nav_android"
+crate-type = ["cdylib"]
+
+[dependencies]
+nav-core = { path = "../nav-core" }
+jni = "0.21"

@@ -1,0 +1,7 @@
+[package]
+name = "nav-core"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency, zero-allocation navigation and routing core for Làng Đại học"
+
+[dependencies]

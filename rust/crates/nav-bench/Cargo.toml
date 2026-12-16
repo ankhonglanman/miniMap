@@ -1,0 +1,8 @@
+[package]
+name = "nav-bench"
+version = "0.1.0"
+edition = "2021"
+description = "Parity verification, zero-allocation proof, benchmarks, and GPS replay tests"
+
+[dependencies]
+nav-core = { path = "../nav-core" }

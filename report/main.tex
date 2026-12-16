@@ -1,0 +1,37 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage{hcmut}
+\usepackage[vietnamese]{babel}
+\usepackage{float}
+\usepackage[unicode,plainpages=false,pdfpagelabels]{hyperref}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue,
+    linkcolor=black,
+    citecolor=black
+}
+
+\graphicspath{{./}{Images/}}
+
+\begin{document}
+
+\hypersetup{pageanchor=false}
+\include{Sections/1-Title}
+\hypersetup{pageanchor=true}
+
+\tableofcontents
+\listoftables
+\listoffigures
+\newpage
+
+\include{Sections/2-Ch1-MoDau}
+\include{Sections/3-Ch2-CoSoLyThuyet}
+\include{Sections/4-Ch3-PhanTichThietKe}
+\include{Sections/5-Ch4-CaiDat}
+\include{Sections/6-Ch5-ThucNghiem}
+\FloatBarrier
+\include{Sections/7-Ch6-KetLuan}
+\include{Sections/8-References}
+\include{Sections/9-Appendix}
+
+\end{document}

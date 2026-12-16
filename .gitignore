@@ -1,0 +1,44 @@
+# Rust build artifacts
+rust/target/
+**/target/
+
+# Android Gradle & APK outputs
+mobile/android/app/build/
+mobile/android/build/
+mobile/android/.gradle/
+mobile/android/local.properties
+*.apk
+*.aab
+
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+
+# LaTeX intermediate files (keep source .tex/.sty, data CSVs, and final main.pdf)
+report/*.aux
+report/*.log
+report/*.toc
+report/*.lof
+report/*.lot
+report/*.out
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+report/Sections/*.aux
+
+# Unrelated legacy documents / slide assets in report/
+report/Các_phương_pháp_đối_chứng_và_đánh_giáhệ_thống_gợi_ý_sách/
+report/HCMUT_Slide__1_/
+report/slides/
+report/Images/attack_comparison.png
+report/Images/controller_pc_*.png
+report/Images/cooja_*.png
+report/Images/fdff_*.png
+report/Images/fni_*.png
+report/Images/iotlab_*.png
+
+# OS / Editor files
+.DS_Store
+*.swp
+*~

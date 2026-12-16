@@ -1,0 +1,421 @@
+\section{Cài đặt Chương trình}\label{sec:ch4}
+
+\subsection{Môi trường lập trình}
+Toàn bộ phần lõi thuật toán và chương trình đo hiệu năng được xây dựng và kiểm thử trong môi trường chuẩn hóa sau:
+\begin{itemize}
+    \item \textbf{Ngôn ngữ và trình biên dịch:} Rust phiên bản \texttt{rustc 1.99.1} (\texttt{edition = 2021}), biên dịch bằng cấu hình \texttt{--release} (bật tối ưu hóa LLVM mức \texttt{-O3}).
+    \item \textbf{Hệ điều hành và phần cứng thực nghiệm:} Linux kernel \texttt{7.0.0-48-generic} (\texttt{x86\_64}), bộ vi xử lý Intel Core i7-10850H ($2{,}70\text{ GHz}$, $12$ luồng phần cứng), RAM $30\text{ GiB}$.
+    \item \textbf{Phụ thuộc ngoài (\textit{Dependencies}):} Crate \texttt{nav-core} hoàn toàn độc lập (\textit{zero external dependencies}), chỉ sử dụng thư viện chuẩn \texttt{std} của Rust để bảo đảm tính di động trên cả máy chủ, máy trạm và thiết bị nhúng/di động.
+\end{itemize}
+
+\subsection{Cài đặt thuật toán Dijkstra và Ford--Fulkerson}
+Quá trình hiện thực hóa hai giải thuật trọng tâm tập trung vào tối ưu tốc độ truy cập bộ nhớ và loại bỏ chi phí khởi tạo lại giữa các lượt chạy:
+
+\paragraph{Tối ưu cho Dijkstra (\texttt{heap.rs}, \texttt{routing.rs}, \texttt{network\_flow.rs}):}
+Thay vì dùng cấu trúc chuẩn \texttt{BinaryHeap} có thể tạo sự khác biệt về kích thước khóa hoặc hành vi cấp phát lại bộ nhớ, chương trình tự cài đặt \texttt{QuaternaryMinHeap} tối ưu hóa bằng dịch bit (\texttt{(idx - 1) >> 2} để tìm cha, \texttt{(idx << 2) + 1} để tìm con đầu tiên). Trên biến thể CSR (\texttt{routing::dijkstra}), mọi mảng trạng thái đều nằm sẵn trong \texttt{SearchScratch}; biến \texttt{epoch} cho phép đặt lại trạng thái \textit{chưa thăm} và \textit{đã chốt} trong thời gian $O(1)$ thay vì dùng \texttt{fill(false)} tốn $O(V)$ cho mỗi truy vấn. Trong trường hợp đồ thị mạng tổng quát (\texttt{network\_flow::sp\_dijkstra}), thuật toán kiểm tra điều kiện trọng số không âm trước khi chạy để ngăn chặn sai số logic khi có cung âm.
+
+\paragraph{Tối ưu cho Ford--Fulkerson (\texttt{network\_flow.rs}):}
+Mạng thặng dư \texttt{ResidualNetwork} liên kết từng cặp cung xuôi -- ngược thông qua chỉ mục mảng \texttt{rev}. Thao tác đẩy luồng trên đường tăng tìm được bằng DFS trực tiếp trừ $c_f$ của cung \texttt{adj[u][i]} và cộng đồng thời cho cung đối \texttt{adj[arc.to][rev]}. Bên cạnh đó, hàm đệ quy \texttt{dfs\_augment} áp dụng kỹ thuật đánh dấu \texttt{visited[u] = epoch} cho mảng đánh dấu đỉnh đã thăm: mỗi lần bắt đầu tìm một đường tăng luồng mới chỉ cần tăng bộ đếm \texttt{epoch} lên $1$ thay vì cấp phát hoặc xóa sạch toàn bộ mảng \texttt{visited} ở mỗi vòng lặp tăng luồng. Sau khi DFS không còn đường tới $t$, hàm \texttt{finalize} chạy BFS trên phần đồ thị thặng dư còn dung lượng ($c_f > 0$) để xuất chính xác lát cắt cực tiểu và tự động kiểm tra hai bất biến: $\max |f| = c(S^*, T^*)$ và cân bằng luồng tại mọi nút trung gian.
+
+\subsection{Mô tả chi tiết các hàm chính}
+Bảng~\ref{tab:main-funcs} tổng hợp vai trò, tham số đầu vào/ra và độ phức tạp tính toán của các cấu trúc và hàm lõi thuộc \textbf{Dijkstra} và \textbf{Ford--Fulkerson}.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Đặc tả các cấu trúc và hàm lõi của thuật toán Dijkstra và Ford--Fulkerson.}
+\label{tab:main-funcs}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{4.0cm} >{\raggedright\arraybackslash}p{2.7cm} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{Tên hàm / Cấu trúc} & \textbf{Tệp (\texttt{nav-core/src/})} & \textbf{Chức năng và độ phức tạp} \\
+\midrule
+\texttt{QuaternaryMinHeap::push}, \texttt{pop} & \texttt{heap.rs} & Đẩy và rút cặp \texttt{(key, node)} có khóa nhỏ nhất trên heap 4 nhánh; độ phức tạp $O(\log_4 n)$, 0 cấp phát sau khởi tạo. \\
+\texttt{routing::dijkstra} & \texttt{routing.rs} & Tìm đường đi ngắn nhất trên đồ thị CSR dùng \texttt{SearchScratch}; độ phức tạp $O((V+E)\log V)$, 0 cấp phát heap/truy vấn. \\
+\texttt{network\_flow::sp\_dijkstra} & \texttt{network\_flow.rs} & Phiên bản Dijkstra trên \texttt{NetworkGraph} tổng quát, trả lỗi nếu phát hiện trọng số âm; độ phức tạp $O((V+E)\log V)$. \\
+\texttt{ResidualNetwork::build} & \texttt{network\_flow.rs} & Khởi tạo mạng thặng dư liên kết cặp cung \texttt{(u->v, rev)} cho cả cung có hướng và vô hướng; thời gian $O(V + E)$. \\
+\texttt{mf\_ford\_fulkerson}, \texttt{dfs\_augment} & \texttt{network\_flow.rs} & Tìm đường tăng luồng bằng DFS với đánh dấu \texttt{epoch} và cập nhật \texttt{cap}/\texttt{rev}; độ phức tạp $O(E \cdot |f^*|)$. \\
+\texttt{ResidualNetwork::finalize} & \texttt{network\_flow.rs} & Tổng hợp luồng từng cạnh, trích xuất lát cắt cực tiểu $S^*$ qua BFS và kiểm chứng bảo toàn luồng cùng $|f| = c(S^*, T^*)$. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Mã nguồn}\label{sec:source-code}
+Phần này trích dẫn nguyên văn mã nguồn lõi bằng Rust của riêng hai thuật toán trọng tâm theo đúng phạm vi đề tài: hàng đợi ưu tiên 4 nhánh cùng giải thuật \textbf{Dijkstra} (Listing~\ref{lst:heap}--\ref{lst:dijkstra-net}) và giải thuật \textbf{Ford--Fulkerson} kèm trích xuất, kiểm chứng Min-Cut (Listing~\ref{lst:residual}--\ref{lst:ford-fulkerson}).
+
+\begin{lstlisting}[style=RustStyle,caption={Cấu trúc hàng đợi ưu tiên 4 nhánh \texttt{QuaternaryMinHeap} (\texttt{rust/crates/nav-core/src/heap.rs}).},label={lst:heap}]
+#[derive(Debug, Clone)]
+pub struct QuaternaryMinHeap {
+    data: Vec<(i64, u32)>,
+}
+
+impl QuaternaryMinHeap {
+    pub fn with_capacity(cap: usize) -> Self {
+        Self { data: Vec::with_capacity(cap) }
+    }
+
+    #[inline]
+    pub fn clear(&mut self) { self.data.clear(); }
+
+    #[inline]
+    pub fn push(&mut self, key: i64, node: u32) {
+        let mut idx = self.data.len();
+        self.data.push((key, node));
+        while idx > 0 {
+            let parent = (idx - 1) >> 2;
+            if key < self.data[parent].0 {
+                self.data[idx] = self.data[parent];
+                idx = parent;
+            } else {
+                break;
+            }
+        }
+        self.data[idx] = (key, node);
+    }
+
+    #[inline]
+    pub fn pop(&mut self) -> Option<(i64, u32)> {
+        let len = self.data.len();
+        if len == 0 { return None; }
+        let min_item = self.data[0];
+        let last = self.data.pop().unwrap();
+        let new_len = len - 1;
+        if new_len > 0 {
+            let mut idx = 0;
+            loop {
+                let first_child = (idx << 2) + 1;
+                if first_child >= new_len { break; }
+                let end_child = (first_child + 4).min(new_len);
+                let mut best_child = first_child;
+                let mut best_key = self.data[first_child].0;
+                for c in (first_child + 1)..end_child {
+                    let k = self.data[c].0;
+                    if k < best_key {
+                        best_key = k;
+                        best_child = c;
+                    }
+                }
+                if best_key < last.0 {
+                    self.data[idx] = self.data[best_child];
+                    idx = best_child;
+                } else {
+                    break;
+                }
+            }
+            self.data[idx] = last;
+        }
+        Some(min_item)
+    }
+}
+\end{lstlisting}
+
+\begin{lstlisting}[style=RustStyle,caption={Thuật toán Dijkstra không cấp phát heap trên đồ thị CSR (\texttt{rust/crates/nav-core/src/routing.rs}).},label={lst:dijkstra-csr}]
+pub fn dijkstra(
+    graph: &CsrGraph,
+    scratch: &mut SearchScratch,
+    start: u32,
+    goal: u32,
+    metric: WeightMetric,
+) -> Option<RouteStats> {
+    if start >= graph.node_count || goal >= graph.node_count {
+        return None;
+    }
+    if start == goal {
+        scratch.path_buf.clear();
+        scratch.path_buf.push(start);
+        return Some(RouteStats {
+            total_cost: 0, total_dist_dm: 0,
+            total_dur_ds: 0, total_hv_dm: 0, expanded_nodes: 1,
+        });
+    }
+
+    let epoch = scratch.next_epoch();
+    let weights = fwd_weights(graph, metric);
+    let mut expanded = 0_u32;
+
+    let s = start as usize;
+    scratch.seen_epoch[s] = epoch;
+    scratch.g_score[s] = 0;
+    scratch.parent[s] = NONE_NODE;
+    scratch.heap.push(0, start);
+
+    let mut found = false;
+    while let Some((_, u)) = scratch.heap.pop() {
+        let ui = u as usize;
+        if scratch.closed_epoch[ui] == epoch { continue; }
+        scratch.closed_epoch[ui] = epoch;
+        expanded += 1;
+
+        if u == goal {
+            found = true;
+            break;
+        }
+
+        let g_u = scratch.g_score[ui];
+        let e_start = graph.fwd_offsets[ui] as usize;
+        let e_end = graph.fwd_offsets[ui + 1] as usize;
+        for e in e_start..e_end {
+            let v = graph.fwd_targets[e];
+            let vi = v as usize;
+            if scratch.closed_epoch[vi] == epoch { continue; }
+            let cand = g_u.saturating_add(weights[e]);
+            if scratch.seen_epoch[vi] != epoch || cand < scratch.g_score[vi] {
+                scratch.seen_epoch[vi] = epoch;
+                scratch.g_score[vi] = cand;
+                scratch.parent[vi] = u;
+                scratch.heap.push(cand as i64, v);
+            }
+        }
+    }
+
+    if !found { return None; }
+    let mut cur = goal;
+    while cur != NONE_NODE {
+        scratch.path_buf.push(cur);
+        cur = scratch.parent[cur as usize];
+    }
+    scratch.path_buf.reverse();
+    Some(summarize_path(graph, &scratch.path_buf, metric, expanded))
+}
+\end{lstlisting}
+
+\begin{lstlisting}[style=RustStyle,caption={Thuật toán Dijkstra trên đồ thị mạng tổng quát (\texttt{rust/crates/nav-core/src/network\_flow.rs}).},label={lst:dijkstra-net}]
+pub fn sp_dijkstra(
+    graph: &NetworkGraph,
+    s: usize,
+    t: usize,
+) -> Result<ShortestPathResult, &'static str> {
+    if graph.has_negative_weight() {
+        return Err("Dijkstra requires non-negative edge weights");
+    }
+    let n = graph.node_count();
+    if s >= n || t >= n {
+        return Err("Source or target node out of bounds");
+    }
+    if s == t {
+        return Ok(ShortestPathResult {
+            reachable: true, total_cost: Some(0), hops: 0,
+            expanded_nodes: 1, relaxations: 0,
+            negative_cycle: false, cycle_nodes: Vec::new(), path: vec![s],
+        });
+    }
+
+    let mut dist = vec![INF_COST; n];
+    let mut parent = vec![NONE_IDX; n];
+    let mut closed = vec![false; n];
+    let mut heap = QuaternaryMinHeap::with_capacity(n.max(16));
+    let mut expanded = 0usize;
+    let mut relaxations = 0usize;
+
+    dist[s] = 0;
+    heap.push(0, s as u32);
+
+    while let Some((d_u, u_u32)) = heap.pop() {
+        let u = u_u32 as usize;
+        if closed[u] || d_u > dist[u] { continue; }
+        closed[u] = true;
+        expanded += 1;
+        if u == t { break; }
+        for e in &graph.fwd[u] {
+            if closed[e.to] { continue; }
+            relaxations += 1;
+            let cand = d_u.saturating_add(e.weight);
+            if cand < dist[e.to] {
+                dist[e.to] = cand;
+                parent[e.to] = u;
+                heap.push(cand, e.to as u32);
+            }
+        }
+    }
+
+    if dist[t] >= INF_COST {
+        return Ok(ShortestPathResult {
+            reachable: false, total_cost: None, hops: 0,
+            expanded_nodes: expanded, relaxations,
+            negative_cycle: false, cycle_nodes: Vec::new(), path: Vec::new(),
+        });
+    }
+
+    let path = reconstruct_path(&parent, s, t);
+    let hops = path.len().saturating_sub(1);
+    Ok(ShortestPathResult {
+        reachable: true, total_cost: Some(dist[t]), hops,
+        expanded_nodes: expanded, relaxations,
+        negative_cycle: false, cycle_nodes: Vec::new(), path,
+    })
+}
+\end{lstlisting}
+
+\begin{lstlisting}[style=RustStyle,caption={Xây dựng mạng thặng dư và kiểm chứng Min-Cut (\texttt{rust/crates/nav-core/src/network\_flow.rs}).},label={lst:residual}]
+#[derive(Debug, Clone, Copy)]
+pub struct ResidualArc {
+    pub to: usize,
+    pub rev: usize,
+    pub cap: i64,
+}
+
+pub struct ResidualNetwork {
+    pub adj: Vec<Vec<ResidualArc>>,
+    edge_pairs: Vec<Option<(usize, usize, usize, usize, bool)>>,
+}
+
+impl ResidualNetwork {
+    pub fn build(graph: &NetworkGraph) -> Result<Self, &'static str> {
+        let n = graph.node_count();
+        let mut adj = vec![Vec::new(); n];
+        let mut edge_pairs = Vec::with_capacity(graph.edges.len());
+
+        for e in &graph.edges {
+            if e.capacity < 0 {
+                return Err("Negative edge capacity in flow network");
+            }
+            if e.u == e.v {
+                edge_pairs.push(None);
+                continue;
+            }
+            let f_pos = adj[e.u].len();
+            let r_pos = adj[e.v].len();
+            adj[e.u].push(ResidualArc { to: e.v, rev: r_pos, cap: e.capacity });
+            adj[e.v].push(ResidualArc {
+                to: e.u, rev: f_pos, cap: if e.directed { 0 } else { e.capacity },
+            });
+            edge_pairs.push(Some((e.u, f_pos, e.v, r_pos, e.directed)));
+        }
+        Ok(Self { adj, edge_pairs })
+    }
+
+    pub fn finalize(
+        &self, graph: &NetworkGraph, s: usize, t: usize,
+        total_flow: i64, augmentations: usize, phases: usize,
+    ) -> MaxFlowResult {
+        let n = graph.node_count();
+        let mut net_node_balance = vec![0_i64; n];
+        let mut edge_flows = Vec::with_capacity(graph.edges.len());
+
+        for (idx, e) in graph.edges.iter().enumerate() {
+            let flow = match self.edge_pairs[idx] {
+                None => 0,
+                Some((u, f_pos, _v, _r_pos, true)) => {
+                    let f = e.capacity - self.adj[u][f_pos].cap;
+                    net_node_balance[e.u] -= f;
+                    net_node_balance[e.v] += f;
+                    f
+                }
+                Some((u, f_pos, v, r_pos, false)) => {
+                    let f = (self.adj[v][r_pos].cap - self.adj[u][f_pos].cap) / 2;
+                    net_node_balance[e.u] -= f;
+                    net_node_balance[e.v] += f;
+                    f
+                }
+            };
+            edge_flows.push((e.u, e.v, flow, e.capacity));
+        }
+
+        let conservation_verified = net_node_balance
+            .iter()
+            .enumerate()
+            .all(|(v, &bal)| v == s || v == t || bal == 0)
+            && net_node_balance[s] == -total_flow
+            && net_node_balance[t] == total_flow;
+
+        // Extract (S, T) minimum cut by BFS on residual edges with cap > 0.
+        let mut reachable = vec![false; n];
+        let mut q = VecDeque::with_capacity(n);
+        reachable[s] = true;
+        q.push_back(s);
+        while let Some(u) = q.pop_front() {
+            for arc in &self.adj[u] {
+                if arc.cap > 0 && !reachable[arc.to] {
+                    reachable[arc.to] = true;
+                    q.push_back(arc.to);
+                }
+            }
+        }
+
+        let s_side: Vec<usize> = (0..n).filter(|&i| reachable[i]).collect();
+        let mut min_cut_edges = Vec::new();
+        let mut cut_cap = 0_i64;
+        for e in &graph.edges {
+            let crosses = if e.directed {
+                reachable[e.u] && !reachable[e.v]
+            } else {
+                reachable[e.u] != reachable[e.v]
+            };
+            if crosses {
+                min_cut_edges.push((e.u, e.v, e.capacity));
+                cut_cap = cut_cap.saturating_add(e.capacity);
+            }
+        }
+
+        MaxFlowResult {
+            max_flow: total_flow, min_cut_capacity: cut_cap,
+            min_cut_verified: total_flow == cut_cap, conservation_verified,
+            augmentations, phases, min_cut_s_side: s_side,
+            min_cut_edges, edge_flows,
+        }
+    }
+}
+\end{lstlisting}
+
+\begin{lstlisting}[style=RustStyle,caption={Thuật toán Ford--Fulkerson sử dụng DFS tăng luồng (\texttt{rust/crates/nav-core/src/network\_flow.rs}).},label={lst:ford-fulkerson}]
+pub fn mf_ford_fulkerson(
+    graph: &NetworkGraph,
+    s: usize,
+    t: usize,
+) -> Result<MaxFlowResult, &'static str> {
+    let n = graph.node_count();
+    if s == t || s >= n || t >= n {
+        return Err("Invalid source/target for max flow");
+    }
+    let mut net = ResidualNetwork::build(graph)?;
+    let mut total_flow = 0_i64;
+    let mut augmentations = 0_usize;
+
+    fn dfs_augment(
+        u: usize, t: usize, pushed: i64,
+        adj: &mut [Vec<ResidualArc>], visited: &mut [u32], epoch: u32,
+    ) -> i64 {
+        if u == t { return pushed; }
+        visited[u] = epoch;
+        for i in 0..adj[u].len() {
+            let arc = adj[u][i];
+            if arc.cap > 0 && visited[arc.to] != epoch {
+                let tr = dfs_augment(arc.to, t, pushed.min(arc.cap), adj, visited, epoch);
+                if tr > 0 {
+                    adj[u][i].cap -= tr;
+                    let rev = adj[u][i].rev;
+                    adj[arc.to][rev].cap += tr;
+                    return tr;
+                }
+            }
+        }
+        0
+    }
+
+    let mut visited = vec![0_u32; n];
+    let mut epoch = 0_u32;
+    loop {
+        epoch = epoch.wrapping_add(1);
+        if epoch == 0 {
+            visited.fill(0);
+            epoch = 1;
+        }
+        let pushed = dfs_augment(s, t, i64::MAX, &mut net.adj, &mut visited, epoch);
+        if pushed == 0 { break; }
+        total_flow = total_flow.saturating_add(pushed);
+        augmentations += 1;
+    }
+
+    Ok(net.finalize(graph, s, t, total_flow, augmentations, augmentations))
+}
+\end{lstlisting}
+
+\subsection{Xử lý lỗi và các trường hợp đặc biệt}
+Để tránh sai sót hoặc treo hệ thống khi đưa vào vận hành thực tế, cả hai giải thuật đều xử lý tường minh sáu tình huống biên sau:
+\begin{enumerate}
+    \item \textbf{Đỉnh nguồn trùng đích ($s = t$) hoặc vượt biên chỉ mục:} Đối với Dijkstra, $s = t$ trả về kết quả hợp lệ ngay với chi phí $0$ và $0$ bước nhảy; nếu chỉ mục vượt ngoài $|V|-1$, hệ thống trả về \texttt{None} hoặc lỗi biên. Đối với Ford--Fulkerson, $s = t$ là vô nghĩa về mặt lát cắt nên bị từ chối với thông báo lỗi rõ ràng.
+    \item \textbf{Đồ thị không liên thông (đích $t$ không tới được từ $s$):} Dijkstra trả về \texttt{reachable = false}, còn Ford--Fulkerson kết thúc an toàn với $\text{max\_flow} = 0$, $S^* = \{v : s \leadsto v\}$ và $\text{min\_cut\_capacity} = 0$.
+    \item \textbf{Cạnh có trọng số âm hoặc dung lượng âm:} Nếu đồ thị chứa cạnh có $w < 0$, Dijkstra phát hiện qua \texttt{has\_negative\_weight()} và từ chối chạy ngay để không trả về đường đi sai; tương tự, mạng luồng từ chối mọi cạnh có $c < 0$.
+    \item \textbf{Khuyên tự lặp (\textit{self-loop}) và đa cạnh song song:} Mạng thặng dư bỏ qua khuyên $(u, u)$ mà không làm sai lệch bậc cắt; với nhiều cạnh song song đi cùng giữa $(u, v)$, hệ thống bảo toàn từng cặp cung độc lập trong danh sách kề để cộng dồn đúng tổng băng thông.
+    \item \textbf{Liên kết vô hướng (hai chiều) trong bài toán Luồng cực đại:} Khi $G$ chứa cạnh vô hướng dung lượng $c$, mạng thặng dư khởi tạo $c_f(u, v) = c_f(v, u) = c$. Trong \texttt{finalize()}, lưu lượng ròng qua cạnh vô hướng được tính chuẩn xác theo công thức $f = (c_f^{\text{ngược}} - c_f^{\text{xuôi}}) / 2$, luôn bảo toàn $0 \le |f| \le c$ dù dòng chảy thực tế đổi chiều trong quá trình tăng luồng.
+    \item \textbf{Tràn số học và tràn bộ đếm \texttt{epoch}:} Phép cộng khoảng cách và luồng dùng \texttt{saturating\_add} thay cho phép cộng thô để loại trừ tràn số nguyên có dấu/không dấu khi gặp đồ thị lớn; riêng bộ đếm \texttt{epoch} tự động xóa mảng khi tiến sát ngưỡng \texttt{u32::MAX - 1}.
+\end{enumerate}

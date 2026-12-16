@@ -1,0 +1,379 @@
+source,target,source_name,target_name,haversine_m,road_distance_m,road_duration_s,detour_ratio,in_mst
+hcmut_cs2,hcmiu,HCMUT CS2,HCMIU,533.7,1446.5,221.2,2.710,False
+hcmiu,hcmut_cs2,HCMIU,HCMUT CS2,533.7,1449.8,204.2,2.717,False
+hcmut_cs2,dhannd,HCMUT CS2,ĐH An ninh,862.5,1678.5,227.6,1.946,False
+dhannd,hcmut_cs2,ĐH An ninh,HCMUT CS2,862.5,1077.6,147.7,1.249,False
+hcmut_cs2,ktx_khu_a,HCMUT CS2,KTX Khu A,313.6,1483.3,195.6,4.730,False
+ktx_khu_a,hcmut_cs2,KTX Khu A,HCMUT CS2,313.6,1439.5,198.5,4.590,False
+hcmut_cs2,tt_tdtt_dhqg,HCMUT CS2,TT TDTT,631.6,1455.6,227.2,2.305,True
+tt_tdtt_dhqg,hcmut_cs2,TT TDTT,HCMUT CS2,631.6,1272.0,198.5,2.014,True
+hcmut_cs2,cinestar_sinh_vien,HCMUT CS2,Cinestar NVHSV,753.5,1636.6,241.9,2.172,False
+cinestar_sinh_vien,hcmut_cs2,Cinestar NVHSV,HCMUT CS2,753.5,1576.0,220.6,2.092,False
+hcmut_cs2,com_chay_8k,HCMUT CS2,Cơm Chay 8k,875.1,1619.3,217.9,1.850,True
+com_chay_8k,hcmut_cs2,Cơm Chay 8k,HCMUT CS2,875.1,1113.3,148.3,1.272,True
+hcmus_cs2,hcmiu,HCMUS CS2,HCMIU,520.9,664.0,120.5,1.275,True
+hcmiu,hcmus_cs2,HCMIU,HCMUS CS2,520.9,643.0,118.1,1.234,True
+hcmus_cs2,ptnk_cs2,HCMUS CS2,PTNK CS2,327.6,524.3,100.1,1.600,True
+ptnk_cs2,hcmus_cs2,PTNK CS2,HCMUS CS2,327.6,661.0,122.6,2.018,True
+hcmus_cs2,doc_shakespeare,HCMUS CS2,Dốc Shakespeare,419.6,923.0,128.7,2.200,False
+doc_shakespeare,hcmus_cs2,Dốc Shakespeare,HCMUS CS2,419.6,923.0,130.0,2.200,False
+hcmus_cs2,cinestar_sinh_vien,HCMUS CS2,Cinestar NVHSV,424.4,931.7,152.1,2.195,False
+cinestar_sinh_vien,hcmus_cs2,Cinestar NVHSV,HCMUS CS2,424.4,997.0,172.1,2.349,False
+hcmus_cs2,mi_cay_naga,HCMUS CS2,Mì Cay Naga,251.3,289.9,54.4,1.154,True
+mi_cay_naga,hcmus_cs2,Mì Cay Naga,HCMUS CS2,251.3,290.5,51.3,1.156,True
+hcmussh_cs2,ush,HCMUSSH CS2,ĐH TDTT,505.6,766.6,144.4,1.516,False
+ush,hcmussh_cs2,ĐH TDTT,HCMUSSH CS2,505.6,804.4,162.9,1.591,False
+hcmussh_cs2,nha_dieu_hanh_dhqg,HCMUSSH CS2,Nhà Điều hành,464.3,726.2,152.7,1.564,False
+nha_dieu_hanh_dhqg,hcmussh_cs2,Nhà Điều hành,HCMUSSH CS2,464.3,763.9,163.9,1.645,False
+hcmussh_cs2,thu_vien_trung_tam,HCMUSSH CS2,Thư viện Trung tâm,439.1,686.0,141.9,1.562,True
+thu_vien_trung_tam,hcmussh_cs2,Thư viện Trung tâm,HCMUSSH CS2,439.1,723.6,152.8,1.648,True
+hcmussh_cs2,itp,HCMUSSH CS2,ITP,711.8,963.0,152.1,1.353,False
+itp,hcmussh_cs2,ITP,HCMUSSH CS2,711.8,1000.9,171.3,1.406,False
+hcmussh_cs2,dormitory_coffee,HCMUSSH CS2,Dormitory Coffee,423.9,1366.4,219.5,3.223,True
+dormitory_coffee,hcmussh_cs2,Dormitory Coffee,HCMUSSH CS2,423.9,1115.5,196.0,2.632,True
+hcmussh_cs2,com_chay_8k,HCMUSSH CS2,Cơm Chay 8k,480.5,1290.8,171.9,2.686,False
+com_chay_8k,hcmussh_cs2,Cơm Chay 8k,HCMUSSH CS2,480.5,1891.1,263.9,3.936,False
+hcmussh_cs2,ga_metro_dhqg,HCMUSSH CS2,Ga ĐHQG,489.1,6733.2,499.0,13.767,False
+ga_metro_dhqg,hcmussh_cs2,Ga ĐHQG,HCMUSSH CS2,489.1,2034.2,248.3,4.159,False
+hcmiu,uhs,HCMIU,UHS,1274.9,1843.6,254.4,1.446,False
+uhs,hcmiu,UHS,HCMIU,1274.9,1513.8,216.4,1.187,False
+hcmiu,hcmuaf,HCMIU,ĐH Nông Lâm,1432.4,1772.9,209.1,1.238,False
+hcmuaf,hcmiu,ĐH Nông Lâm,HCMIU,1432.4,1781.4,214.4,1.244,False
+hcmiu,dhannd,HCMIU,ĐH An ninh,702.2,902.4,138.9,1.285,False
+dhannd,hcmiu,ĐH An ninh,HCMIU,702.2,947.4,149.4,1.349,False
+hcmiu,ier,HCMIU,IER,1583.7,2184.8,324.1,1.380,False
+ier,hcmiu,IER,HCMIU,1583.7,2097.8,299.7,1.325,False
+hcmiu,ptnk_cs2,HCMIU,PTNK CS2,245.8,604.8,126.5,2.461,False
+ptnk_cs2,hcmiu,PTNK CS2,HCMIU,245.8,796.8,163.0,3.242,False
+hcmiu,nha_van_hoa_sinh_vien,HCMIU,NVHSV,289.7,574.1,123.4,1.982,False
+nha_van_hoa_sinh_vien,hcmiu,NVHSV,HCMIU,289.7,660.4,143.2,2.280,False
+hcmiu,tt_gdqp_an,HCMIU,TT GDQP-AN,1345.2,2005.9,302.6,1.491,False
+tt_gdqp_an,hcmiu,TT GDQP-AN,HCMIU,1345.2,2048.1,329.2,1.523,False
+hcmiu,tt_tdtt_dhqg,HCMIU,TT TDTT,1160.5,2285.6,319.1,1.969,False
+tt_tdtt_dhqg,hcmiu,TT TDTT,HCMIU,1160.5,2085.6,306.7,1.797,False
+hcmiu,ho_da_01,HCMIU,Hồ Đá,968.2,931.9,132.0,0.963,False
+ho_da_01,hcmiu,Hồ Đá,HCMIU,968.2,1000.2,152.3,1.033,False
+hcmiu,doc_shakespeare,HCMIU,Dốc Shakespeare,452.9,562.4,85.8,1.242,True
+doc_shakespeare,hcmiu,Dốc Shakespeare,HCMIU,452.9,583.4,93.1,1.288,True
+hcmiu,cinestar_sinh_vien,HCMIU,Cinestar NVHSV,264.8,549.2,119.6,2.074,True
+cinestar_sinh_vien,hcmiu,Cinestar NVHSV,HCMIU,264.8,635.5,137.9,2.400,True
+hcmiu,student_station_coffee,HCMIU,Student Station,368.5,728.3,146.1,1.976,True
+student_station_coffee,hcmiu,Student Station,HCMIU,368.5,485.6,102.6,1.318,True
+hcmiu,bobapop_lang_dai_hoc,HCMIU,BoBaPop,388.9,707.8,141.1,1.820,False
+bobapop_lang_dai_hoc,hcmiu,BoBaPop,HCMIU,388.9,506.1,107.6,1.301,False
+hcmiu,dormitory_coffee,HCMIU,Dormitory Coffee,429.9,663.3,130.4,1.543,False
+dormitory_coffee,hcmiu,Dormitory Coffee,HCMIU,429.9,550.6,118.3,1.281,False
+hcmiu,mi_cay_naga,HCMIU,Mì Cay Naga,408.5,661.2,126.3,1.619,False
+mi_cay_naga,hcmiu,Mì Cay Naga,HCMIU,408.5,647.9,113.0,1.586,False
+hcmiu,com_chay_8k,HCMIU,Cơm Chay 8k,644.4,843.1,129.2,1.308,False
+com_chay_8k,hcmiu,Cơm Chay 8k,HCMIU,644.4,983.1,150.0,1.526,False
+uit,ush,UIT,ĐH TDTT,857.1,2389.4,276.6,2.788,False
+ush,uit,ĐH TDTT,UIT,857.1,6254.3,499.9,7.297,False
+uit,ktx_khu_a,UIT,KTX Khu A,1068.6,5800.7,452.4,5.428,False
+ktx_khu_a,uit,KTX Khu A,UIT,1068.6,1714.3,187.0,1.604,False
+uit,nha_dieu_hanh_dhqg,UIT,Nhà Điều hành,784.6,2271.7,288.7,2.895,False
+nha_dieu_hanh_dhqg,uit,Nhà Điều hành,UIT,784.6,6136.6,505.3,7.821,False
+uit,thu_vien_trung_tam,UIT,Thư viện Trung tâm,778.4,2218.6,272.6,2.850,False
+thu_vien_trung_tam,uit,Thư viện Trung tâm,UIT,778.4,6083.5,495.8,7.815,False
+uit,itp,UIT,ITP,1027.0,2053.7,237.3,2.000,False
+itp,uit,ITP,UIT,1027.0,5918.5,460.6,5.763,False
+uit,sieu_thi_621,UIT,Siêu thị 621,667.5,5032.6,362.8,7.539,False
+sieu_thi_621,uit,Siêu thị 621,UIT,667.5,1105.8,117.6,1.657,False
+uit,ga_metro_dhqg,UIT,Ga ĐHQG,475.2,727.1,107.9,1.530,True
+ga_metro_dhqg,uit,Ga ĐHQG,UIT,475.2,5236.7,376.6,11.020,True
+uit,ben_xe_buyt_khu_a,UIT,Bến xe buýt Khu A,681.9,5196.3,385.0,7.620,False
+ben_xe_buyt_khu_a,uit,Bến xe buýt Khu A,UIT,681.9,1269.6,136.5,1.862,False
+uit,ben_xe_mien_dong_moi,UIT,Bến xe Miền Đông Mới,1783.5,6717.8,496.9,3.767,False
+ben_xe_mien_dong_moi,uit,Bến xe Miền Đông Mới,UIT,1783.5,3767.5,380.8,2.112,False
+uit,bv_ung_buou_cs2,UIT,BV Ung bướu CS2,659.8,4792.3,389.9,7.263,False
+bv_ung_buou_cs2,uit,BV Ung bướu CS2,UIT,659.8,2149.1,284.9,3.257,False
+uel,ktx_co_may,UEL,KTX Cỏ May,1276.1,2724.4,323.1,2.135,False
+ktx_co_may,uel,KTX Cỏ May,UEL,1276.1,2196.1,274.3,1.721,False
+uel,ier,UEL,IER,1254.3,1918.9,294.3,1.530,False
+ier,uel,IER,UEL,1254.3,3324.5,458.7,2.650,False
+uel,galaxy_linh_trung,UEL,Galaxy Linh Trung,430.7,910.9,177.4,2.115,False
+galaxy_linh_trung,uel,Galaxy Linh Trung,UEL,430.7,1334.3,196.7,3.098,False
+uel,highlands_linh_trung,UEL,Highlands Linh Trung,404.1,740.2,151.1,1.832,True
+highlands_linh_trung,uel,Highlands Linh Trung,UEL,404.1,1163.5,169.2,2.879,True
+uel,tiem_lau_nha_boi,UEL,Tiệm lẩu nhà Bối,434.9,698.6,117.5,1.606,True
+tiem_lau_nha_boi,uel,Tiệm lẩu nhà Bối,UEL,434.9,907.8,144.1,2.087,True
+uel,coopxtra_linh_trung,UEL,Co.opXtra Linh Trung,424.8,771.7,158.6,1.817,False
+coopxtra_linh_trung,uel,Co.opXtra Linh Trung,UEL,424.8,1195.1,176.7,2.813,False
+uhs,tt_gdqp_an,UHS,TT GDQP-AN,454.9,639.7,152.3,1.406,True
+tt_gdqp_an,uhs,TT GDQP-AN,UHS,454.9,962.8,197.3,2.117,True
+uhs,ho_da_01,UHS,Hồ Đá,690.9,1328.6,171.4,1.923,True
+ho_da_01,uhs,Hồ Đá,UHS,690.9,1466.3,205.2,2.122,True
+uhs,doc_shakespeare,UHS,Dốc Shakespeare,977.6,1388.0,183.3,1.420,False
+doc_shakespeare,uhs,Dốc Shakespeare,UHS,977.6,1459.5,195.5,1.493,False
+uhs,com_chay_8k,UHS,Cơm Chay 8k,1914.3,2043.5,265.2,1.067,False
+com_chay_8k,uhs,Cơm Chay 8k,UHS,1914.3,2099.4,265.7,1.097,False
+hcmuaf,ktx_co_may,ĐH Nông Lâm,KTX Cỏ May,292.6,474.7,89.3,1.622,True
+ktx_co_may,hcmuaf,KTX Cỏ May,ĐH Nông Lâm,292.6,474.7,90.0,1.622,True
+hcmuaf,itp,ĐH Nông Lâm,ITP,720.3,2247.2,250.3,3.120,False
+itp,hcmuaf,ITP,ĐH Nông Lâm,720.3,1642.9,184.0,2.281,False
+hcmuaf,ho_da_01,ĐH Nông Lâm,Hồ Đá,1307.1,1966.2,219.4,1.504,False
+ho_da_01,hcmuaf,Hồ Đá,ĐH Nông Lâm,1307.1,1947.7,218.4,1.490,False
+hcmuaf,doc_shakespeare,ĐH Nông Lâm,Dốc Shakespeare,1223.1,1596.7,173.2,1.305,True
+doc_shakespeare,hcmuaf,Dốc Shakespeare,ĐH Nông Lâm,1223.1,1530.8,159.2,1.252,True
+hcmuaf,galaxy_linh_trung,ĐH Nông Lâm,Galaxy Linh Trung,1491.0,2289.3,183.0,1.535,False
+galaxy_linh_trung,hcmuaf,Galaxy Linh Trung,ĐH Nông Lâm,1491.0,2055.0,164.9,1.378,False
+hcmuaf,highlands_linh_trung,ĐH Nông Lâm,Highlands Linh Trung,1517.7,2118.6,156.7,1.396,False
+highlands_linh_trung,hcmuaf,Highlands Linh Trung,ĐH Nông Lâm,1517.7,2187.4,154.9,1.441,False
+hcmuaf,com_chay_8k,ĐH Nông Lâm,Cơm Chay 8k,1610.3,1944.3,193.8,1.207,False
+com_chay_8k,hcmuaf,Cơm Chay 8k,ĐH Nông Lâm,1610.3,2481.6,278.1,1.541,False
+hcmuaf,coopxtra_linh_trung,ĐH Nông Lâm,Co.opXtra Linh Trung,1516.0,2150.1,164.2,1.418,False
+coopxtra_linh_trung,hcmuaf,Co.opXtra Linh Trung,ĐH Nông Lâm,1516.0,2218.9,162.4,1.464,False
+ush,nha_dieu_hanh_dhqg,ĐH TDTT,Nhà Điều hành,343.1,561.4,144.1,1.636,False
+nha_dieu_hanh_dhqg,ush,Nhà Điều hành,ĐH TDTT,343.1,573.8,146.4,1.672,False
+ush,thu_vien_trung_tam,ĐH TDTT,Thư viện Trung tâm,252.7,521.2,133.3,2.063,True
+thu_vien_trung_tam,ush,Thư viện Trung tâm,ĐH TDTT,252.7,533.6,135.3,2.112,True
+ush,itp,ĐH TDTT,ITP,466.7,598.0,117.1,1.281,False
+itp,ush,ITP,ĐH TDTT,466.7,598.0,119.0,1.281,False
+ush,com_chay_8k,ĐH TDTT,Cơm Chay 8k,911.3,1447.0,205.0,1.588,False
+com_chay_8k,ush,Cơm Chay 8k,ĐH TDTT,911.3,1967.6,270.9,2.159,False
+ush,ga_metro_dhqg,ĐH TDTT,Ga ĐHQG,868.4,6368.2,464.0,7.333,False
+ga_metro_dhqg,ush,Ga ĐHQG,ĐH TDTT,868.4,1631.3,196.0,1.879,False
+dhannd,nha_van_hoa_sinh_vien,ĐH An ninh,NVHSV,560.6,1001.2,144.9,1.786,False
+nha_van_hoa_sinh_vien,dhannd,NVHSV,ĐH An ninh,560.6,764.0,125.1,1.363,False
+dhannd,cinestar_sinh_vien,ĐH An ninh,Cinestar NVHSV,575.7,1072.0,152.2,1.862,False
+cinestar_sinh_vien,dhannd,Cinestar NVHSV,ĐH An ninh,575.7,834.9,131.0,1.450,False
+dhannd,dormitory_coffee,ĐH An ninh,Dormitory Coffee,652.7,1251.6,172.2,1.918,False
+dormitory_coffee,dhannd,Dormitory Coffee,ĐH An ninh,652.7,596.3,95.3,0.914,False
+dhannd,com_chay_8k,ĐH An ninh,Cơm Chay 8k,111.1,781.8,104.1,7.037,True
+com_chay_8k,dhannd,Cơm Chay 8k,ĐH An ninh,111.1,59.3,9.7,0.534,True
+ktx_khu_a,tt_tdtt_dhqg,KTX Khu A,TT TDTT,542.3,946.0,149.6,1.744,True
+tt_tdtt_dhqg,ktx_khu_a,TT TDTT,KTX Khu A,542.3,849.5,125.8,1.566,True
+ktx_khu_a,sieu_thi_621,KTX Khu A,Siêu thị 621,529.8,608.5,69.4,1.149,False
+sieu_thi_621,ktx_khu_a,Siêu thị 621,KTX Khu A,529.8,768.1,89.6,1.450,False
+ktx_khu_a,ben_xe_buyt_khu_a,KTX Khu A,Bến xe buýt Khu A,456.9,444.8,50.5,0.974,True
+ben_xe_buyt_khu_a,ktx_khu_a,Bến xe buýt Khu A,KTX Khu A,456.9,669.1,88.9,1.464,True
+ktx_khu_a,ben_xe_mien_dong_moi,KTX Khu A,Bến xe Miền Đông Mới,931.3,2957.5,330.5,3.176,False
+ben_xe_mien_dong_moi,ktx_khu_a,Bến xe Miền Đông Mới,KTX Khu A,931.3,3630.9,381.0,3.899,False
+ktx_khu_a,bv_ung_buou_cs2,KTX Khu A,BV Ung bướu CS2,941.1,1738.1,214.1,1.847,False
+bv_ung_buou_cs2,ktx_khu_a,BV Ung bướu CS2,KTX Khu A,941.1,2012.5,285.1,2.138,False
+ktx_khu_b,jiangnam_coffee,KTX Khu B,Jiangnam Coffee,255.6,949.9,153.5,3.716,False
+jiangnam_coffee,ktx_khu_b,Jiangnam Coffee,KTX Khu B,255.6,952.2,149.3,3.725,False
+ktx_khu_b,six_coffee,KTX Khu B,Six Coffee,237.8,795.9,134.7,3.347,False
+six_coffee,ktx_khu_b,Six Coffee,KTX Khu B,237.8,798.2,129.3,3.357,False
+ktx_khu_b,bun_dau_thi_no_cs5,KTX Khu B,Bún đậu Thị Nở,229.7,848.8,140.7,3.695,False
+bun_dau_thi_no_cs5,ktx_khu_b,Bún đậu Thị Nở,KTX Khu B,229.7,851.1,135.3,3.705,False
+ktx_khu_b,bun_dau_thang_bom_3,KTX Khu B,Bún đậu Thằng Bờm 3,254.1,430.1,81.4,1.693,True
+bun_dau_thang_bom_3,ktx_khu_b,Bún đậu Thằng Bờm 3,KTX Khu B,254.1,430.1,82.2,1.693,True
+ktx_khu_b,bun_dau_ganh_cn2,KTX Khu B,Bún đậu Gánh CN2,253.0,712.5,125.4,2.816,True
+bun_dau_ganh_cn2,ktx_khu_b,Bún đậu Gánh CN2,KTX Khu B,253.0,714.8,120.0,2.825,True
+ktx_khu_b,ben_xe_buyt_khu_b,KTX Khu B,Bến xe buýt Khu B,244.3,355.4,82.1,1.455,True
+ben_xe_buyt_khu_b,ktx_khu_b,Bến xe buýt Khu B,KTX Khu B,244.3,355.4,73.3,1.455,True
+ktx_co_may,doc_shakespeare,KTX Cỏ May,Dốc Shakespeare,1363.7,2071.4,263.2,1.519,False
+doc_shakespeare,ktx_co_may,Dốc Shakespeare,KTX Cỏ May,1363.7,2005.5,248.5,1.471,False
+ktx_co_may,highlands_linh_trung,KTX Cỏ May,Highlands Linh Trung,1547.5,2143.4,204.9,1.385,False
+highlands_linh_trung,ktx_co_may,Highlands Linh Trung,KTX Cỏ May,1547.5,2212.1,197.6,1.429,False
+ktx_co_may,coopxtra_linh_trung,KTX Cỏ May,Co.opXtra Linh Trung,1538.0,2174.9,212.4,1.414,False
+coopxtra_linh_trung,ktx_co_may,Co.opXtra Linh Trung,KTX Cỏ May,1538.0,2243.6,205.1,1.459,False
+phuc_dat_tower,tt_gdqp_an,Phúc Đạt Tower,TT GDQP-AN,1757.5,2804.8,308.4,1.596,False
+tt_gdqp_an,phuc_dat_tower,TT GDQP-AN,Phúc Đạt Tower,1757.5,2498.5,278.8,1.422,False
+phuc_dat_tower,jiangnam_coffee,Phúc Đạt Tower,Jiangnam Coffee,704.5,1000.7,160.9,1.420,False
+jiangnam_coffee,phuc_dat_tower,Jiangnam Coffee,Phúc Đạt Tower,704.5,1097.1,170.2,1.557,False
+phuc_dat_tower,kophin_coffee,Phúc Đạt Tower,Kôphin Coffee,712.8,879.3,103.2,1.234,True
+kophin_coffee,phuc_dat_tower,Kôphin Coffee,Phúc Đạt Tower,712.8,975.7,116.5,1.369,True
+phuc_dat_tower,highlands_go_di_an,Phúc Đạt Tower,Highlands GO! Dĩ An,1089.4,1134.5,106.0,1.041,True
+highlands_go_di_an,phuc_dat_tower,Highlands GO! Dĩ An,Phúc Đạt Tower,1089.4,1337.7,129.4,1.228,True
+phuc_dat_tower,cho_dong_hoa,Phúc Đạt Tower,Chợ Đông Hòa,109.4,285.1,45.7,2.606,True
+cho_dong_hoa,phuc_dat_tower,Chợ Đông Hòa,Phúc Đạt Tower,109.4,172.3,41.3,1.575,True
+phuc_dat_tower,go_di_an,Phúc Đạt Tower,GO! Dĩ An,1089.3,1120.5,107.4,1.029,False
+go_di_an,phuc_dat_tower,GO! Dĩ An,Phúc Đạt Tower,1089.3,1356.2,133.9,1.245,False
+ier,nha_van_hoa_sinh_vien,IER,NVHSV,1561.6,2390.3,335.1,1.531,False
+nha_van_hoa_sinh_vien,ier,NVHSV,IER,1561.6,2563.7,383.4,1.642,False
+ier,ho_da_01,IER,Hồ Đá,955.6,1473.8,211.5,1.542,True
+ho_da_01,ier,Hồ Đá,IER,955.6,1252.9,192.1,1.311,True
+ier,doc_shakespeare,IER,Dốc Shakespeare,1192.9,1514.4,206.6,1.270,False
+doc_shakespeare,ier,Dốc Shakespeare,IER,1192.9,1622.5,238.3,1.360,False
+ier,cinestar_sinh_vien,IER,Cinestar NVHSV,1553.8,2365.4,331.3,1.522,False
+cinestar_sinh_vien,ier,Cinestar NVHSV,IER,1553.8,2538.8,378.1,1.634,False
+ier,bun_dau_ganh_cn2,IER,Bún đậu Gánh CN2,739.0,2438.6,328.5,3.300,True
+bun_dau_ganh_cn2,ier,Bún đậu Gánh CN2,IER,739.0,1058.0,167.6,1.432,True
+ptnk_cs2,doc_shakespeare,PTNK CS2,Dốc Shakespeare,242.1,1055.8,171.2,4.361,False
+doc_shakespeare,ptnk_cs2,Dốc Shakespeare,PTNK CS2,242.1,884.7,138.4,3.654,False
+ptnk_cs2,cinestar_sinh_vien,PTNK CS2,Cinestar NVHSV,338.7,1064.5,194.6,3.143,False
+cinestar_sinh_vien,ptnk_cs2,Cinestar NVHSV,PTNK CS2,338.7,958.7,180.5,2.831,False
+ptnk_cs2,mi_cay_naga,PTNK CS2,Mì Cay Naga,343.4,679.2,123.3,1.978,False
+mi_cay_naga,ptnk_cs2,Mì Cay Naga,PTNK CS2,343.4,508.2,85.1,1.480,False
+nha_dieu_hanh_dhqg,thu_vien_trung_tam,Nhà Điều hành,Thư viện Trung tâm,91.4,157.7,48.5,1.725,True
+thu_vien_trung_tam,nha_dieu_hanh_dhqg,Thư viện Trung tâm,Nhà Điều hành,91.4,157.7,41.9,1.725,True
+nha_dieu_hanh_dhqg,itp,Nhà Điều hành,ITP,247.5,480.3,122.5,1.941,False
+itp,nha_dieu_hanh_dhqg,ITP,Nhà Điều hành,247.5,480.3,131.1,1.941,False
+nha_dieu_hanh_dhqg,com_chay_8k,Nhà Điều hành,Cơm Chay 8k,944.3,1406.4,206.0,1.489,False
+com_chay_8k,nha_dieu_hanh_dhqg,Cơm Chay 8k,Nhà Điều hành,944.3,1927.3,279.2,2.041,False
+nha_dieu_hanh_dhqg,ga_metro_dhqg,Nhà Điều hành,Ga ĐHQG,616.1,6250.5,469.4,10.145,False
+ga_metro_dhqg,nha_dieu_hanh_dhqg,Ga ĐHQG,Nhà Điều hành,616.1,1513.6,208.1,2.457,False
+thu_vien_trung_tam,itp,Thư viện Trung tâm,ITP,292.5,427.2,113.0,1.461,True
+itp,thu_vien_trung_tam,ITP,Thư viện Trung tâm,292.5,427.2,115.0,1.461,True
+thu_vien_trung_tam,com_chay_8k,Thư viện Trung tâm,Cơm Chay 8k,911.9,1366.2,194.9,1.498,False
+com_chay_8k,thu_vien_trung_tam,Cơm Chay 8k,Thư viện Trung tâm,911.9,1887.1,268.4,2.069,False
+thu_vien_trung_tam,ga_metro_dhqg,Thư viện Trung tâm,Ga ĐHQG,666.5,6197.4,459.9,9.298,False
+ga_metro_dhqg,thu_vien_trung_tam,Ga ĐHQG,Thư viện Trung tâm,666.5,1460.5,192.0,2.191,False
+nha_van_hoa_sinh_vien,ho_da_01,NVHSV,Hồ Đá,1120.8,1310.8,191.3,1.170,False
+ho_da_01,nha_van_hoa_sinh_vien,Hồ Đá,NVHSV,1120.8,1292.8,187.7,1.153,False
+nha_van_hoa_sinh_vien,doc_shakespeare,NVHSV,Dốc Shakespeare,602.4,941.2,145.1,1.562,False
+doc_shakespeare,nha_van_hoa_sinh_vien,Dốc Shakespeare,NVHSV,602.4,875.9,128.5,1.454,False
+nha_van_hoa_sinh_vien,cinestar_sinh_vien,NVHSV,Cinestar NVHSV,26.1,192.6,58.8,7.379,True
+cinestar_sinh_vien,nha_van_hoa_sinh_vien,Cinestar NVHSV,NVHSV,26.1,192.6,54.8,7.379,True
+nha_van_hoa_sinh_vien,student_station_coffee,NVHSV,Student Station,138.1,808.3,159.9,5.853,False
+student_station_coffee,nha_van_hoa_sinh_vien,Student Station,NVHSV,138.1,576.5,103.4,4.175,False
+nha_van_hoa_sinh_vien,bobapop_lang_dai_hoc,NVHSV,BoBaPop,149.6,787.8,154.9,5.266,False
+bobapop_lang_dai_hoc,nha_van_hoa_sinh_vien,BoBaPop,NVHSV,149.6,597.0,108.4,3.991,False
+nha_van_hoa_sinh_vien,dormitory_coffee,NVHSV,Dormitory Coffee,169.7,743.3,144.2,4.380,False
+dormitory_coffee,nha_van_hoa_sinh_vien,Dormitory Coffee,NVHSV,169.7,641.5,119.1,3.780,False
+nha_van_hoa_sinh_vien,com_chay_8k,NVHSV,Cơm Chay 8k,469.4,704.8,115.4,1.501,True
+com_chay_8k,nha_van_hoa_sinh_vien,Cơm Chay 8k,NVHSV,469.4,1036.9,145.5,2.209,True
+tt_gdqp_an,ho_da_01,TT GDQP-AN,Hồ Đá,1071.1,1862.9,284.2,1.739,False
+ho_da_01,tt_gdqp_an,Hồ Đá,TT GDQP-AN,1071.1,1628.6,253.4,1.520,False
+tt_gdqp_an,doc_shakespeare,TT GDQP-AN,Dốc Shakespeare,1189.5,1922.3,296.1,1.616,False
+doc_shakespeare,tt_gdqp_an,Dốc Shakespeare,TT GDQP-AN,1189.5,1621.9,243.7,1.364,False
+itp,ga_metro_dhqg,ITP,Ga ĐHQG,796.4,6032.5,424.7,7.575,False
+ga_metro_dhqg,itp,Ga ĐHQG,ITP,796.4,1295.6,156.7,1.627,False
+tt_tdtt_dhqg,sieu_thi_621,TT TDTT,Siêu thị 621,1003.4,1813.6,176.6,1.807,False
+sieu_thi_621,tt_tdtt_dhqg,Siêu thị 621,TT TDTT,1003.4,1382.8,186.0,1.378,False
+tt_tdtt_dhqg,ben_xe_buyt_khu_a,TT TDTT,Bến xe buýt Khu A,951.2,1294.3,176.3,1.361,False
+ben_xe_buyt_khu_a,tt_tdtt_dhqg,Bến xe buýt Khu A,TT TDTT,951.2,1283.8,178.4,1.350,False
+ho_da_01,doc_shakespeare,Hồ Đá,Dốc Shakespeare,524.3,416.8,59.2,0.795,True
+doc_shakespeare,ho_da_01,Dốc Shakespeare,Hồ Đá,524.3,369.5,46.2,0.705,True
+ho_da_01,cinestar_sinh_vien,Hồ Đá,Cinestar NVHSV,1099.4,1267.9,183.9,1.153,False
+cinestar_sinh_vien,ho_da_01,Cinestar NVHSV,Hồ Đá,1099.4,1285.9,186.0,1.170,False
+doc_shakespeare,cinestar_sinh_vien,Dốc Shakespeare,Cinestar NVHSV,579.7,851.0,124.7,1.468,False
+cinestar_sinh_vien,doc_shakespeare,Cinestar NVHSV,Dốc Shakespeare,579.7,916.3,139.8,1.581,False
+doc_shakespeare,mi_cay_naga,Dốc Shakespeare,Mì Cay Naga,547.0,941.2,138.2,1.721,False
+mi_cay_naga,doc_shakespeare,Mì Cay Naga,Dốc Shakespeare,547.0,906.9,121.2,1.658,False
+cinestar_sinh_vien,student_station_coffee,Cinestar NVHSV,Student Station,143.7,879.2,165.8,6.118,False
+student_station_coffee,cinestar_sinh_vien,Student Station,Cinestar NVHSV,143.7,551.6,99.6,3.839,False
+cinestar_sinh_vien,bobapop_lang_dai_hoc,Cinestar NVHSV,BoBaPop,158.0,858.7,160.8,5.435,False
+bobapop_lang_dai_hoc,cinestar_sinh_vien,BoBaPop,Cinestar NVHSV,158.0,572.1,104.6,3.621,False
+cinestar_sinh_vien,dormitory_coffee,Cinestar NVHSV,Dormitory Coffee,184.1,814.1,150.1,4.422,False
+dormitory_coffee,cinestar_sinh_vien,Dormitory Coffee,Cinestar NVHSV,184.1,616.6,115.3,3.349,False
+cinestar_sinh_vien,mi_cay_naga,Cinestar NVHSV,Mì Cay Naga,206.3,1015.2,180.3,4.921,False
+mi_cay_naga,cinestar_sinh_vien,Mì Cay Naga,Cinestar NVHSV,206.3,915.5,144.6,4.438,False
+cinestar_sinh_vien,com_chay_8k,Cinestar NVHSV,Cơm Chay 8k,487.0,775.6,121.3,1.593,False
+com_chay_8k,cinestar_sinh_vien,Cơm Chay 8k,Cinestar NVHSV,487.0,1107.7,152.8,2.275,False
+galaxy_linh_trung,highlands_linh_trung,Galaxy Linh Trung,Highlands Linh Trung,87.8,149.6,40.8,1.704,False
+highlands_linh_trung,galaxy_linh_trung,Highlands Linh Trung,Galaxy Linh Trung,87.8,149.6,37.6,1.704,False
+galaxy_linh_trung,tiem_lau_nha_boi,Galaxy Linh Trung,Tiệm lẩu nhà Bối,827.1,1131.7,144.6,1.368,False
+tiem_lau_nha_boi,galaxy_linh_trung,Tiệm lẩu nhà Bối,Galaxy Linh Trung,827.1,2543.8,216.0,3.076,False
+galaxy_linh_trung,coopxtra_linh_trung,Galaxy Linh Trung,Co.opXtra Linh Trung,49.7,118.1,33.3,2.376,True
+coopxtra_linh_trung,galaxy_linh_trung,Co.opXtra Linh Trung,Galaxy Linh Trung,49.7,118.1,30.1,2.376,True
+jiangnam_coffee,kophin_coffee,Jiangnam Coffee,Kôphin Coffee,87.6,997.7,128.8,11.389,False
+kophin_coffee,jiangnam_coffee,Kôphin Coffee,Jiangnam Coffee,87.6,997.7,116.8,11.389,False
+jiangnam_coffee,six_coffee,Jiangnam Coffee,Six Coffee,145.0,153.9,20.0,1.061,False
+six_coffee,jiangnam_coffee,Six Coffee,Jiangnam Coffee,145.0,153.9,18.8,1.061,False
+jiangnam_coffee,bun_dau_thi_no_cs5,Jiangnam Coffee,Bún đậu Thị Nở,91.8,101.0,14.0,1.100,True
+bun_dau_thi_no_cs5,jiangnam_coffee,Bún đậu Thị Nở,Jiangnam Coffee,91.8,101.0,12.8,1.100,True
+jiangnam_coffee,bun_dau_ganh_cn2,Jiangnam Coffee,Bún đậu Gánh CN2,228.6,237.4,29.3,1.038,False
+bun_dau_ganh_cn2,jiangnam_coffee,Bún đậu Gánh CN2,Jiangnam Coffee,228.6,237.4,28.1,1.038,False
+jiangnam_coffee,cho_dong_hoa,Jiangnam Coffee,Chợ Đông Hòa,633.2,999.6,150.6,1.579,False
+cho_dong_hoa,jiangnam_coffee,Chợ Đông Hòa,Jiangnam Coffee,633.2,1133.7,178.4,1.790,False
+kophin_coffee,six_coffee,Kôphin Coffee,Six Coffee,61.6,843.8,98.0,13.698,False
+six_coffee,kophin_coffee,Six Coffee,Kôphin Coffee,61.6,843.8,108.8,13.698,False
+kophin_coffee,bun_dau_thi_no_cs5,Kôphin Coffee,Bún đậu Thị Nở,22.7,896.7,104.0,39.502,False
+bun_dau_thi_no_cs5,kophin_coffee,Bún đậu Thị Nở,Kôphin Coffee,22.7,896.7,114.8,39.502,False
+kophin_coffee,bun_dau_ganh_cn2,Kôphin Coffee,Bún đậu Gánh CN2,145.7,760.3,88.7,5.218,True
+bun_dau_ganh_cn2,kophin_coffee,Bún đậu Gánh CN2,Kôphin Coffee,145.7,760.3,99.5,5.218,True
+kophin_coffee,cho_dong_hoa,Kôphin Coffee,Chợ Đông Hòa,631.3,878.2,96.9,1.391,False
+cho_dong_hoa,kophin_coffee,Chợ Đông Hòa,Kôphin Coffee,631.3,1012.3,120.7,1.604,False
+six_coffee,bun_dau_thi_no_cs5,Six Coffee,Bún đậu Thị Nở,53.5,52.9,6.0,0.989,True
+bun_dau_thi_no_cs5,six_coffee,Bún đậu Thị Nở,Six Coffee,53.5,52.9,6.0,0.989,True
+six_coffee,bun_dau_thang_bom_3,Six Coffee,Bún đậu Thằng Bờm 3,211.2,1053.2,184.1,4.987,False
+bun_dau_thang_bom_3,six_coffee,Bún đậu Thằng Bờm 3,Six Coffee,211.2,1050.8,194.3,4.975,False
+six_coffee,bun_dau_ganh_cn2,Six Coffee,Bún đậu Gánh CN2,84.4,83.5,9.3,0.989,True
+bun_dau_ganh_cn2,six_coffee,Bún đậu Gánh CN2,Six Coffee,84.4,83.5,9.3,0.989,True
+six_coffee,tiem_lau_nha_boi,Six Coffee,Tiệm lẩu nhà Bối,1220.1,1431.2,169.8,1.173,False
+tiem_lau_nha_boi,six_coffee,Tiệm lẩu nhà Bối,Six Coffee,1220.1,1430.6,173.5,1.173,False
+six_coffee,ben_xe_buyt_khu_b,Six Coffee,Bến xe buýt Khu B,457.0,1319.3,180.4,2.887,False
+ben_xe_buyt_khu_b,six_coffee,Bến xe buýt Khu B,Six Coffee,457.0,1318.7,189.8,2.886,False
+student_station_coffee,bobapop_lang_dai_hoc,Student Station,BoBaPop,21.1,20.5,5.0,0.972,True
+bobapop_lang_dai_hoc,student_station_coffee,BoBaPop,Student Station,21.1,20.5,5.0,0.972,True
+student_station_coffee,dormitory_coffee,Student Station,Dormitory Coffee,68.7,65.0,15.7,0.946,False
+dormitory_coffee,student_station_coffee,Dormitory Coffee,Student Station,68.7,65.0,15.7,0.946,False
+bobapop_lang_dai_hoc,dormitory_coffee,BoBaPop,Dormitory Coffee,48.4,44.5,10.7,0.919,True
+dormitory_coffee,bobapop_lang_dai_hoc,Dormitory Coffee,BoBaPop,48.4,44.5,10.7,0.919,True
+dormitory_coffee,com_chay_8k,Dormitory Coffee,Cơm Chay 8k,548.0,537.1,85.6,0.980,False
+com_chay_8k,dormitory_coffee,Cơm Chay 8k,Dormitory Coffee,548.0,1287.3,172.8,2.349,False
+highlands_go_di_an,kfc_go_di_an,Highlands GO! Dĩ An,KFC GO! Dĩ An,74.1,265.9,52.2,3.588,False
+kfc_go_di_an,highlands_go_di_an,KFC GO! Dĩ An,Highlands GO! Dĩ An,74.1,330.9,66.6,4.466,False
+highlands_go_di_an,jollibee_go_di_an,Highlands GO! Dĩ An,Jollibee GO! Dĩ An,55.2,203.0,39.6,3.678,False
+jollibee_go_di_an,highlands_go_di_an,Jollibee GO! Dĩ An,Highlands GO! Dĩ An,55.2,274.5,57.5,4.973,False
+highlands_go_di_an,king_bbq_go_di_an,Highlands GO! Dĩ An,King BBQ GO! Dĩ An,55.4,226.5,43.0,4.088,False
+king_bbq_go_di_an,highlands_go_di_an,King BBQ GO! Dĩ An,Highlands GO! Dĩ An,55.4,298.0,60.9,5.379,False
+highlands_go_di_an,spicy_box_go_di_an,Highlands GO! Dĩ An,Spicy Box GO! Dĩ An,28.4,109.8,28.3,3.866,True
+spicy_box_go_di_an,highlands_go_di_an,Spicy Box GO! Dĩ An,Highlands GO! Dĩ An,28.4,153.1,42.8,5.391,True
+highlands_go_di_an,cho_dong_hoa,Highlands GO! Dĩ An,Chợ Đông Hòa,1091.8,1240.2,109.8,1.136,False
+cho_dong_hoa,highlands_go_di_an,Chợ Đông Hòa,Highlands GO! Dĩ An,1091.8,1267.5,123.5,1.161,False
+highlands_go_di_an,go_di_an,Highlands GO! Dĩ An,GO! Dĩ An,35.7,128.0,46.5,3.585,True
+go_di_an,highlands_go_di_an,GO! Dĩ An,Highlands GO! Dĩ An,35.7,18.6,4.5,0.521,True
+highlands_go_di_an,bv_hoan_my_thu_duc,Highlands GO! Dĩ An,BV Hoàn Mỹ Thủ Đức,280.9,463.4,74.7,1.650,False
+bv_hoan_my_thu_duc,highlands_go_di_an,BV Hoàn Mỹ Thủ Đức,Highlands GO! Dĩ An,280.9,1982.9,212.0,7.059,False
+highlands_linh_trung,tiem_lau_nha_boi,Highlands Linh Trung,Tiệm lẩu nhà Bối,772.9,961.0,117.1,1.243,False
+tiem_lau_nha_boi,highlands_linh_trung,Tiệm lẩu nhà Bối,Highlands Linh Trung,772.9,2373.1,189.7,3.070,False
+highlands_linh_trung,coopxtra_linh_trung,Highlands Linh Trung,Co.opXtra Linh Trung,41.0,31.5,7.5,0.768,True
+coopxtra_linh_trung,highlands_linh_trung,Co.opXtra Linh Trung,Highlands Linh Trung,41.0,31.5,7.5,0.768,True
+bun_dau_thi_no_cs5,bun_dau_thang_bom_3,Bún đậu Thị Nở,Bún đậu Thằng Bờm 3,158.1,1106.1,190.1,6.996,False
+bun_dau_thang_bom_3,bun_dau_thi_no_cs5,Bún đậu Thằng Bờm 3,Bún đậu Thị Nở,158.1,1103.7,200.3,6.981,False
+bun_dau_thi_no_cs5,bun_dau_ganh_cn2,Bún đậu Thị Nở,Bún đậu Gánh CN2,136.8,136.4,15.3,0.997,False
+bun_dau_ganh_cn2,bun_dau_thi_no_cs5,Bún đậu Gánh CN2,Bún đậu Thị Nở,136.8,136.4,15.3,0.997,False
+bun_dau_thi_no_cs5,tiem_lau_nha_boi,Bún đậu Thị Nở,Tiệm lẩu nhà Bối,1238.7,1484.1,175.8,1.198,False
+tiem_lau_nha_boi,bun_dau_thi_no_cs5,Tiệm lẩu nhà Bối,Bún đậu Thị Nở,1238.7,1483.5,179.5,1.198,False
+bun_dau_thang_bom_3,bun_dau_ganh_cn2,Bún đậu Thằng Bờm 3,Bún đậu Gánh CN2,291.5,967.4,185.0,3.319,False
+bun_dau_ganh_cn2,bun_dau_thang_bom_3,Bún đậu Gánh CN2,Bún đậu Thằng Bờm 3,291.5,969.7,174.8,3.327,False
+bun_dau_thang_bom_3,ben_xe_buyt_khu_b,Bún đậu Thằng Bờm 3,Bến xe buýt Khu B,358.8,444.1,119.3,1.238,False
+ben_xe_buyt_khu_b,bun_dau_thang_bom_3,Bến xe buýt Khu B,Bún đậu Thằng Bờm 3,358.8,444.1,111.6,1.238,False
+bun_dau_ganh_cn2,tiem_lau_nha_boi,Bún đậu Gánh CN2,Tiệm lẩu nhà Bối,1175.4,1347.8,160.5,1.147,True
+tiem_lau_nha_boi,bun_dau_ganh_cn2,Tiệm lẩu nhà Bối,Bún đậu Gánh CN2,1175.4,1347.1,164.2,1.146,True
+bun_dau_ganh_cn2,ben_xe_buyt_khu_b,Bún đậu Gánh CN2,Bến xe buýt Khu B,491.4,1235.9,171.1,2.515,False
+ben_xe_buyt_khu_b,bun_dau_ganh_cn2,Bến xe buýt Khu B,Bún đậu Gánh CN2,491.4,1235.2,180.5,2.514,False
+tiem_lau_nha_boi,coopxtra_linh_trung,Tiệm lẩu nhà Bối,Co.opXtra Linh Trung,805.5,2404.6,197.2,2.985,False
+coopxtra_linh_trung,tiem_lau_nha_boi,Co.opXtra Linh Trung,Tiệm lẩu nhà Bối,805.5,992.5,124.6,1.232,False
+tiem_lau_nha_boi,ben_xe_buyt_khu_b,Tiệm lẩu nhà Bối,Bến xe buýt Khu B,1014.0,1364.8,185.8,1.346,False
+ben_xe_buyt_khu_b,tiem_lau_nha_boi,Bến xe buýt Khu B,Tiệm lẩu nhà Bối,1014.0,1364.8,187.9,1.346,False
+kfc_go_di_an,jollibee_go_di_an,KFC GO! Dĩ An,Jollibee GO! Dĩ An,63.1,62.9,15.8,0.997,False
+jollibee_go_di_an,kfc_go_di_an,Jollibee GO! Dĩ An,KFC GO! Dĩ An,63.1,62.9,12.6,0.997,False
+kfc_go_di_an,king_bbq_go_di_an,KFC GO! Dĩ An,King BBQ GO! Dĩ An,39.5,39.4,12.4,0.997,True
+king_bbq_go_di_an,kfc_go_di_an,King BBQ GO! Dĩ An,KFC GO! Dĩ An,39.5,39.4,9.2,0.997,True
+kfc_go_di_an,spicy_box_go_di_an,KFC GO! Dĩ An,Spicy Box GO! Dĩ An,73.9,184.3,30.5,2.494,False
+spicy_box_go_di_an,kfc_go_di_an,Spicy Box GO! Dĩ An,KFC GO! Dĩ An,73.9,156.2,23.9,2.114,False
+kfc_go_di_an,go_di_an,KFC GO! Dĩ An,GO! Dĩ An,38.6,316.9,68.0,8.210,False
+go_di_an,kfc_go_di_an,GO! Dĩ An,KFC GO! Dĩ An,38.6,284.5,56.7,7.370,False
+jollibee_go_di_an,king_bbq_go_di_an,Jollibee GO! Dĩ An,King BBQ GO! Dĩ An,23.5,23.5,3.4,1.000,True
+king_bbq_go_di_an,jollibee_go_di_an,King BBQ GO! Dĩ An,Jollibee GO! Dĩ An,23.5,23.5,3.4,1.000,True
+jollibee_go_di_an,spicy_box_go_di_an,Jollibee GO! Dĩ An,Spicy Box GO! Dĩ An,30.9,121.4,14.7,3.929,True
+spicy_box_go_di_an,jollibee_go_di_an,Spicy Box GO! Dĩ An,Jollibee GO! Dĩ An,30.9,93.3,11.3,3.019,True
+jollibee_go_di_an,go_di_an,Jollibee GO! Dĩ An,GO! Dĩ An,43.0,366.0,73.0,8.512,False
+go_di_an,jollibee_go_di_an,GO! Dĩ An,Jollibee GO! Dĩ An,43.0,221.6,44.1,5.153,False
+jollibee_go_di_an,bv_hoan_my_thu_duc,Jollibee GO! Dĩ An,BV Hoàn Mỹ Thủ Đức,259.1,571.3,70.0,2.205,False
+bv_hoan_my_thu_duc,jollibee_go_di_an,BV Hoàn Mỹ Thủ Đức,Jollibee GO! Dĩ An,259.1,2019.3,191.8,7.794,False
+king_bbq_go_di_an,spicy_box_go_di_an,King BBQ GO! Dĩ An,Spicy Box GO! Dĩ An,41.6,144.8,18.1,3.481,False
+spicy_box_go_di_an,king_bbq_go_di_an,Spicy Box GO! Dĩ An,King BBQ GO! Dĩ An,41.6,116.7,14.7,2.805,False
+king_bbq_go_di_an,go_di_an,King BBQ GO! Dĩ An,GO! Dĩ An,28.4,342.5,69.6,12.060,False
+go_di_an,king_bbq_go_di_an,GO! Dĩ An,King BBQ GO! Dĩ An,28.4,245.1,47.5,8.630,False
+king_bbq_go_di_an,bv_hoan_my_thu_duc,King BBQ GO! Dĩ An,BV Hoàn Mỹ Thủ Đức,282.5,594.8,73.4,2.105,False
+bv_hoan_my_thu_duc,king_bbq_go_di_an,BV Hoàn Mỹ Thủ Đức,King BBQ GO! Dĩ An,282.5,2042.8,195.2,7.231,False
+spicy_box_go_di_an,go_di_an,Spicy Box GO! Dĩ An,GO! Dĩ An,38.8,212.5,62.6,5.477,False
+go_di_an,spicy_box_go_di_an,GO! Dĩ An,Spicy Box GO! Dĩ An,38.8,128.4,32.8,3.309,False
+spicy_box_go_di_an,bv_hoan_my_thu_duc,Spicy Box GO! Dĩ An,BV Hoàn Mỹ Thủ Đức,259.5,449.9,55.3,1.734,True
+bv_hoan_my_thu_duc,spicy_box_go_di_an,BV Hoàn Mỹ Thủ Đức,Spicy Box GO! Dĩ An,259.5,1926.0,180.5,7.422,True
+cho_dong_hoa,go_di_an,Chợ Đông Hòa,GO! Dĩ An,1095.2,1253.6,124.9,1.145,False
+go_di_an,cho_dong_hoa,GO! Dĩ An,Chợ Đông Hòa,1095.2,1258.8,114.3,1.149,False
+go_di_an,bv_hoan_my_thu_duc,GO! Dĩ An,BV Hoàn Mỹ Thủ Đức,296.4,482.0,79.2,1.626,False
+bv_hoan_my_thu_duc,go_di_an,BV Hoàn Mỹ Thủ Đức,GO! Dĩ An,296.4,2042.2,231.8,6.890,False
+sieu_thi_621,ga_metro_dhqg,Siêu thị 621,Ga ĐHQG,1123.9,1214.0,81.1,1.080,True
+ga_metro_dhqg,sieu_thi_621,Ga ĐHQG,Siêu thị 621,1123.9,4332.0,287.2,3.854,True
+sieu_thi_621,ben_xe_buyt_khu_a,Siêu thị 621,Bến xe buýt Khu A,86.7,163.8,22.2,1.889,True
+ben_xe_buyt_khu_a,sieu_thi_621,Bến xe buýt Khu A,Siêu thị 621,86.7,163.8,18.9,1.889,True
+sieu_thi_621,ben_xe_mien_dong_moi,Siêu thị 621,Bến xe Miền Đông Mới,1116.3,3047.9,276.4,2.730,False
+ben_xe_mien_dong_moi,sieu_thi_621,Bến xe Miền Đông Mới,Siêu thị 621,1116.3,2862.7,291.4,2.564,False
+sieu_thi_621,bv_ung_buou_cs2,Siêu thị 621,BV Ung bướu CS2,421.0,1129.6,144.7,2.683,True
+bv_ung_buou_cs2,sieu_thi_621,BV Ung bướu CS2,Siêu thị 621,421.0,1244.4,195.5,2.956,True
+ga_metro_dhqg,bv_ung_buou_cs2,Ga ĐHQG,BV Ung bướu CS2,996.4,4091.7,314.3,4.106,False
+bv_ung_buou_cs2,ga_metro_dhqg,BV Ung bướu CS2,Ga ĐHQG,996.4,2263.0,249.0,2.271,False
+ben_xe_buyt_khu_a,ben_xe_mien_dong_moi,Bến xe buýt Khu A,Bến xe Miền Đông Mới,1113.9,3211.7,295.3,2.883,False
+ben_xe_mien_dong_moi,ben_xe_buyt_khu_a,Bến xe Miền Đông Mới,Bến xe buýt Khu A,1113.9,3026.5,313.6,2.717,False
+ben_xe_buyt_khu_a,bv_ung_buou_cs2,Bến xe buýt Khu A,BV Ung bướu CS2,505.7,1293.3,163.6,2.557,False
+bv_ung_buou_cs2,ben_xe_buyt_khu_a,BV Ung bướu CS2,Bến xe buýt Khu A,505.7,1408.1,217.7,2.784,False
+ben_xe_mien_dong_moi,bv_ung_buou_cs2,Bến xe Miền Đông Mới,BV Ung bướu CS2,1305.4,2491.1,332.0,1.908,True
+bv_ung_buou_cs2,ben_xe_mien_dong_moi,BV Ung bướu CS2,Bến xe Miền Đông Mới,1305.4,2564.3,300.1,1.964,True

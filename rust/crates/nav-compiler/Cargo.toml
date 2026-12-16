@@ -1,0 +1,10 @@
+[package]
+name = "nav-compiler"
+version = "0.1.0"
+edition = "2021"
+description = "Compile GeoJSON/OSRM/OSM road JSON into compact .navbin CSR binaries"
+
+[dependencies]
+nav-core = { path = "../nav-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

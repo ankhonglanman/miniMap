@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/nav-core",
+    "crates/nav-compiler",
+    "crates/nav-ffi",
+    "crates/nav-android-jni",
+    "crates/nav-bench",
+]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+
+[profile.mobile]
+inherits = "release"
+panic = "abort"

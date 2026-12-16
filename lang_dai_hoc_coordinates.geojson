@@ -1,0 +1,1063 @@
+{
+  "type": "FeatureCollection",
+  "name": "Tọa độ các địa điểm Khu đô thị Đại học Quốc gia TP.HCM (Làng Đại học) & Phúc Đạt Tower",
+  "metadata": {
+    "source": "OpenStreetMap (centroid đa giác hoặc tọa độ điểm địa danh)",
+    "license": "ODbL 1.0 (© OpenStreetMap contributors)",
+    "crs": "WGS84 (EPSG:4326)",
+    "coordinate_order_note": "geometry.coordinates dùng thứ tự chuẩn GeoJSON [longitude, latitude]; properties có sẵn latitude và longitude tách riêng.",
+    "retrieved_date": "2026-12-06",
+    "total_points": 54,
+    "notes": "ĐHQG-HCM có 8 trường đại học thành viên; 7 trường có cơ sở tại Làng Đại học được liệt kê trong file này (Trường Đại học An Giang ở tỉnh An Giang không thuộc khu vực này). File cũng bổ sung các trường đại học lân cận, địa điểm nổi bật, quán cà phê/ăn uống quen thuộc của sinh viên, chợ/siêu thị, bến xe và bệnh viện quanh Làng Đại học và Phúc Đạt Tower."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8054904, 10.8802650]
+      },
+      "properties": {
+        "id": "hcmut_cs2",
+        "name": "Trường Đại học Bách khoa - ĐHQG-HCM (Cơ sở 2)",
+        "name_en": "Ho Chi Minh City University of Technology - Campus 2",
+        "short_name": "HCMUT CS2",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8802650,
+        "longitude": 106.8054904,
+        "osm_id": "way/1419118309",
+        "osm_url": "https://www.openstreetmap.org/way/1419118309",
+        "website": "https://hcmut.edu.vn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7968869, 10.8760932]
+      },
+      "properties": {
+        "id": "hcmus_cs2",
+        "name": "Trường Đại học Khoa học Tự nhiên - ĐHQG-HCM (Cơ sở 2)",
+        "name_en": "University of Science, VNU-HCM - Campus 2",
+        "short_name": "HCMUS CS2",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8760932,
+        "longitude": 106.7968869,
+        "osm_id": "way/1419105579",
+        "osm_url": "https://www.openstreetmap.org/way/1419105579",
+        "website": "https://hcmus.edu.vn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8001463, 10.8705799]
+      },
+      "properties": {
+        "id": "hcmussh_cs2",
+        "name": "Trường Đại học Khoa học Xã hội và Nhân văn - ĐHQG-HCM (Cơ sở 2)",
+        "name_en": "University of Social Sciences and Humanities, VNU-HCM - Campus 2",
+        "short_name": "HCMUSSH CS2",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8705799,
+        "longitude": 106.8001463,
+        "osm_id": "way/1419197268",
+        "osm_url": "https://www.openstreetmap.org/way/1419197268",
+        "website": "https://hcmussh.edu.vn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8013783, 10.8776707]
+      },
+      "properties": {
+        "id": "hcmiu",
+        "name": "Trường Đại học Quốc tế - ĐHQG-HCM",
+        "name_en": "International University, VNU-HCM",
+        "short_name": "HCMIU",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8776707,
+        "longitude": 106.8013783,
+        "osm_id": "way/1419109086",
+        "osm_url": "https://www.openstreetmap.org/way/1419109086",
+        "website": "https://hcmiu.edu.vn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8033328, 10.8700148]
+      },
+      "properties": {
+        "id": "uit",
+        "name": "Trường Đại học Công nghệ Thông tin - ĐHQG-HCM",
+        "name_en": "University of Information Technology, VNU-HCM",
+        "short_name": "UIT",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8700148,
+        "longitude": 106.8033328,
+        "osm_id": "way/1303838982",
+        "osm_url": "https://www.openstreetmap.org/way/1303838982",
+        "website": "https://www.uit.edu.vn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7785263, 10.8711786]
+      },
+      "properties": {
+        "id": "uel",
+        "name": "Trường Đại học Kinh tế - Luật - ĐHQG-HCM",
+        "name_en": "University of Economics and Law, VNU-HCM",
+        "short_name": "UEL",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8711786,
+        "longitude": 106.7785263,
+        "osm_id": "way/1024454546",
+        "osm_url": "https://www.openstreetmap.org/way/1024454546",
+        "website": "https://www.uel.edu.vn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7976787, 10.8885456]
+      },
+      "properties": {
+        "id": "uhs",
+        "name": "Trường Đại học Khoa học Sức khỏe - ĐHQG-HCM",
+        "name_en": "University of Health Sciences, VNU-HCM",
+        "short_name": "UHS",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8885456,
+        "longitude": 106.7976787,
+        "osm_id": "way/1419077157",
+        "osm_url": "https://www.openstreetmap.org/way/1419077157",
+        "website": "https://www.uhsvnu.edu.vn/",
+        "note": "Trước đây là Khoa Y ĐHQG-HCM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7893323, 10.8725705]
+      },
+      "properties": {
+        "id": "hcmuaf",
+        "name": "Trường Đại học Nông Lâm TP.HCM",
+        "name_en": "Nong Lam University Ho Chi Minh City",
+        "short_name": "ĐH Nông Lâm",
+        "category": "nearby_university",
+        "category_vi": "Trường đại học lân cận trong/giáp Làng Đại học",
+        "latitude": 10.8725705,
+        "longitude": 106.7893323,
+        "osm_id": "way/1212036325",
+        "osm_url": "https://www.openstreetmap.org/way/1212036325",
+        "website": "https://hcmuaf.edu.vn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7957500, 10.8720052]
+      },
+      "properties": {
+        "id": "ush",
+        "name": "Trường Đại học Thể dục Thể thao TP.HCM",
+        "name_en": "Ho Chi Minh City University of Sports",
+        "short_name": "ĐH TDTT",
+        "category": "nearby_university",
+        "category_vi": "Trường đại học lân cận trong/giáp Làng Đại học",
+        "latitude": 10.8720052,
+        "longitude": 106.7957500,
+        "osm_id": "way/290326852",
+        "osm_url": "https://www.openstreetmap.org/way/290326852",
+        "website": "https://ush.edu.vn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8050967, 10.8725180]
+      },
+      "properties": {
+        "id": "dhannd",
+        "name": "Trường Đại học An ninh Nhân dân",
+        "name_en": "People's Security University",
+        "short_name": "ĐH An ninh",
+        "category": "nearby_university",
+        "category_vi": "Trường đại học lân cận trong/giáp Làng Đại học",
+        "latitude": 10.8725180,
+        "longitude": 106.8050967,
+        "osm_id": "way/1084609765",
+        "osm_url": "https://www.openstreetmap.org/way/1084609765",
+        "website": "https://dhannd.edu.vn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8077873, 10.8785713]
+      },
+      "properties": {
+        "id": "ktx_khu_a",
+        "name": "Ký túc xá Khu A ĐHQG-HCM",
+        "name_en": "VNU-HCM Dormitory Area A",
+        "short_name": "KTX Khu A",
+        "category": "dormitory",
+        "category_vi": "Ký túc xá",
+        "latitude": 10.8785713,
+        "longitude": 106.8077873,
+        "osm_id": "way/1419075735",
+        "osm_url": "https://www.openstreetmap.org/way/1419075735"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7809572, 10.8839626]
+      },
+      "properties": {
+        "id": "ktx_khu_b",
+        "name": "Ký túc xá Khu B ĐHQG-HCM",
+        "name_en": "VNU-HCM Dormitory Area B",
+        "short_name": "KTX Khu B",
+        "category": "dormitory",
+        "category_vi": "Ký túc xá",
+        "latitude": 10.8839626,
+        "longitude": 106.7809572,
+        "osm_id": "way/1419351449",
+        "osm_url": "https://www.openstreetmap.org/way/1419351449"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7901571, 10.8700673]
+      },
+      "properties": {
+        "id": "ktx_co_may",
+        "name": "Ký túc xá Cỏ May",
+        "name_en": "Co May Dormitory",
+        "short_name": "KTX Cỏ May",
+        "category": "dormitory",
+        "category_vi": "Ký túc xá",
+        "latitude": 10.8700673,
+        "longitude": 106.7901571,
+        "osm_id": "way/609150034",
+        "osm_url": "https://www.openstreetmap.org/way/609150034",
+        "note": "Ký túc xá thiện nguyện gần ĐH Nông Lâm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7856307, 10.8912435]
+      },
+      "properties": {
+        "id": "phuc_dat_tower",
+        "name": "Phúc Đạt Tower (Phúc Đạt Connect 2)",
+        "name_en": "Phuc Dat Tower",
+        "short_name": "Phúc Đạt Tower",
+        "category": "residence",
+        "category_vi": "Chung cư / Địa điểm cá nhân",
+        "latitude": 10.8912435,
+        "longitude": 106.7856307,
+        "osm_id": "way/1213906878",
+        "osm_url": "https://www.openstreetmap.org/way/1213906878",
+        "address": "159 Quốc lộ 1K, phường Đông Hòa (khu vực Dĩ An)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7869272, 10.8788714]
+      },
+      "properties": {
+        "id": "ier",
+        "name": "Viện Môi trường và Tài nguyên - ĐHQG-HCM",
+        "name_en": "Institute for Environment and Resources, VNU-HCM",
+        "short_name": "IER",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8788714,
+        "longitude": 106.7869272,
+        "osm_id": "way/1419353338",
+        "osm_url": "https://www.openstreetmap.org/way/1419353338",
+        "website": "https://hcmier.edu.vn/",
+        "note": "Viện thành viên của ĐHQG-HCM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7991557, 10.8780213]
+      },
+      "properties": {
+        "id": "ptnk_cs2",
+        "name": "Trường Phổ thông Năng khiếu - ĐHQG-HCM (Cơ sở 2)",
+        "name_en": "VNU-HCM High School for the Gifted - Campus 2",
+        "short_name": "PTNK CS2",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8780213,
+        "longitude": 106.7991557,
+        "osm_id": "way/290482089",
+        "osm_url": "https://www.openstreetmap.org/way/290482089",
+        "website": "https://www.ptnk.edu.vn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7962290, 10.8689558]
+      },
+      "properties": {
+        "id": "nha_dieu_hanh_dhqg",
+        "name": "Nhà Điều hành ĐHQG-HCM",
+        "name_en": "VNU-HCM Administration Building",
+        "short_name": "Nhà Điều hành",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8689558,
+        "longitude": 106.7962290,
+        "osm_id": "way/290360499",
+        "osm_url": "https://www.openstreetmap.org/way/290360499"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7962088, 10.8697775]
+      },
+      "properties": {
+        "id": "thu_vien_trung_tam",
+        "name": "Thư viện Trung tâm ĐHQG-HCM",
+        "name_en": "VNU-HCM Central Library",
+        "short_name": "Thư viện Trung tâm",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8697775,
+        "longitude": 106.7962088,
+        "osm_id": "way/290230693",
+        "osm_url": "https://www.openstreetmap.org/way/290230693"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8007165, 10.8751478]
+      },
+      "properties": {
+        "id": "nha_van_hoa_sinh_vien",
+        "name": "Nhà Văn hóa Sinh viên (Khu đô thị ĐHQG-HCM)",
+        "name_en": "Students' Cultural House",
+        "short_name": "NVHSV",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8751478,
+        "longitude": 106.8007165,
+        "osm_id": "way/717915808",
+        "osm_url": "https://www.openstreetmap.org/way/717915808",
+        "website": "https://www.nhavanhoasinhvien.vn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8016555, 10.8897650]
+      },
+      "properties": {
+        "id": "tt_gdqp_an",
+        "name": "Trung tâm Giáo dục Quốc phòng và An ninh ĐHQG-HCM",
+        "name_en": "Center for National Defense and Security Education, VNU-HCM",
+        "short_name": "TT GDQP-AN",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8897650,
+        "longitude": 106.8016555,
+        "osm_id": "way/1418966281",
+        "osm_url": "https://www.openstreetmap.org/way/1418966281"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7941274, 10.8681221]
+      },
+      "properties": {
+        "id": "itp",
+        "name": "Khu Công nghệ Phần mềm ĐHQG-HCM",
+        "name_en": "Information Technology Park, VNU-HCM",
+        "short_name": "ITP",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8681221,
+        "longitude": 106.7941274,
+        "osm_id": "way/1419354843",
+        "osm_url": "https://www.openstreetmap.org/way/1419354843",
+        "website": "https://itp.vn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8108442, 10.8824153]
+      },
+      "properties": {
+        "id": "tt_tdtt_dhqg",
+        "name": "Trung tâm Thể dục Thể thao ĐHQG-HCM",
+        "name_en": "VNU-HCM Sports Center",
+        "short_name": "TT TDTT",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8824153,
+        "longitude": 106.8108442,
+        "osm_id": "way/1238050644",
+        "osm_url": "https://www.openstreetmap.org/way/1238050644"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7945044, 10.8831712]
+      },
+      "properties": {
+        "id": "ho_da_01",
+        "name": "Hồ Đá Làng Đại học (Hồ Đá 01)",
+        "name_en": "Ho Da Lake (Lake 01)",
+        "short_name": "Hồ Đá",
+        "category": "landmark_and_entertainment",
+        "category_vi": "Địa điểm nổi bật & giải trí",
+        "latitude": 10.8831712,
+        "longitude": 106.7945044,
+        "osm_id": "relation/3634964",
+        "osm_url": "https://www.openstreetmap.org/relation/3634964",
+        "note": "Địa danh biểu tượng tại trung tâm Làng Đại học"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7978144, 10.8797549]
+      },
+      "properties": {
+        "id": "doc_shakespeare",
+        "name": "Dốc Shakespeare (Khu Hồ Đá)",
+        "name_en": "Shakespeare Slope Viewpoint",
+        "short_name": "Dốc Shakespeare",
+        "category": "landmark_and_entertainment",
+        "category_vi": "Địa điểm nổi bật & giải trí",
+        "latitude": 10.8797549,
+        "longitude": 106.7978144,
+        "osm_id": "node/4828147520",
+        "osm_url": "https://www.openstreetmap.org/node/4828147520",
+        "note": "Điểm ngắm cảnh và check-in quen thuộc của sinh viên"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8007055, 10.8753824]
+      },
+      "properties": {
+        "id": "cinestar_sinh_vien",
+        "name": "Rạp chiếu phim Cinestar Sinh viên (Bình Dương)",
+        "name_en": "Cinestar Student Cinema",
+        "short_name": "Cinestar NVHSV",
+        "category": "landmark_and_entertainment",
+        "category_vi": "Địa điểm nổi bật & giải trí",
+        "latitude": 10.8753824,
+        "longitude": 106.8007055,
+        "osm_id": "node/10294185709",
+        "osm_url": "https://www.openstreetmap.org/node/10294185709",
+        "website": "https://cinestar.com.vn/",
+        "note": "Nằm tại tầng 5 Nhà Văn hóa Sinh viên"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7765643, 10.8678187]
+      },
+      "properties": {
+        "id": "galaxy_linh_trung",
+        "name": "Rạp chiếu phim Galaxy Linh Trung",
+        "name_en": "Galaxy Cinema Linh Trung",
+        "short_name": "Galaxy Linh Trung",
+        "category": "landmark_and_entertainment",
+        "category_vi": "Địa điểm nổi bật & giải trí",
+        "latitude": 10.8678187,
+        "longitude": 106.7765643,
+        "osm_id": "node/10294185722",
+        "osm_url": "https://www.openstreetmap.org/node/10294185722",
+        "note": "Cụm rạp gần Co.opXtra Linh Trung và ĐH Kinh tế - Luật"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7819323, 10.8860520]
+      },
+      "properties": {
+        "id": "jiangnam_coffee",
+        "name": "Jiangnam Coffee (Khu KTX Khu B)",
+        "short_name": "Jiangnam Coffee",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8860520,
+        "longitude": 106.7819323,
+        "osm_id": "node/9593240664",
+        "osm_url": "https://www.openstreetmap.org/node/9593240664",
+        "note": "Quán cà phê học bài nổi tiếng gần KTX Khu B"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7825742, 10.8855789]
+      },
+      "properties": {
+        "id": "kophin_coffee",
+        "name": "Kôphin Coffee (Đường Lương Định Của - KTX Khu B)",
+        "short_name": "Kôphin Coffee",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8855789,
+        "longitude": 106.7825742,
+        "osm_id": "way/1342698347",
+        "osm_url": "https://www.openstreetmap.org/way/1342698347",
+        "address": "Đường Lương Định Của, phường Đông Hòa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7828155, 10.8850785]
+      },
+      "properties": {
+        "id": "six_coffee",
+        "name": "Six Coffee (Đường Lương Định Của - KTX Khu B)",
+        "short_name": "Six Coffee",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8850785,
+        "longitude": 106.7828155,
+        "osm_id": "way/1499840000",
+        "osm_url": "https://www.openstreetmap.org/way/1499840000",
+        "address": "161 Lương Định Của, phường Đông Hòa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7994696, 10.8749379]
+      },
+      "properties": {
+        "id": "student_station_coffee",
+        "name": "Student Station Coffee",
+        "short_name": "Student Station",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8749379,
+        "longitude": 106.7994696,
+        "osm_id": "node/4838067282",
+        "osm_url": "https://www.openstreetmap.org/node/4838067282",
+        "note": "Khu vực gần Nhà Văn hóa Sinh viên"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7994051, 10.8747588]
+      },
+      "properties": {
+        "id": "bobapop_lang_dai_hoc",
+        "name": "BoBaPop - Làng Đại học",
+        "short_name": "BoBaPop",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8747588,
+        "longitude": 106.7994051,
+        "osm_id": "node/4838067284",
+        "osm_url": "https://www.openstreetmap.org/node/4838067284",
+        "note": "Khu vực gần Nhà Văn hóa Sinh viên"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7994093, 10.8743232]
+      },
+      "properties": {
+        "id": "dormitory_coffee",
+        "name": "DORMITORY COFFEE & TEA",
+        "short_name": "Dormitory Coffee",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8743232,
+        "longitude": 106.7994093,
+        "osm_id": "node/4838067288",
+        "osm_url": "https://www.openstreetmap.org/node/4838067288",
+        "note": "Khu vực gần Nhà Văn hóa Sinh viên & ĐH KHXH&NV"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7758909, 10.8891195]
+      },
+      "properties": {
+        "id": "highlands_go_di_an",
+        "name": "Highlands Coffee (GO! Dĩ An)",
+        "short_name": "Highlands GO! Dĩ An",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8891195,
+        "longitude": 106.7758909,
+        "osm_id": "node/10303285243",
+        "osm_url": "https://www.openstreetmap.org/node/10303285243",
+        "note": "Bên trong khu vực GO! Dĩ An, Quốc lộ 1K"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7760822, 10.8684502]
+      },
+      "properties": {
+        "id": "highlands_linh_trung",
+        "name": "Highlands Coffee (Co.opXtra Linh Trung)",
+        "short_name": "Highlands Linh Trung",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8684502,
+        "longitude": 106.7760822,
+        "osm_id": "node/10294185714",
+        "osm_url": "https://www.openstreetmap.org/node/10294185714",
+        "note": "Gần Co.opXtra Linh Trung và ĐH Kinh tế - Luật"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7988693, 10.8749461]
+      },
+      "properties": {
+        "id": "mi_cay_naga",
+        "name": "Mì Cay Naga (Làng Đại học)",
+        "short_name": "Mì Cay Naga",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8749461,
+        "longitude": 106.7988693,
+        "osm_id": "node/4838067286",
+        "osm_url": "https://www.openstreetmap.org/node/4838067286",
+        "note": "Quán mì cay quen thuộc gần Nhà Văn hóa Sinh viên"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7824598, 10.8854089]
+      },
+      "properties": {
+        "id": "bun_dau_thi_no_cs5",
+        "name": "Bún đậu Thị Nở (Cơ sở 5 - Khu KTX Khu B)",
+        "short_name": "Bún đậu Thị Nở",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8854089,
+        "longitude": 106.7824598,
+        "osm_id": "node/12422922460",
+        "osm_url": "https://www.openstreetmap.org/node/12422922460",
+        "address": "147/05 Lương Định Của, phường Đông Hòa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7812747, 10.8862260]
+      },
+      "properties": {
+        "id": "bun_dau_thang_bom_3",
+        "name": "Bún đậu mắm tôm Thằng Bờm 3 (Khu KTX Khu B)",
+        "short_name": "Bún đậu Thằng Bờm 3",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8862260,
+        "longitude": 106.7812747,
+        "osm_id": "way/1342052587",
+        "osm_url": "https://www.openstreetmap.org/way/1342052587",
+        "note": "Khu phố ẩm thực KTX Khu B"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7832242, 10.8844346]
+      },
+      "properties": {
+        "id": "bun_dau_ganh_cn2",
+        "name": "Bún đậu mắm tôm Gánh - Chi nhánh II (Khu KTX Khu B)",
+        "short_name": "Bún đậu Gánh CN2",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8844346,
+        "longitude": 106.7832242,
+        "osm_id": "node/12414862108",
+        "osm_url": "https://www.openstreetmap.org/node/12414862108",
+        "address": "Đường Lương Định Của, khu KTX Khu B"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8040790, 10.8725181]
+      },
+      "properties": {
+        "id": "com_chay_8k",
+        "name": "Nhà hàng Cơm Chay 8k",
+        "short_name": "Cơm Chay 8k",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8725181,
+        "longitude": 106.8040790,
+        "osm_id": "node/4838067243",
+        "osm_url": "https://www.openstreetmap.org/node/4838067243",
+        "note": "Quán chay giá sinh viên gần UIT & KTX Khu A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7782169, 10.8750778]
+      },
+      "properties": {
+        "id": "tiem_lau_nha_boi",
+        "name": "Tiệm lẩu nhà Bối",
+        "short_name": "Tiệm lẩu nhà Bối",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8750778,
+        "longitude": 106.7782169,
+        "osm_id": "node/14441805448",
+        "osm_url": "https://www.openstreetmap.org/node/14441805448",
+        "address": "248 Đường Số 8, phường Linh Xuân"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7758166, 10.8897818]
+      },
+      "properties": {
+        "id": "kfc_go_di_an",
+        "name": "KFC (GO! Dĩ An)",
+        "short_name": "KFC GO! Dĩ An",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8897818,
+        "longitude": 106.7758166,
+        "osm_id": "node/3312760023",
+        "osm_url": "https://www.openstreetmap.org/node/3312760023"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7754426, 10.8893495]
+      },
+      "properties": {
+        "id": "jollibee_go_di_an",
+        "name": "Jollibee (GO! Dĩ An)",
+        "short_name": "Jollibee GO! Dĩ An",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8893495,
+        "longitude": 106.7754426,
+        "osm_id": "node/10303285246",
+        "osm_url": "https://www.openstreetmap.org/node/10303285246"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7755795, 10.8895130]
+      },
+      "properties": {
+        "id": "king_bbq_go_di_an",
+        "name": "King BBQ (GO! Dĩ An)",
+        "short_name": "King BBQ GO! Dĩ An",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8895130,
+        "longitude": 106.7755795,
+        "osm_id": "node/10303285237",
+        "osm_url": "https://www.openstreetmap.org/node/10303285237"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7756321, 10.8891428]
+      },
+      "properties": {
+        "id": "spicy_box_go_di_an",
+        "name": "Spicy Box (GO! Dĩ An)",
+        "short_name": "Spicy Box GO! Dĩ An",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8891428,
+        "longitude": 106.7756321,
+        "osm_id": "node/10303285238",
+        "osm_url": "https://www.openstreetmap.org/node/10303285238"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7858197, 10.8902775]
+      },
+      "properties": {
+        "id": "cho_dong_hoa",
+        "name": "Chợ Đông Hòa",
+        "name_en": "Dong Hoa Market",
+        "short_name": "Chợ Đông Hòa",
+        "category": "shopping_and_market",
+        "category_vi": "Chợ, siêu thị & mua sắm",
+        "latitude": 10.8902775,
+        "longitude": 106.7858197,
+        "osm_id": "way/291139291",
+        "osm_url": "https://www.openstreetmap.org/way/291139291",
+        "note": "Đối diện Phúc Đạt Tower trên Quốc lộ 1K"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7758266, 10.8894345]
+      },
+      "properties": {
+        "id": "go_di_an",
+        "name": "GO! Dĩ An (Big C Dĩ An)",
+        "name_en": "GO! Di An Hypermarket",
+        "short_name": "GO! Dĩ An",
+        "category": "shopping_and_market",
+        "category_vi": "Chợ, siêu thị & mua sắm",
+        "latitude": 10.8894345,
+        "longitude": 106.7758266,
+        "osm_id": "way/291139322",
+        "osm_url": "https://www.openstreetmap.org/way/291139322",
+        "note": "Trung tâm thương mại / siêu thị lớn trên Quốc lộ 1K"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7762154, 10.8681059]
+      },
+      "properties": {
+        "id": "coopxtra_linh_trung",
+        "name": "Co.opXtra Linh Trung",
+        "name_en": "Co.opXtra Linh Trung",
+        "short_name": "Co.opXtra Linh Trung",
+        "category": "shopping_and_market",
+        "category_vi": "Chợ, siêu thị & mua sắm",
+        "latitude": 10.8681059,
+        "longitude": 106.7762154,
+        "osm_id": "way/291964018",
+        "osm_url": "https://www.openstreetmap.org/way/291964018",
+        "address": "934 Quốc lộ 1A, phường Linh Trung"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8080647, 10.8738144]
+      },
+      "properties": {
+        "id": "sieu_thi_621",
+        "name": "Siêu thị 621",
+        "short_name": "Siêu thị 621",
+        "category": "shopping_and_market",
+        "category_vi": "Chợ, siêu thị & mua sắm",
+        "latitude": 10.8738144,
+        "longitude": 106.8080647,
+        "osm_id": "way/875447302",
+        "osm_url": "https://www.openstreetmap.org/way/875447302",
+        "note": "Gần KTX Khu A và bến xe buýt Khu A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8011809, 10.8663007]
+      },
+      "properties": {
+        "id": "ga_metro_dhqg",
+        "name": "Ga Metro Đại học Quốc gia (Tuyến Metro số 1)",
+        "name_en": "National University Metro Station",
+        "short_name": "Ga ĐHQG",
+        "category": "transit",
+        "category_vi": "Giao thông công cộng / Bến xe",
+        "latitude": 10.8663007,
+        "longitude": 106.8011809,
+        "osm_id": "way/1047604521",
+        "osm_url": "https://www.openstreetmap.org/way/1047604521"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8076283, 10.8744655]
+      },
+      "properties": {
+        "id": "ben_xe_buyt_khu_a",
+        "name": "Bến xe buýt Khu A ĐHQG-HCM",
+        "name_en": "VNU-HCM Area A Bus Station",
+        "short_name": "Bến xe buýt Khu A",
+        "category": "transit",
+        "category_vi": "Giao thông công cộng / Bến xe",
+        "latitude": 10.8744655,
+        "longitude": 106.8076283,
+        "osm_id": "way/718066047",
+        "osm_url": "https://www.openstreetmap.org/way/718066047"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7787310, 10.8841829]
+      },
+      "properties": {
+        "id": "ben_xe_buyt_khu_b",
+        "name": "Bến xe buýt Đại học Quốc gia (Khu B)",
+        "name_en": "VNU-HCM Area B Bus Station",
+        "short_name": "Bến xe buýt Khu B",
+        "category": "transit",
+        "category_vi": "Giao thông công cộng / Bến xe",
+        "latitude": 10.8841829,
+        "longitude": 106.7787310,
+        "osm_id": "node/11773635263",
+        "osm_url": "https://www.openstreetmap.org/node/11773635263"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8162117, 10.8798790]
+      },
+      "properties": {
+        "id": "ben_xe_mien_dong_moi",
+        "name": "Bến xe Miền Đông Mới",
+        "name_en": "New Eastern Bus Station",
+        "short_name": "Bến xe Miền Đông Mới",
+        "category": "transit",
+        "category_vi": "Giao thông công cộng / Bến xe",
+        "latitude": 10.8798790,
+        "longitude": 106.8162117,
+        "osm_id": "way/1178249798",
+        "osm_url": "https://www.openstreetmap.org/way/1178249798"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.7737544, 10.8877121]
+      },
+      "properties": {
+        "id": "bv_hoan_my_thu_duc",
+        "name": "Bệnh viện Đa khoa Quốc tế Hoàn Mỹ Thủ Đức",
+        "name_en": "Hoan My Thu Duc International General Hospital",
+        "short_name": "BV Hoàn Mỹ Thủ Đức",
+        "category": "hospital",
+        "category_vi": "Y tế / Bệnh viện",
+        "latitude": 10.8877121,
+        "longitude": 106.7737544,
+        "osm_id": "way/1024308083",
+        "osm_url": "https://www.openstreetmap.org/way/1024308083"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [106.8093703, 10.8702519]
+      },
+      "properties": {
+        "id": "bv_ung_buou_cs2",
+        "name": "Bệnh viện Ung bướu TP.HCM - Cơ sở 2",
+        "name_en": "HCMC Oncology Hospital Campus 2",
+        "short_name": "BV Ung bướu CS2",
+        "category": "hospital",
+        "category_vi": "Y tế / Bệnh viện",
+        "latitude": 10.8702519,
+        "longitude": 106.8093703,
+        "osm_id": "way/605281204",
+        "osm_url": "https://www.openstreetmap.org/way/605281204"
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+\section{Phân tích và Thiết kế Hệ thống}\label{sec:ch3}
+
+\subsection{Mô hình dữ liệu}
+Để vừa phục vụ giải các bài toán mạng viễn thông tổng quát (danh sách đỉnh và liên kết linh hoạt), vừa đáp ứng định tuyến tốc độ cao trên đồ thị bản đồ thực kích thước lớn ($> 13.000$ đỉnh), hệ thống lõi được tổ chức xoay quanh bốn mô hình dữ liệu chính:
+
+\begin{enumerate}
+    \item \textbf{Hàng đợi ưu tiên 4 nhánh \texttt{QuaternaryMinHeap} (\texttt{heap.rs}):} Lưu các cặp \texttt{(key: i64, node: u32)} liên tiếp trong một vector phẳng thay cho cấu trúc nhị phân. Mỗi nút ở chỉ mục $i$ có nút cha tại $(i - 1) \gg 2$ và tối đa bốn nút con từ $(i \ll 2) + 1$ đến $(i \ll 2) + 4$. Hệ số phân nhánh $d = 4$ giúp giảm chiều cao cây đi một nửa so với heap nhị phân ($\log_4 n$ thay cho $\log_2 n$) và đưa cả bốn khóa con nằm gọn trong $64\text{ byte}$ của một dòng cache CPU, rút ngắn đáng kể thời gian thao tác \texttt{pop()}.
+
+    \item \textbf{Đồ thị nén CSR \texttt{CsrGraph} và bộ đệm theo kỷ nguyên \texttt{SearchScratch} (\texttt{graph.rs}, \texttt{routing.rs}):} Dùng cho mạng đường phố thực tế đóng gói sẵn ở định dạng nhị phân \texttt{.navbin} có kiểm tra toàn vẹn CRC32. Bộ đệm tìm kiếm \texttt{SearchScratch} cấp phát trước một lần duy nhất các mảng \texttt{g\_score}, \texttt{parent}, \texttt{seen\_epoch} và \texttt{closed\_epoch}. Mỗi truy vấn mới chỉ tăng biến đếm \texttt{current\_epoch} lên $1$ thay vì khởi tạo lại toàn bộ mảng kích thước $|V|$, qua đó loại bỏ hoàn toàn cấp phát heap trong lúc tìm đường.
+
+    \item \textbf{Đồ thị mạng tổng quát \texttt{NetworkGraph} (\texttt{network\_flow.rs}):} Quản lý tập nút \texttt{NetworkNode \{id, x, y\}} và tập liên kết \texttt{NetworkEdge \{u, v, weight, capacity, directed\}}, hỗ trợ đồng thời trọng số định tuyến $w$ (độ trễ, khoảng cách, suy hao) và dung lượng băng thông $c$ trên cùng một cấu trúc danh sách kề xuôi -- ngược.
+
+    \item \textbf{Mạng thặng dư \texttt{ResidualNetwork} và cung \texttt{ResidualArc} (\texttt{network\_flow.rs}):} Với mỗi liên kết $(u, v)$ có dung lượng $c \ge 0$, mạng thặng dư tạo ra một cặp cung đối ngẫu liên kết chéo thông qua chỉ mục \texttt{rev}: cung xuôi tại \texttt{adj[u]} mang dung lượng ban đầu $c$ và cung ngược tại \texttt{adj[v]} mang dung lượng $0$ (nếu liên kết có hướng) hoặc $c$ (nếu liên kết vô hướng hai chiều). Nhờ trường \texttt{rev}, việc cập nhật $c_f$ xuôi và ngược khi tăng luồng chỉ tốn một phép truy cập $O(1)$ không cần tìm kiếm lại trong danh sách kề.
+\end{enumerate}
+
+\subsection{Sơ đồ khối thuật toán Dijkstra và Ford--Fulkerson}
+Hình~\ref{fig:flow-dijkstra} và Hình~\ref{fig:flow-ff} trình bày lưu đồ điều khiển chi tiết của hai giải thuật trọng tâm được hiện thực trong chương trình.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    node distance=5.5mm and 8mm,
+    font=\footnotesize,
+    every node/.style={align=center},
+    startstop/.style={rectangle, rounded corners=4pt, draw=black, fill=backgroundColour, minimum width=3.4cm, minimum height=6.5mm, inner sep=4pt},
+    process/.style={rectangle, draw=black, fill=white, minimum width=4.6cm, minimum height=7mm, inner sep=4pt},
+    decision/.style={diamond, aspect=2.6, draw=black, fill=backgroundColour, inner sep=2pt},
+    arrow/.style={-{Stealth[length=2.2mm]}, thick}
+]
+\node[startstop] (start) {\textbf{Bắt đầu:} Nhận $G$, nguồn $s$, đích $t$};
+\node[decision, below=of start] (neg) {Có cạnh $w < 0$?};
+\node[process, right=12mm of neg, minimum width=3.2cm] (err) {Báo lỗi vi phạm điều kiện $w \ge 0$};
+\node[process, below=of neg] (init) {Khởi tạo $d[s] \leftarrow 0$, $d[v \neq s] \leftarrow \infty$; đẩy $(0, s)$ vào 4-ary Heap};
+\node[decision, below=of init] (empty) {Heap rỗng?};
+\node[process, right=12mm of empty, minimum width=3.2cm] (unreach) {Kết luận $t$ không liên thông};
+\node[process, below=of empty] (pop) {Rút $(d_u, u)$ có khóa nhỏ nhất; bỏ qua nếu $u$ đã chốt};
+\node[decision, below=of pop] (ist) {$u == t$?};
+\node[process, below=of ist] (relax) {Chốt $u$; với mỗi kề $v$ chưa chốt: nếu $d_u + w(u,v) < d[v]$\\thì cập nhật $d[v]$, $\text{parent}[v] \leftarrow u$ và đẩy $(d[v], v)$ vào Heap};
+\node[startstop, right=12mm of ist, minimum width=3.4cm] (done) {\textbf{Kết thúc:} Truy vết ngược \texttt{parent[]} $\Rightarrow$ Đường đi \& $d[t]$};
+
+\draw[arrow] (start) -- (neg);
+\draw[arrow] (neg) -- node[above]{\scriptsize Có} (err);
+\draw[arrow] (neg) -- node[right]{\scriptsize Không} (init);
+\draw[arrow] (init) -- (empty);
+\draw[arrow] (empty) -- node[above]{\scriptsize Có} (unreach);
+\draw[arrow] (empty) -- node[right]{\scriptsize Không} (pop);
+\draw[arrow] (pop) -- (ist);
+\draw[arrow] (ist) -- node[above]{\scriptsize Có} (done);
+\draw[arrow] (ist) -- node[right]{\scriptsize Không} (relax);
+\draw[arrow] (relax.west) -- ++(-1.2,0) |- (empty.west);
+\end{tikzpicture}
+\caption[Sơ đồ khối thuật toán Dijkstra (4-ary Min-Heap)]{Sơ đồ khối thuật toán Dijkstra sử dụng hàng đợi ưu tiên 4 nhánh (\texttt{QuaternaryMinHeap}).}
+\label{fig:flow-dijkstra}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+    node distance=5.5mm and 8mm,
+    font=\footnotesize,
+    every node/.style={align=center},
+    startstop/.style={rectangle, rounded corners=4pt, draw=black, fill=backgroundColour, minimum width=3.6cm, minimum height=6.5mm, inner sep=4pt},
+    process/.style={rectangle, draw=black, fill=white, minimum width=5.0cm, minimum height=7mm, inner sep=4pt},
+    decision/.style={diamond, aspect=2.5, draw=black, fill=backgroundColour, inner sep=2pt},
+    arrow/.style={-{Stealth[length=2.2mm]}, thick}
+]
+\node[startstop] (start) {\textbf{Bắt đầu:} Nhận mạng $G(V, E, c)$, nguồn $s$, đích $t$ ($s \neq t$)};
+\node[process, below=of start, text width=7.4cm] (build) {Xây mạng thặng dư $G_f$ với các cặp cung \texttt{(u->v, rev)};\\gán $\text{total\_flow} \leftarrow 0$, $\text{epoch} \leftarrow 0$};
+\node[process, below=of build, text width=7.4cm] (dfs) {Tăng \texttt{epoch}; gọi DFS từ $s$ đến $t$ trên cung $c_f > 0$\\tìm đường tăng luồng và nút thắt cổ chai $b$};
+\node[decision, below=of dfs] (found) {$b > 0$?};
+\node[process, below=7mm of found, text width=5.2cm] (update) {Cộng $\text{total\_flow} \leftarrow \text{total\_flow} + b$;\\dọc đường tăng: trừ $c_f$ xuôi đi $b$, cộng $c_f$ ngược $b$};
+\node[process, right=21mm of found, text width=4.1cm] (mincut) {Duyệt BFS trên $G_f$ ($c_f > 0$) từ $s$\\thu tập $S^*$ và các cạnh cắt $S^* \to V\setminus S^*$};
+\node[startstop, below=7mm of mincut, text width=4.1cm] (done) {\textbf{Kết thúc:} Kiểm chứng $|f| = c(S^*, T^*)$ \& bảo toàn luồng};
+
+\draw[arrow] (start) -- (build);
+\draw[arrow] (build) -- (dfs);
+\draw[arrow] (dfs) -- (found);
+\draw[arrow] (found) -- node[right]{\scriptsize Có} (update);
+\draw[arrow] (update.west) -- ++(-1.2,0) |- (dfs.west);
+\draw[arrow] (found) -- node[above]{\scriptsize Không ($b = 0$)} (mincut);
+\draw[arrow] (mincut) -- (done);
+\end{tikzpicture}
+\caption{Sơ đồ khối thuật toán Ford--Fulkerson (DFS tăng luồng trên mạng thặng dư) và trích xuất Min-Cut.}
+\label{fig:flow-ff}
+\end{figure}
+
+\subsection{Thiết kế chương trình}
+Hệ thống được kiến trúc theo mô hình phân tầng rạch ròi nhằm cô lập hoàn toàn nghiệp vụ tính toán lõi khỏi các lớp thực nghiệm và hiển thị:
+\begin{enumerate}
+    \item \textbf{Tầng lõi giải thuật (\texttt{crates/nav-core}):} Đóng gói các module thuật toán thuần Rust (\texttt{heap.rs}, \texttt{graph.rs}, \texttt{routing.rs}, \texttt{network\_flow.rs}), không chứa mã giao diện và không phụ thuộc bất kỳ thư viện bên thứ ba nào (\textit{zero external crate dependencies}). Tầng này chịu trách nhiệm toàn bộ việc xử lý đồ thị, chạy thuật toán và xác thực tính bất biến toán học.
+    \item \textbf{Tầng thực nghiệm và kiểm chứng (\texttt{crates/nav-bench}):} Gồm các chương trình đo hiệu năng (\texttt{telecom\_bench} và \texttt{nav-bench}) gọi trực tiếp vào tầng lõi dưới chế độ tối ưu \texttt{--release}, đo đạc thời gian chính xác đến từng micro-giây bằng \texttt{std::time::Instant}, đếm số lần cấp phát bộ nhớ toàn cục qua \texttt{CountingAlloc}, và xuất dữ liệu kiểm chứng.
+    \item \textbf{Lớp giao tiếp và công cụ minh họa trực quan (FFI \& Demo trực quan):} Cung cấp giao diện nhị phân chuẩn C (\texttt{crates/nav-ffi}) để kết nối tới ứng dụng trực quan hóa tương tác trên Linux Desktop và Android phục vụ việc kiểm thử thao tác dựng đồ thị trực quan cũng như mô phỏng dẫn đường trên bản đồ thực địa khu vực Làng Đại học. Trong khuôn khổ báo cáo này, lớp giao diện chỉ đóng vai trò công cụ quan sát hỗ trợ kiểm thử thực nghiệm và không đi sâu phân tích hay đưa mã nguồn giao diện vào nội dung.
+\end{enumerate}

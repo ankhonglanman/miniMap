@@ -1,0 +1,11 @@
+[package]
+name = "nav-ffi"
+version = "0.1.0"
+edition = "2021"
+description = "C-ABI FFI bridge exposing nav-core for Android JNI/Flutter/iOS"
+
+[lib]
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+nav-core = { path = "../nav-core" }

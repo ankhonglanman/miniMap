@@ -1,0 +1,17 @@
+\section{Kết luận và Hướng phát triển}\label{sec:ch6}
+
+\subsection{Kết luận}
+Báo cáo đã hoàn thành đầy đủ các mục tiêu đặt ra đối với bài toán tối ưu trên đồ thị và mạng lưu lượng trong khuôn khổ môn học Kỹ thuật Ra Quyết Định:
+\begin{enumerate}
+    \item \textbf{Về mặt lý thuyết:} Đã hệ thống hóa chặt chẽ mô hình toán học của đồ thị có hướng/vô hướng, biểu diễn hàng nén CSR, bài toán Đường đi ngắn nhất, bài toán Luồng cực đại và Định lý \textit{Max-Flow Min-Cut}, gắn liền với các ứng dụng trọng điểm trong ngành Điện tử -- Viễn thông (OSPF, MPLS-TE, WSN/5G Backhaul, truyền dẫn quang và bản đồ số).
+    \item \textbf{Về mặt cài đặt lõi bằng Rust:} Đã thiết kế và cài đặt hoàn chỉnh hai giải thuật trọng tâm là \textbf{Dijkstra} (trên cả \texttt{CsrGraph} dùng \texttt{SearchScratch} đạt $0$ cấp phát heap động mỗi truy vấn và trên \texttt{NetworkGraph} tổng quát) cùng \textbf{Ford--Fulkerson} (kèm cơ chế tự động trích xuất lát cắt cực tiểu \textit{Min-Cut} và kiểm chứng bảo toàn luồng), vận hành hoàn toàn không phụ thuộc thư viện ngoài.
+    \item \textbf{Về kiểm chứng và thực nghiệm:} Kết quả đối chứng trên $120$ đồ thị ngẫu nhiên đạt tỷ lệ chính xác $100\%$. Trên bốn kịch bản thực nghiệm Kỹ thuật -- Viễn thông và mạng đường phố Làng Đại học ĐHQG-HCM ($13.174$ nút / $26.019$ cạnh), các phép đo trực tiếp chỉ ra rõ biên giới ưu thế của từng giải thuật: \textbf{Dijkstra} với \texttt{QuaternaryMinHeap} vượt trội về tốc độ thuần trên các đồ thị lõi quy mô vừa ($0{,}32\ \mu\text{s}$ tại 12 router, $0{,}96$--$1{,}74\ \mu\text{s}$ tại $50$--$54$ nút), trong khi \textbf{Ford--Fulkerson} thể hiện ưu thế đơn giản, nhanh gọn trên mạng dung lượng nhỏ ($1{,}20\ \mu\text{s}$) và dễ trực quan hóa lát cắt cổ chai, nhưng cần nhường chỗ cho các thuật toán phân tầng như Dinic (nhanh hơn $38{,}1\times$ tại $N = 400$) hay định tuyến dẫn hướng tọa độ $A^*$ (giảm $67{,}1\%$ số đỉnh mở rộng trên bản đồ thực) khi hệ thống mở rộng quy mô lớn.
+\end{enumerate}
+
+\subsection{Hướng phát triển}
+Trong các giai đoạn tiếp theo, đề tài có thể mở rộng theo ba hướng kỹ thuật có giá trị ứng dụng cao:
+\begin{itemize}
+    \item \textbf{Tối ưu đa tiêu chí (\textit{Min-Cost Max-Flow}) cho mạng MPLS-TE:} Kết hợp đồng thời giá cước/độ trễ của cạnh với giới hạn dung lượng băng thông nhằm tìm phương án điều phối lưu lượng vừa tối đa hóa thông lượng vừa tối thiểu hóa chi phí vận hành toàn mạng.
+    \item \textbf{Định tuyến có ràng buộc chất lượng dịch vụ (\textit{QoS-Constrained Routing}):} Mở rộng bài toán đường đi ngắn nhất có thêm ràng buộc về độ trễ đầu-cuối tối đa và tỷ lệ mất gói cho lưu lượng thời gian thực trong mạng 5G.
+    \item \textbf{Phân cấp đường trục (\textit{Contraction Hierarchies}):} Tiền xử lý đồ thị bản đồ quy mô hàng trăm nghìn nút giao thông để đưa thời gian phản hồi trên thiết bị di động từ mức trăm micro-giây xuống dưới $10\ \mu\text{s}$.
+\end{itemize}

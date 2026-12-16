@@ -1,0 +1,6999 @@
+{
+  "type": "FeatureCollection",
+  "name": "Đồ thị định tuyến Làng Đại học ĐHQG-HCM & Phúc Đạt Tower",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8054904,
+            10.880265
+          ],
+          [
+            106.8013783,
+            10.8776707
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmut_cs2",
+        "v": "hcmiu",
+        "u_name": "HCMUT CS2",
+        "v_name": "HCMIU",
+        "haversine_m": 533.7,
+        "road_distance_m_uv": 1446.5,
+        "road_distance_m_vu": 1449.8,
+        "road_duration_s_uv": 221.2,
+        "road_duration_s_vu": 204.2,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8054904,
+            10.880265
+          ],
+          [
+            106.8050967,
+            10.872518
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmut_cs2",
+        "v": "dhannd",
+        "u_name": "HCMUT CS2",
+        "v_name": "ĐH An ninh",
+        "haversine_m": 862.5,
+        "road_distance_m_uv": 1678.5,
+        "road_distance_m_vu": 1077.6,
+        "road_duration_s_uv": 227.6,
+        "road_duration_s_vu": 147.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8054904,
+            10.880265
+          ],
+          [
+            106.8077873,
+            10.8785713
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmut_cs2",
+        "v": "ktx_khu_a",
+        "u_name": "HCMUT CS2",
+        "v_name": "KTX Khu A",
+        "haversine_m": 313.6,
+        "road_distance_m_uv": 1483.3,
+        "road_distance_m_vu": 1439.5,
+        "road_duration_s_uv": 195.6,
+        "road_duration_s_vu": 198.5,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8054904,
+            10.880265
+          ],
+          [
+            106.8108442,
+            10.8824153
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmut_cs2",
+        "v": "tt_tdtt_dhqg",
+        "u_name": "HCMUT CS2",
+        "v_name": "TT TDTT",
+        "haversine_m": 631.6,
+        "road_distance_m_uv": 1455.6,
+        "road_distance_m_vu": 1272.0,
+        "road_duration_s_uv": 227.2,
+        "road_duration_s_vu": 198.5,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8054904,
+            10.880265
+          ],
+          [
+            106.8007055,
+            10.8753824
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmut_cs2",
+        "v": "cinestar_sinh_vien",
+        "u_name": "HCMUT CS2",
+        "v_name": "Cinestar NVHSV",
+        "haversine_m": 753.5,
+        "road_distance_m_uv": 1636.6,
+        "road_distance_m_vu": 1576.0,
+        "road_duration_s_uv": 241.9,
+        "road_duration_s_vu": 220.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8054904,
+            10.880265
+          ],
+          [
+            106.804079,
+            10.8725181
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmut_cs2",
+        "v": "com_chay_8k",
+        "u_name": "HCMUT CS2",
+        "v_name": "Cơm Chay 8k",
+        "haversine_m": 875.1,
+        "road_distance_m_uv": 1619.3,
+        "road_distance_m_vu": 1113.3,
+        "road_duration_s_uv": 217.9,
+        "road_duration_s_vu": 148.3,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7968869,
+            10.8760932
+          ],
+          [
+            106.8013783,
+            10.8776707
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmus_cs2",
+        "v": "hcmiu",
+        "u_name": "HCMUS CS2",
+        "v_name": "HCMIU",
+        "haversine_m": 520.9,
+        "road_distance_m_uv": 664.0,
+        "road_distance_m_vu": 643.0,
+        "road_duration_s_uv": 120.5,
+        "road_duration_s_vu": 118.1,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7968869,
+            10.8760932
+          ],
+          [
+            106.7991557,
+            10.8780213
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmus_cs2",
+        "v": "ptnk_cs2",
+        "u_name": "HCMUS CS2",
+        "v_name": "PTNK CS2",
+        "haversine_m": 327.6,
+        "road_distance_m_uv": 524.3,
+        "road_distance_m_vu": 661.0,
+        "road_duration_s_uv": 100.1,
+        "road_duration_s_vu": 122.6,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7968869,
+            10.8760932
+          ],
+          [
+            106.7978144,
+            10.8797549
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmus_cs2",
+        "v": "doc_shakespeare",
+        "u_name": "HCMUS CS2",
+        "v_name": "Dốc Shakespeare",
+        "haversine_m": 419.6,
+        "road_distance_m_uv": 923.0,
+        "road_distance_m_vu": 923.0,
+        "road_duration_s_uv": 128.7,
+        "road_duration_s_vu": 130.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7968869,
+            10.8760932
+          ],
+          [
+            106.8007055,
+            10.8753824
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmus_cs2",
+        "v": "cinestar_sinh_vien",
+        "u_name": "HCMUS CS2",
+        "v_name": "Cinestar NVHSV",
+        "haversine_m": 424.4,
+        "road_distance_m_uv": 931.7,
+        "road_distance_m_vu": 997.0,
+        "road_duration_s_uv": 152.1,
+        "road_duration_s_vu": 172.1,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7968869,
+            10.8760932
+          ],
+          [
+            106.7988693,
+            10.8749461
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmus_cs2",
+        "v": "mi_cay_naga",
+        "u_name": "HCMUS CS2",
+        "v_name": "Mì Cay Naga",
+        "haversine_m": 251.3,
+        "road_distance_m_uv": 289.9,
+        "road_distance_m_vu": 290.5,
+        "road_duration_s_uv": 54.4,
+        "road_duration_s_vu": 51.3,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8001463,
+            10.8705799
+          ],
+          [
+            106.79575,
+            10.8720052
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmussh_cs2",
+        "v": "ush",
+        "u_name": "HCMUSSH CS2",
+        "v_name": "ĐH TDTT",
+        "haversine_m": 505.6,
+        "road_distance_m_uv": 766.6,
+        "road_distance_m_vu": 804.4,
+        "road_duration_s_uv": 144.4,
+        "road_duration_s_vu": 162.9,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8001463,
+            10.8705799
+          ],
+          [
+            106.796229,
+            10.8689558
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmussh_cs2",
+        "v": "nha_dieu_hanh_dhqg",
+        "u_name": "HCMUSSH CS2",
+        "v_name": "Nhà Điều hành",
+        "haversine_m": 464.3,
+        "road_distance_m_uv": 726.2,
+        "road_distance_m_vu": 763.9,
+        "road_duration_s_uv": 152.7,
+        "road_duration_s_vu": 163.9,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8001463,
+            10.8705799
+          ],
+          [
+            106.7962088,
+            10.8697775
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmussh_cs2",
+        "v": "thu_vien_trung_tam",
+        "u_name": "HCMUSSH CS2",
+        "v_name": "Thư viện Trung tâm",
+        "haversine_m": 439.1,
+        "road_distance_m_uv": 686.0,
+        "road_distance_m_vu": 723.6,
+        "road_duration_s_uv": 141.9,
+        "road_duration_s_vu": 152.8,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8001463,
+            10.8705799
+          ],
+          [
+            106.7941274,
+            10.8681221
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmussh_cs2",
+        "v": "itp",
+        "u_name": "HCMUSSH CS2",
+        "v_name": "ITP",
+        "haversine_m": 711.8,
+        "road_distance_m_uv": 963.0,
+        "road_distance_m_vu": 1000.9,
+        "road_duration_s_uv": 152.1,
+        "road_duration_s_vu": 171.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8001463,
+            10.8705799
+          ],
+          [
+            106.7994093,
+            10.8743232
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmussh_cs2",
+        "v": "dormitory_coffee",
+        "u_name": "HCMUSSH CS2",
+        "v_name": "Dormitory Coffee",
+        "haversine_m": 423.9,
+        "road_distance_m_uv": 1366.4,
+        "road_distance_m_vu": 1115.5,
+        "road_duration_s_uv": 219.5,
+        "road_duration_s_vu": 196.0,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8001463,
+            10.8705799
+          ],
+          [
+            106.804079,
+            10.8725181
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmussh_cs2",
+        "v": "com_chay_8k",
+        "u_name": "HCMUSSH CS2",
+        "v_name": "Cơm Chay 8k",
+        "haversine_m": 480.5,
+        "road_distance_m_uv": 1290.8,
+        "road_distance_m_vu": 1891.1,
+        "road_duration_s_uv": 171.9,
+        "road_duration_s_vu": 263.9,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8001463,
+            10.8705799
+          ],
+          [
+            106.8011809,
+            10.8663007
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmussh_cs2",
+        "v": "ga_metro_dhqg",
+        "u_name": "HCMUSSH CS2",
+        "v_name": "Ga ĐHQG",
+        "haversine_m": 489.1,
+        "road_distance_m_uv": 6733.2,
+        "road_distance_m_vu": 2034.2,
+        "road_duration_s_uv": 499.0,
+        "road_duration_s_vu": 248.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.7976787,
+            10.8885456
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "uhs",
+        "u_name": "HCMIU",
+        "v_name": "UHS",
+        "haversine_m": 1274.9,
+        "road_distance_m_uv": 1843.6,
+        "road_distance_m_vu": 1513.8,
+        "road_duration_s_uv": 254.4,
+        "road_duration_s_vu": 216.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.7893323,
+            10.8725705
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "hcmuaf",
+        "u_name": "HCMIU",
+        "v_name": "ĐH Nông Lâm",
+        "haversine_m": 1432.4,
+        "road_distance_m_uv": 1772.9,
+        "road_distance_m_vu": 1781.4,
+        "road_duration_s_uv": 209.1,
+        "road_duration_s_vu": 214.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.8050967,
+            10.872518
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "dhannd",
+        "u_name": "HCMIU",
+        "v_name": "ĐH An ninh",
+        "haversine_m": 702.2,
+        "road_distance_m_uv": 902.4,
+        "road_distance_m_vu": 947.4,
+        "road_duration_s_uv": 138.9,
+        "road_duration_s_vu": 149.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.7869272,
+            10.8788714
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "ier",
+        "u_name": "HCMIU",
+        "v_name": "IER",
+        "haversine_m": 1583.7,
+        "road_distance_m_uv": 2184.8,
+        "road_distance_m_vu": 2097.8,
+        "road_duration_s_uv": 324.1,
+        "road_duration_s_vu": 299.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.7991557,
+            10.8780213
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "ptnk_cs2",
+        "u_name": "HCMIU",
+        "v_name": "PTNK CS2",
+        "haversine_m": 245.8,
+        "road_distance_m_uv": 604.8,
+        "road_distance_m_vu": 796.8,
+        "road_duration_s_uv": 126.5,
+        "road_duration_s_vu": 163.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.8007165,
+            10.8751478
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "nha_van_hoa_sinh_vien",
+        "u_name": "HCMIU",
+        "v_name": "NVHSV",
+        "haversine_m": 289.7,
+        "road_distance_m_uv": 574.1,
+        "road_distance_m_vu": 660.4,
+        "road_duration_s_uv": 123.4,
+        "road_duration_s_vu": 143.2,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.8016555,
+            10.889765
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "tt_gdqp_an",
+        "u_name": "HCMIU",
+        "v_name": "TT GDQP-AN",
+        "haversine_m": 1345.2,
+        "road_distance_m_uv": 2005.9,
+        "road_distance_m_vu": 2048.1,
+        "road_duration_s_uv": 302.6,
+        "road_duration_s_vu": 329.2,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.8108442,
+            10.8824153
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "tt_tdtt_dhqg",
+        "u_name": "HCMIU",
+        "v_name": "TT TDTT",
+        "haversine_m": 1160.5,
+        "road_distance_m_uv": 2285.6,
+        "road_distance_m_vu": 2085.6,
+        "road_duration_s_uv": 319.1,
+        "road_duration_s_vu": 306.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.7945044,
+            10.8831712
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "ho_da_01",
+        "u_name": "HCMIU",
+        "v_name": "Hồ Đá",
+        "haversine_m": 968.2,
+        "road_distance_m_uv": 931.9,
+        "road_distance_m_vu": 1000.2,
+        "road_duration_s_uv": 132.0,
+        "road_duration_s_vu": 152.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.7978144,
+            10.8797549
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "doc_shakespeare",
+        "u_name": "HCMIU",
+        "v_name": "Dốc Shakespeare",
+        "haversine_m": 452.9,
+        "road_distance_m_uv": 562.4,
+        "road_distance_m_vu": 583.4,
+        "road_duration_s_uv": 85.8,
+        "road_duration_s_vu": 93.1,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.8007055,
+            10.8753824
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "cinestar_sinh_vien",
+        "u_name": "HCMIU",
+        "v_name": "Cinestar NVHSV",
+        "haversine_m": 264.8,
+        "road_distance_m_uv": 549.2,
+        "road_distance_m_vu": 635.5,
+        "road_duration_s_uv": 119.6,
+        "road_duration_s_vu": 137.9,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.7994696,
+            10.8749379
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "student_station_coffee",
+        "u_name": "HCMIU",
+        "v_name": "Student Station",
+        "haversine_m": 368.5,
+        "road_distance_m_uv": 728.3,
+        "road_distance_m_vu": 485.6,
+        "road_duration_s_uv": 146.1,
+        "road_duration_s_vu": 102.6,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.7994051,
+            10.8747588
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "bobapop_lang_dai_hoc",
+        "u_name": "HCMIU",
+        "v_name": "BoBaPop",
+        "haversine_m": 388.9,
+        "road_distance_m_uv": 707.8,
+        "road_distance_m_vu": 506.1,
+        "road_duration_s_uv": 141.1,
+        "road_duration_s_vu": 107.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.7994093,
+            10.8743232
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "dormitory_coffee",
+        "u_name": "HCMIU",
+        "v_name": "Dormitory Coffee",
+        "haversine_m": 429.9,
+        "road_distance_m_uv": 663.3,
+        "road_distance_m_vu": 550.6,
+        "road_duration_s_uv": 130.4,
+        "road_duration_s_vu": 118.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.7988693,
+            10.8749461
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "mi_cay_naga",
+        "u_name": "HCMIU",
+        "v_name": "Mì Cay Naga",
+        "haversine_m": 408.5,
+        "road_distance_m_uv": 661.2,
+        "road_distance_m_vu": 647.9,
+        "road_duration_s_uv": 126.3,
+        "road_duration_s_vu": 113.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8013783,
+            10.8776707
+          ],
+          [
+            106.804079,
+            10.8725181
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmiu",
+        "v": "com_chay_8k",
+        "u_name": "HCMIU",
+        "v_name": "Cơm Chay 8k",
+        "haversine_m": 644.4,
+        "road_distance_m_uv": 843.1,
+        "road_distance_m_vu": 983.1,
+        "road_duration_s_uv": 129.2,
+        "road_duration_s_vu": 150.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8033328,
+            10.8700148
+          ],
+          [
+            106.79575,
+            10.8720052
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uit",
+        "v": "ush",
+        "u_name": "UIT",
+        "v_name": "ĐH TDTT",
+        "haversine_m": 857.1,
+        "road_distance_m_uv": 2389.4,
+        "road_distance_m_vu": 6254.3,
+        "road_duration_s_uv": 276.6,
+        "road_duration_s_vu": 499.9,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8033328,
+            10.8700148
+          ],
+          [
+            106.8077873,
+            10.8785713
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uit",
+        "v": "ktx_khu_a",
+        "u_name": "UIT",
+        "v_name": "KTX Khu A",
+        "haversine_m": 1068.6,
+        "road_distance_m_uv": 5800.7,
+        "road_distance_m_vu": 1714.3,
+        "road_duration_s_uv": 452.4,
+        "road_duration_s_vu": 187.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8033328,
+            10.8700148
+          ],
+          [
+            106.796229,
+            10.8689558
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uit",
+        "v": "nha_dieu_hanh_dhqg",
+        "u_name": "UIT",
+        "v_name": "Nhà Điều hành",
+        "haversine_m": 784.6,
+        "road_distance_m_uv": 2271.7,
+        "road_distance_m_vu": 6136.6,
+        "road_duration_s_uv": 288.7,
+        "road_duration_s_vu": 505.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8033328,
+            10.8700148
+          ],
+          [
+            106.7962088,
+            10.8697775
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uit",
+        "v": "thu_vien_trung_tam",
+        "u_name": "UIT",
+        "v_name": "Thư viện Trung tâm",
+        "haversine_m": 778.4,
+        "road_distance_m_uv": 2218.6,
+        "road_distance_m_vu": 6083.5,
+        "road_duration_s_uv": 272.6,
+        "road_duration_s_vu": 495.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8033328,
+            10.8700148
+          ],
+          [
+            106.7941274,
+            10.8681221
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uit",
+        "v": "itp",
+        "u_name": "UIT",
+        "v_name": "ITP",
+        "haversine_m": 1027.0,
+        "road_distance_m_uv": 2053.7,
+        "road_distance_m_vu": 5918.5,
+        "road_duration_s_uv": 237.3,
+        "road_duration_s_vu": 460.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8033328,
+            10.8700148
+          ],
+          [
+            106.8080647,
+            10.8738144
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uit",
+        "v": "sieu_thi_621",
+        "u_name": "UIT",
+        "v_name": "Siêu thị 621",
+        "haversine_m": 667.5,
+        "road_distance_m_uv": 5032.6,
+        "road_distance_m_vu": 1105.8,
+        "road_duration_s_uv": 362.8,
+        "road_duration_s_vu": 117.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8033328,
+            10.8700148
+          ],
+          [
+            106.8011809,
+            10.8663007
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uit",
+        "v": "ga_metro_dhqg",
+        "u_name": "UIT",
+        "v_name": "Ga ĐHQG",
+        "haversine_m": 475.2,
+        "road_distance_m_uv": 727.1,
+        "road_distance_m_vu": 5236.7,
+        "road_duration_s_uv": 107.9,
+        "road_duration_s_vu": 376.6,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8033328,
+            10.8700148
+          ],
+          [
+            106.8076283,
+            10.8744655
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uit",
+        "v": "ben_xe_buyt_khu_a",
+        "u_name": "UIT",
+        "v_name": "Bến xe buýt Khu A",
+        "haversine_m": 681.9,
+        "road_distance_m_uv": 5196.3,
+        "road_distance_m_vu": 1269.6,
+        "road_duration_s_uv": 385.0,
+        "road_duration_s_vu": 136.5,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8033328,
+            10.8700148
+          ],
+          [
+            106.8162117,
+            10.879879
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uit",
+        "v": "ben_xe_mien_dong_moi",
+        "u_name": "UIT",
+        "v_name": "Bến xe Miền Đông Mới",
+        "haversine_m": 1783.5,
+        "road_distance_m_uv": 6717.8,
+        "road_distance_m_vu": 3767.5,
+        "road_duration_s_uv": 496.9,
+        "road_duration_s_vu": 380.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8033328,
+            10.8700148
+          ],
+          [
+            106.8093703,
+            10.8702519
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uit",
+        "v": "bv_ung_buou_cs2",
+        "u_name": "UIT",
+        "v_name": "BV Ung bướu CS2",
+        "haversine_m": 659.8,
+        "road_distance_m_uv": 4792.3,
+        "road_distance_m_vu": 2149.1,
+        "road_duration_s_uv": 389.9,
+        "road_duration_s_vu": 284.9,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7785263,
+            10.8711786
+          ],
+          [
+            106.7901571,
+            10.8700673
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uel",
+        "v": "ktx_co_may",
+        "u_name": "UEL",
+        "v_name": "KTX Cỏ May",
+        "haversine_m": 1276.1,
+        "road_distance_m_uv": 2724.4,
+        "road_distance_m_vu": 2196.1,
+        "road_duration_s_uv": 323.1,
+        "road_duration_s_vu": 274.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7785263,
+            10.8711786
+          ],
+          [
+            106.7869272,
+            10.8788714
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uel",
+        "v": "ier",
+        "u_name": "UEL",
+        "v_name": "IER",
+        "haversine_m": 1254.3,
+        "road_distance_m_uv": 1918.9,
+        "road_distance_m_vu": 3324.5,
+        "road_duration_s_uv": 294.3,
+        "road_duration_s_vu": 458.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7785263,
+            10.8711786
+          ],
+          [
+            106.7765643,
+            10.8678187
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uel",
+        "v": "galaxy_linh_trung",
+        "u_name": "UEL",
+        "v_name": "Galaxy Linh Trung",
+        "haversine_m": 430.7,
+        "road_distance_m_uv": 910.9,
+        "road_distance_m_vu": 1334.3,
+        "road_duration_s_uv": 177.4,
+        "road_duration_s_vu": 196.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7785263,
+            10.8711786
+          ],
+          [
+            106.7760822,
+            10.8684502
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uel",
+        "v": "highlands_linh_trung",
+        "u_name": "UEL",
+        "v_name": "Highlands Linh Trung",
+        "haversine_m": 404.1,
+        "road_distance_m_uv": 740.2,
+        "road_distance_m_vu": 1163.5,
+        "road_duration_s_uv": 151.1,
+        "road_duration_s_vu": 169.2,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7785263,
+            10.8711786
+          ],
+          [
+            106.7782169,
+            10.8750778
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uel",
+        "v": "tiem_lau_nha_boi",
+        "u_name": "UEL",
+        "v_name": "Tiệm lẩu nhà Bối",
+        "haversine_m": 434.9,
+        "road_distance_m_uv": 698.6,
+        "road_distance_m_vu": 907.8,
+        "road_duration_s_uv": 117.5,
+        "road_duration_s_vu": 144.1,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7785263,
+            10.8711786
+          ],
+          [
+            106.7762154,
+            10.8681059
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uel",
+        "v": "coopxtra_linh_trung",
+        "u_name": "UEL",
+        "v_name": "Co.opXtra Linh Trung",
+        "haversine_m": 424.8,
+        "road_distance_m_uv": 771.7,
+        "road_distance_m_vu": 1195.1,
+        "road_duration_s_uv": 158.6,
+        "road_duration_s_vu": 176.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7976787,
+            10.8885456
+          ],
+          [
+            106.8016555,
+            10.889765
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uhs",
+        "v": "tt_gdqp_an",
+        "u_name": "UHS",
+        "v_name": "TT GDQP-AN",
+        "haversine_m": 454.9,
+        "road_distance_m_uv": 639.7,
+        "road_distance_m_vu": 962.8,
+        "road_duration_s_uv": 152.3,
+        "road_duration_s_vu": 197.3,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7976787,
+            10.8885456
+          ],
+          [
+            106.7945044,
+            10.8831712
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uhs",
+        "v": "ho_da_01",
+        "u_name": "UHS",
+        "v_name": "Hồ Đá",
+        "haversine_m": 690.9,
+        "road_distance_m_uv": 1328.6,
+        "road_distance_m_vu": 1466.3,
+        "road_duration_s_uv": 171.4,
+        "road_duration_s_vu": 205.2,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7976787,
+            10.8885456
+          ],
+          [
+            106.7978144,
+            10.8797549
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uhs",
+        "v": "doc_shakespeare",
+        "u_name": "UHS",
+        "v_name": "Dốc Shakespeare",
+        "haversine_m": 977.6,
+        "road_distance_m_uv": 1388.0,
+        "road_distance_m_vu": 1459.5,
+        "road_duration_s_uv": 183.3,
+        "road_duration_s_vu": 195.5,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7976787,
+            10.8885456
+          ],
+          [
+            106.804079,
+            10.8725181
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "uhs",
+        "v": "com_chay_8k",
+        "u_name": "UHS",
+        "v_name": "Cơm Chay 8k",
+        "haversine_m": 1914.3,
+        "road_distance_m_uv": 2043.5,
+        "road_distance_m_vu": 2099.4,
+        "road_duration_s_uv": 265.2,
+        "road_duration_s_vu": 265.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7893323,
+            10.8725705
+          ],
+          [
+            106.7901571,
+            10.8700673
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmuaf",
+        "v": "ktx_co_may",
+        "u_name": "ĐH Nông Lâm",
+        "v_name": "KTX Cỏ May",
+        "haversine_m": 292.6,
+        "road_distance_m_uv": 474.7,
+        "road_distance_m_vu": 474.7,
+        "road_duration_s_uv": 89.3,
+        "road_duration_s_vu": 90.0,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7893323,
+            10.8725705
+          ],
+          [
+            106.7941274,
+            10.8681221
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmuaf",
+        "v": "itp",
+        "u_name": "ĐH Nông Lâm",
+        "v_name": "ITP",
+        "haversine_m": 720.3,
+        "road_distance_m_uv": 2247.2,
+        "road_distance_m_vu": 1642.9,
+        "road_duration_s_uv": 250.3,
+        "road_duration_s_vu": 184.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7893323,
+            10.8725705
+          ],
+          [
+            106.7945044,
+            10.8831712
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmuaf",
+        "v": "ho_da_01",
+        "u_name": "ĐH Nông Lâm",
+        "v_name": "Hồ Đá",
+        "haversine_m": 1307.1,
+        "road_distance_m_uv": 1966.2,
+        "road_distance_m_vu": 1947.7,
+        "road_duration_s_uv": 219.4,
+        "road_duration_s_vu": 218.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7893323,
+            10.8725705
+          ],
+          [
+            106.7978144,
+            10.8797549
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmuaf",
+        "v": "doc_shakespeare",
+        "u_name": "ĐH Nông Lâm",
+        "v_name": "Dốc Shakespeare",
+        "haversine_m": 1223.1,
+        "road_distance_m_uv": 1596.7,
+        "road_distance_m_vu": 1530.8,
+        "road_duration_s_uv": 173.2,
+        "road_duration_s_vu": 159.2,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7893323,
+            10.8725705
+          ],
+          [
+            106.7765643,
+            10.8678187
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmuaf",
+        "v": "galaxy_linh_trung",
+        "u_name": "ĐH Nông Lâm",
+        "v_name": "Galaxy Linh Trung",
+        "haversine_m": 1491.0,
+        "road_distance_m_uv": 2289.3,
+        "road_distance_m_vu": 2055.0,
+        "road_duration_s_uv": 183.0,
+        "road_duration_s_vu": 164.9,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7893323,
+            10.8725705
+          ],
+          [
+            106.7760822,
+            10.8684502
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmuaf",
+        "v": "highlands_linh_trung",
+        "u_name": "ĐH Nông Lâm",
+        "v_name": "Highlands Linh Trung",
+        "haversine_m": 1517.7,
+        "road_distance_m_uv": 2118.6,
+        "road_distance_m_vu": 2187.4,
+        "road_duration_s_uv": 156.7,
+        "road_duration_s_vu": 154.9,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7893323,
+            10.8725705
+          ],
+          [
+            106.804079,
+            10.8725181
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmuaf",
+        "v": "com_chay_8k",
+        "u_name": "ĐH Nông Lâm",
+        "v_name": "Cơm Chay 8k",
+        "haversine_m": 1610.3,
+        "road_distance_m_uv": 1944.3,
+        "road_distance_m_vu": 2481.6,
+        "road_duration_s_uv": 193.8,
+        "road_duration_s_vu": 278.1,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7893323,
+            10.8725705
+          ],
+          [
+            106.7762154,
+            10.8681059
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "hcmuaf",
+        "v": "coopxtra_linh_trung",
+        "u_name": "ĐH Nông Lâm",
+        "v_name": "Co.opXtra Linh Trung",
+        "haversine_m": 1516.0,
+        "road_distance_m_uv": 2150.1,
+        "road_distance_m_vu": 2218.9,
+        "road_duration_s_uv": 164.2,
+        "road_duration_s_vu": 162.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.79575,
+            10.8720052
+          ],
+          [
+            106.796229,
+            10.8689558
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ush",
+        "v": "nha_dieu_hanh_dhqg",
+        "u_name": "ĐH TDTT",
+        "v_name": "Nhà Điều hành",
+        "haversine_m": 343.1,
+        "road_distance_m_uv": 561.4,
+        "road_distance_m_vu": 573.8,
+        "road_duration_s_uv": 144.1,
+        "road_duration_s_vu": 146.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.79575,
+            10.8720052
+          ],
+          [
+            106.7962088,
+            10.8697775
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ush",
+        "v": "thu_vien_trung_tam",
+        "u_name": "ĐH TDTT",
+        "v_name": "Thư viện Trung tâm",
+        "haversine_m": 252.7,
+        "road_distance_m_uv": 521.2,
+        "road_distance_m_vu": 533.6,
+        "road_duration_s_uv": 133.3,
+        "road_duration_s_vu": 135.3,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.79575,
+            10.8720052
+          ],
+          [
+            106.7941274,
+            10.8681221
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ush",
+        "v": "itp",
+        "u_name": "ĐH TDTT",
+        "v_name": "ITP",
+        "haversine_m": 466.7,
+        "road_distance_m_uv": 598.0,
+        "road_distance_m_vu": 598.0,
+        "road_duration_s_uv": 117.1,
+        "road_duration_s_vu": 119.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.79575,
+            10.8720052
+          ],
+          [
+            106.804079,
+            10.8725181
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ush",
+        "v": "com_chay_8k",
+        "u_name": "ĐH TDTT",
+        "v_name": "Cơm Chay 8k",
+        "haversine_m": 911.3,
+        "road_distance_m_uv": 1447.0,
+        "road_distance_m_vu": 1967.6,
+        "road_duration_s_uv": 205.0,
+        "road_duration_s_vu": 270.9,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.79575,
+            10.8720052
+          ],
+          [
+            106.8011809,
+            10.8663007
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ush",
+        "v": "ga_metro_dhqg",
+        "u_name": "ĐH TDTT",
+        "v_name": "Ga ĐHQG",
+        "haversine_m": 868.4,
+        "road_distance_m_uv": 6368.2,
+        "road_distance_m_vu": 1631.3,
+        "road_duration_s_uv": 464.0,
+        "road_duration_s_vu": 196.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8050967,
+            10.872518
+          ],
+          [
+            106.8007165,
+            10.8751478
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "dhannd",
+        "v": "nha_van_hoa_sinh_vien",
+        "u_name": "ĐH An ninh",
+        "v_name": "NVHSV",
+        "haversine_m": 560.6,
+        "road_distance_m_uv": 1001.2,
+        "road_distance_m_vu": 764.0,
+        "road_duration_s_uv": 144.9,
+        "road_duration_s_vu": 125.1,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8050967,
+            10.872518
+          ],
+          [
+            106.8007055,
+            10.8753824
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "dhannd",
+        "v": "cinestar_sinh_vien",
+        "u_name": "ĐH An ninh",
+        "v_name": "Cinestar NVHSV",
+        "haversine_m": 575.7,
+        "road_distance_m_uv": 1072.0,
+        "road_distance_m_vu": 834.9,
+        "road_duration_s_uv": 152.2,
+        "road_duration_s_vu": 131.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8050967,
+            10.872518
+          ],
+          [
+            106.7994093,
+            10.8743232
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "dhannd",
+        "v": "dormitory_coffee",
+        "u_name": "ĐH An ninh",
+        "v_name": "Dormitory Coffee",
+        "haversine_m": 652.7,
+        "road_distance_m_uv": 1251.6,
+        "road_distance_m_vu": 596.3,
+        "road_duration_s_uv": 172.2,
+        "road_duration_s_vu": 95.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8050967,
+            10.872518
+          ],
+          [
+            106.804079,
+            10.8725181
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "dhannd",
+        "v": "com_chay_8k",
+        "u_name": "ĐH An ninh",
+        "v_name": "Cơm Chay 8k",
+        "haversine_m": 111.1,
+        "road_distance_m_uv": 781.8,
+        "road_distance_m_vu": 59.3,
+        "road_duration_s_uv": 104.1,
+        "road_duration_s_vu": 9.7,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8077873,
+            10.8785713
+          ],
+          [
+            106.8108442,
+            10.8824153
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_khu_a",
+        "v": "tt_tdtt_dhqg",
+        "u_name": "KTX Khu A",
+        "v_name": "TT TDTT",
+        "haversine_m": 542.3,
+        "road_distance_m_uv": 946.0,
+        "road_distance_m_vu": 849.5,
+        "road_duration_s_uv": 149.6,
+        "road_duration_s_vu": 125.8,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8077873,
+            10.8785713
+          ],
+          [
+            106.8080647,
+            10.8738144
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_khu_a",
+        "v": "sieu_thi_621",
+        "u_name": "KTX Khu A",
+        "v_name": "Siêu thị 621",
+        "haversine_m": 529.8,
+        "road_distance_m_uv": 608.5,
+        "road_distance_m_vu": 768.1,
+        "road_duration_s_uv": 69.4,
+        "road_duration_s_vu": 89.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8077873,
+            10.8785713
+          ],
+          [
+            106.8076283,
+            10.8744655
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_khu_a",
+        "v": "ben_xe_buyt_khu_a",
+        "u_name": "KTX Khu A",
+        "v_name": "Bến xe buýt Khu A",
+        "haversine_m": 456.9,
+        "road_distance_m_uv": 444.8,
+        "road_distance_m_vu": 669.1,
+        "road_duration_s_uv": 50.5,
+        "road_duration_s_vu": 88.9,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8077873,
+            10.8785713
+          ],
+          [
+            106.8162117,
+            10.879879
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_khu_a",
+        "v": "ben_xe_mien_dong_moi",
+        "u_name": "KTX Khu A",
+        "v_name": "Bến xe Miền Đông Mới",
+        "haversine_m": 931.3,
+        "road_distance_m_uv": 2957.5,
+        "road_distance_m_vu": 3630.9,
+        "road_duration_s_uv": 330.5,
+        "road_duration_s_vu": 381.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8077873,
+            10.8785713
+          ],
+          [
+            106.8093703,
+            10.8702519
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_khu_a",
+        "v": "bv_ung_buou_cs2",
+        "u_name": "KTX Khu A",
+        "v_name": "BV Ung bướu CS2",
+        "haversine_m": 941.1,
+        "road_distance_m_uv": 1738.1,
+        "road_distance_m_vu": 2012.5,
+        "road_duration_s_uv": 214.1,
+        "road_duration_s_vu": 285.1,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7809572,
+            10.8839626
+          ],
+          [
+            106.7819323,
+            10.886052
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_khu_b",
+        "v": "jiangnam_coffee",
+        "u_name": "KTX Khu B",
+        "v_name": "Jiangnam Coffee",
+        "haversine_m": 255.6,
+        "road_distance_m_uv": 949.9,
+        "road_distance_m_vu": 952.2,
+        "road_duration_s_uv": 153.5,
+        "road_duration_s_vu": 149.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7809572,
+            10.8839626
+          ],
+          [
+            106.7828155,
+            10.8850785
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_khu_b",
+        "v": "six_coffee",
+        "u_name": "KTX Khu B",
+        "v_name": "Six Coffee",
+        "haversine_m": 237.8,
+        "road_distance_m_uv": 795.9,
+        "road_distance_m_vu": 798.2,
+        "road_duration_s_uv": 134.7,
+        "road_duration_s_vu": 129.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7809572,
+            10.8839626
+          ],
+          [
+            106.7824598,
+            10.8854089
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_khu_b",
+        "v": "bun_dau_thi_no_cs5",
+        "u_name": "KTX Khu B",
+        "v_name": "Bún đậu Thị Nở",
+        "haversine_m": 229.7,
+        "road_distance_m_uv": 848.8,
+        "road_distance_m_vu": 851.1,
+        "road_duration_s_uv": 140.7,
+        "road_duration_s_vu": 135.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7809572,
+            10.8839626
+          ],
+          [
+            106.7812747,
+            10.886226
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_khu_b",
+        "v": "bun_dau_thang_bom_3",
+        "u_name": "KTX Khu B",
+        "v_name": "Bún đậu Thằng Bờm 3",
+        "haversine_m": 254.1,
+        "road_distance_m_uv": 430.1,
+        "road_distance_m_vu": 430.1,
+        "road_duration_s_uv": 81.4,
+        "road_duration_s_vu": 82.2,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7809572,
+            10.8839626
+          ],
+          [
+            106.7832242,
+            10.8844346
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_khu_b",
+        "v": "bun_dau_ganh_cn2",
+        "u_name": "KTX Khu B",
+        "v_name": "Bún đậu Gánh CN2",
+        "haversine_m": 253.0,
+        "road_distance_m_uv": 712.5,
+        "road_distance_m_vu": 714.8,
+        "road_duration_s_uv": 125.4,
+        "road_duration_s_vu": 120.0,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7809572,
+            10.8839626
+          ],
+          [
+            106.778731,
+            10.8841829
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_khu_b",
+        "v": "ben_xe_buyt_khu_b",
+        "u_name": "KTX Khu B",
+        "v_name": "Bến xe buýt Khu B",
+        "haversine_m": 244.3,
+        "road_distance_m_uv": 355.4,
+        "road_distance_m_vu": 355.4,
+        "road_duration_s_uv": 82.1,
+        "road_duration_s_vu": 73.3,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7901571,
+            10.8700673
+          ],
+          [
+            106.7978144,
+            10.8797549
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_co_may",
+        "v": "doc_shakespeare",
+        "u_name": "KTX Cỏ May",
+        "v_name": "Dốc Shakespeare",
+        "haversine_m": 1363.7,
+        "road_distance_m_uv": 2071.4,
+        "road_distance_m_vu": 2005.5,
+        "road_duration_s_uv": 263.2,
+        "road_duration_s_vu": 248.5,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7901571,
+            10.8700673
+          ],
+          [
+            106.7760822,
+            10.8684502
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_co_may",
+        "v": "highlands_linh_trung",
+        "u_name": "KTX Cỏ May",
+        "v_name": "Highlands Linh Trung",
+        "haversine_m": 1547.5,
+        "road_distance_m_uv": 2143.4,
+        "road_distance_m_vu": 2212.1,
+        "road_duration_s_uv": 204.9,
+        "road_duration_s_vu": 197.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7901571,
+            10.8700673
+          ],
+          [
+            106.7762154,
+            10.8681059
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ktx_co_may",
+        "v": "coopxtra_linh_trung",
+        "u_name": "KTX Cỏ May",
+        "v_name": "Co.opXtra Linh Trung",
+        "haversine_m": 1538.0,
+        "road_distance_m_uv": 2174.9,
+        "road_distance_m_vu": 2243.6,
+        "road_duration_s_uv": 212.4,
+        "road_duration_s_vu": 205.1,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7856307,
+            10.8912435
+          ],
+          [
+            106.8016555,
+            10.889765
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "phuc_dat_tower",
+        "v": "tt_gdqp_an",
+        "u_name": "Phúc Đạt Tower",
+        "v_name": "TT GDQP-AN",
+        "haversine_m": 1757.5,
+        "road_distance_m_uv": 2804.8,
+        "road_distance_m_vu": 2498.5,
+        "road_duration_s_uv": 308.4,
+        "road_duration_s_vu": 278.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7856307,
+            10.8912435
+          ],
+          [
+            106.7819323,
+            10.886052
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "phuc_dat_tower",
+        "v": "jiangnam_coffee",
+        "u_name": "Phúc Đạt Tower",
+        "v_name": "Jiangnam Coffee",
+        "haversine_m": 704.5,
+        "road_distance_m_uv": 1000.7,
+        "road_distance_m_vu": 1097.1,
+        "road_duration_s_uv": 160.9,
+        "road_duration_s_vu": 170.2,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7856307,
+            10.8912435
+          ],
+          [
+            106.7825742,
+            10.8855789
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "phuc_dat_tower",
+        "v": "kophin_coffee",
+        "u_name": "Phúc Đạt Tower",
+        "v_name": "Kôphin Coffee",
+        "haversine_m": 712.8,
+        "road_distance_m_uv": 879.3,
+        "road_distance_m_vu": 975.7,
+        "road_duration_s_uv": 103.2,
+        "road_duration_s_vu": 116.5,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7856307,
+            10.8912435
+          ],
+          [
+            106.7758909,
+            10.8891195
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "phuc_dat_tower",
+        "v": "highlands_go_di_an",
+        "u_name": "Phúc Đạt Tower",
+        "v_name": "Highlands GO! Dĩ An",
+        "haversine_m": 1089.4,
+        "road_distance_m_uv": 1134.5,
+        "road_distance_m_vu": 1337.7,
+        "road_duration_s_uv": 106.0,
+        "road_duration_s_vu": 129.4,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7856307,
+            10.8912435
+          ],
+          [
+            106.7858197,
+            10.8902775
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "phuc_dat_tower",
+        "v": "cho_dong_hoa",
+        "u_name": "Phúc Đạt Tower",
+        "v_name": "Chợ Đông Hòa",
+        "haversine_m": 109.4,
+        "road_distance_m_uv": 285.1,
+        "road_distance_m_vu": 172.3,
+        "road_duration_s_uv": 45.7,
+        "road_duration_s_vu": 41.3,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7856307,
+            10.8912435
+          ],
+          [
+            106.7758266,
+            10.8894345
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "phuc_dat_tower",
+        "v": "go_di_an",
+        "u_name": "Phúc Đạt Tower",
+        "v_name": "GO! Dĩ An",
+        "haversine_m": 1089.3,
+        "road_distance_m_uv": 1120.5,
+        "road_distance_m_vu": 1356.2,
+        "road_duration_s_uv": 107.4,
+        "road_duration_s_vu": 133.9,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7869272,
+            10.8788714
+          ],
+          [
+            106.8007165,
+            10.8751478
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ier",
+        "v": "nha_van_hoa_sinh_vien",
+        "u_name": "IER",
+        "v_name": "NVHSV",
+        "haversine_m": 1561.6,
+        "road_distance_m_uv": 2390.3,
+        "road_distance_m_vu": 2563.7,
+        "road_duration_s_uv": 335.1,
+        "road_duration_s_vu": 383.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7869272,
+            10.8788714
+          ],
+          [
+            106.7945044,
+            10.8831712
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ier",
+        "v": "ho_da_01",
+        "u_name": "IER",
+        "v_name": "Hồ Đá",
+        "haversine_m": 955.6,
+        "road_distance_m_uv": 1473.8,
+        "road_distance_m_vu": 1252.9,
+        "road_duration_s_uv": 211.5,
+        "road_duration_s_vu": 192.1,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7869272,
+            10.8788714
+          ],
+          [
+            106.7978144,
+            10.8797549
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ier",
+        "v": "doc_shakespeare",
+        "u_name": "IER",
+        "v_name": "Dốc Shakespeare",
+        "haversine_m": 1192.9,
+        "road_distance_m_uv": 1514.4,
+        "road_distance_m_vu": 1622.5,
+        "road_duration_s_uv": 206.6,
+        "road_duration_s_vu": 238.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7869272,
+            10.8788714
+          ],
+          [
+            106.8007055,
+            10.8753824
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ier",
+        "v": "cinestar_sinh_vien",
+        "u_name": "IER",
+        "v_name": "Cinestar NVHSV",
+        "haversine_m": 1553.8,
+        "road_distance_m_uv": 2365.4,
+        "road_distance_m_vu": 2538.8,
+        "road_duration_s_uv": 331.3,
+        "road_duration_s_vu": 378.1,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7869272,
+            10.8788714
+          ],
+          [
+            106.7832242,
+            10.8844346
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ier",
+        "v": "bun_dau_ganh_cn2",
+        "u_name": "IER",
+        "v_name": "Bún đậu Gánh CN2",
+        "haversine_m": 739.0,
+        "road_distance_m_uv": 2438.6,
+        "road_distance_m_vu": 1058.0,
+        "road_duration_s_uv": 328.5,
+        "road_duration_s_vu": 167.6,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7991557,
+            10.8780213
+          ],
+          [
+            106.7978144,
+            10.8797549
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ptnk_cs2",
+        "v": "doc_shakespeare",
+        "u_name": "PTNK CS2",
+        "v_name": "Dốc Shakespeare",
+        "haversine_m": 242.1,
+        "road_distance_m_uv": 1055.8,
+        "road_distance_m_vu": 884.7,
+        "road_duration_s_uv": 171.2,
+        "road_duration_s_vu": 138.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7991557,
+            10.8780213
+          ],
+          [
+            106.8007055,
+            10.8753824
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ptnk_cs2",
+        "v": "cinestar_sinh_vien",
+        "u_name": "PTNK CS2",
+        "v_name": "Cinestar NVHSV",
+        "haversine_m": 338.7,
+        "road_distance_m_uv": 1064.5,
+        "road_distance_m_vu": 958.7,
+        "road_duration_s_uv": 194.6,
+        "road_duration_s_vu": 180.5,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7991557,
+            10.8780213
+          ],
+          [
+            106.7988693,
+            10.8749461
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ptnk_cs2",
+        "v": "mi_cay_naga",
+        "u_name": "PTNK CS2",
+        "v_name": "Mì Cay Naga",
+        "haversine_m": 343.4,
+        "road_distance_m_uv": 679.2,
+        "road_distance_m_vu": 508.2,
+        "road_duration_s_uv": 123.3,
+        "road_duration_s_vu": 85.1,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.796229,
+            10.8689558
+          ],
+          [
+            106.7962088,
+            10.8697775
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "nha_dieu_hanh_dhqg",
+        "v": "thu_vien_trung_tam",
+        "u_name": "Nhà Điều hành",
+        "v_name": "Thư viện Trung tâm",
+        "haversine_m": 91.4,
+        "road_distance_m_uv": 157.7,
+        "road_distance_m_vu": 157.7,
+        "road_duration_s_uv": 48.5,
+        "road_duration_s_vu": 41.9,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.796229,
+            10.8689558
+          ],
+          [
+            106.7941274,
+            10.8681221
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "nha_dieu_hanh_dhqg",
+        "v": "itp",
+        "u_name": "Nhà Điều hành",
+        "v_name": "ITP",
+        "haversine_m": 247.5,
+        "road_distance_m_uv": 480.3,
+        "road_distance_m_vu": 480.3,
+        "road_duration_s_uv": 122.5,
+        "road_duration_s_vu": 131.1,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.796229,
+            10.8689558
+          ],
+          [
+            106.804079,
+            10.8725181
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "nha_dieu_hanh_dhqg",
+        "v": "com_chay_8k",
+        "u_name": "Nhà Điều hành",
+        "v_name": "Cơm Chay 8k",
+        "haversine_m": 944.3,
+        "road_distance_m_uv": 1406.4,
+        "road_distance_m_vu": 1927.3,
+        "road_duration_s_uv": 206.0,
+        "road_duration_s_vu": 279.2,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.796229,
+            10.8689558
+          ],
+          [
+            106.8011809,
+            10.8663007
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "nha_dieu_hanh_dhqg",
+        "v": "ga_metro_dhqg",
+        "u_name": "Nhà Điều hành",
+        "v_name": "Ga ĐHQG",
+        "haversine_m": 616.1,
+        "road_distance_m_uv": 6250.5,
+        "road_distance_m_vu": 1513.6,
+        "road_duration_s_uv": 469.4,
+        "road_duration_s_vu": 208.1,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7962088,
+            10.8697775
+          ],
+          [
+            106.7941274,
+            10.8681221
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "thu_vien_trung_tam",
+        "v": "itp",
+        "u_name": "Thư viện Trung tâm",
+        "v_name": "ITP",
+        "haversine_m": 292.5,
+        "road_distance_m_uv": 427.2,
+        "road_distance_m_vu": 427.2,
+        "road_duration_s_uv": 113.0,
+        "road_duration_s_vu": 115.0,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7962088,
+            10.8697775
+          ],
+          [
+            106.804079,
+            10.8725181
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "thu_vien_trung_tam",
+        "v": "com_chay_8k",
+        "u_name": "Thư viện Trung tâm",
+        "v_name": "Cơm Chay 8k",
+        "haversine_m": 911.9,
+        "road_distance_m_uv": 1366.2,
+        "road_distance_m_vu": 1887.1,
+        "road_duration_s_uv": 194.9,
+        "road_duration_s_vu": 268.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7962088,
+            10.8697775
+          ],
+          [
+            106.8011809,
+            10.8663007
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "thu_vien_trung_tam",
+        "v": "ga_metro_dhqg",
+        "u_name": "Thư viện Trung tâm",
+        "v_name": "Ga ĐHQG",
+        "haversine_m": 666.5,
+        "road_distance_m_uv": 6197.4,
+        "road_distance_m_vu": 1460.5,
+        "road_duration_s_uv": 459.9,
+        "road_duration_s_vu": 192.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8007165,
+            10.8751478
+          ],
+          [
+            106.7945044,
+            10.8831712
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "nha_van_hoa_sinh_vien",
+        "v": "ho_da_01",
+        "u_name": "NVHSV",
+        "v_name": "Hồ Đá",
+        "haversine_m": 1120.8,
+        "road_distance_m_uv": 1310.8,
+        "road_distance_m_vu": 1292.8,
+        "road_duration_s_uv": 191.3,
+        "road_duration_s_vu": 187.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8007165,
+            10.8751478
+          ],
+          [
+            106.7978144,
+            10.8797549
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "nha_van_hoa_sinh_vien",
+        "v": "doc_shakespeare",
+        "u_name": "NVHSV",
+        "v_name": "Dốc Shakespeare",
+        "haversine_m": 602.4,
+        "road_distance_m_uv": 941.2,
+        "road_distance_m_vu": 875.9,
+        "road_duration_s_uv": 145.1,
+        "road_duration_s_vu": 128.5,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8007165,
+            10.8751478
+          ],
+          [
+            106.8007055,
+            10.8753824
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "nha_van_hoa_sinh_vien",
+        "v": "cinestar_sinh_vien",
+        "u_name": "NVHSV",
+        "v_name": "Cinestar NVHSV",
+        "haversine_m": 26.1,
+        "road_distance_m_uv": 192.6,
+        "road_distance_m_vu": 192.6,
+        "road_duration_s_uv": 58.8,
+        "road_duration_s_vu": 54.8,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8007165,
+            10.8751478
+          ],
+          [
+            106.7994696,
+            10.8749379
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "nha_van_hoa_sinh_vien",
+        "v": "student_station_coffee",
+        "u_name": "NVHSV",
+        "v_name": "Student Station",
+        "haversine_m": 138.1,
+        "road_distance_m_uv": 808.3,
+        "road_distance_m_vu": 576.5,
+        "road_duration_s_uv": 159.9,
+        "road_duration_s_vu": 103.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8007165,
+            10.8751478
+          ],
+          [
+            106.7994051,
+            10.8747588
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "nha_van_hoa_sinh_vien",
+        "v": "bobapop_lang_dai_hoc",
+        "u_name": "NVHSV",
+        "v_name": "BoBaPop",
+        "haversine_m": 149.6,
+        "road_distance_m_uv": 787.8,
+        "road_distance_m_vu": 597.0,
+        "road_duration_s_uv": 154.9,
+        "road_duration_s_vu": 108.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8007165,
+            10.8751478
+          ],
+          [
+            106.7994093,
+            10.8743232
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "nha_van_hoa_sinh_vien",
+        "v": "dormitory_coffee",
+        "u_name": "NVHSV",
+        "v_name": "Dormitory Coffee",
+        "haversine_m": 169.7,
+        "road_distance_m_uv": 743.3,
+        "road_distance_m_vu": 641.5,
+        "road_duration_s_uv": 144.2,
+        "road_duration_s_vu": 119.1,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8007165,
+            10.8751478
+          ],
+          [
+            106.804079,
+            10.8725181
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "nha_van_hoa_sinh_vien",
+        "v": "com_chay_8k",
+        "u_name": "NVHSV",
+        "v_name": "Cơm Chay 8k",
+        "haversine_m": 469.4,
+        "road_distance_m_uv": 704.8,
+        "road_distance_m_vu": 1036.9,
+        "road_duration_s_uv": 115.4,
+        "road_duration_s_vu": 145.5,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8016555,
+            10.889765
+          ],
+          [
+            106.7945044,
+            10.8831712
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "tt_gdqp_an",
+        "v": "ho_da_01",
+        "u_name": "TT GDQP-AN",
+        "v_name": "Hồ Đá",
+        "haversine_m": 1071.1,
+        "road_distance_m_uv": 1862.9,
+        "road_distance_m_vu": 1628.6,
+        "road_duration_s_uv": 284.2,
+        "road_duration_s_vu": 253.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8016555,
+            10.889765
+          ],
+          [
+            106.7978144,
+            10.8797549
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "tt_gdqp_an",
+        "v": "doc_shakespeare",
+        "u_name": "TT GDQP-AN",
+        "v_name": "Dốc Shakespeare",
+        "haversine_m": 1189.5,
+        "road_distance_m_uv": 1922.3,
+        "road_distance_m_vu": 1621.9,
+        "road_duration_s_uv": 296.1,
+        "road_duration_s_vu": 243.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7941274,
+            10.8681221
+          ],
+          [
+            106.8011809,
+            10.8663007
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "itp",
+        "v": "ga_metro_dhqg",
+        "u_name": "ITP",
+        "v_name": "Ga ĐHQG",
+        "haversine_m": 796.4,
+        "road_distance_m_uv": 6032.5,
+        "road_distance_m_vu": 1295.6,
+        "road_duration_s_uv": 424.7,
+        "road_duration_s_vu": 156.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8108442,
+            10.8824153
+          ],
+          [
+            106.8080647,
+            10.8738144
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "tt_tdtt_dhqg",
+        "v": "sieu_thi_621",
+        "u_name": "TT TDTT",
+        "v_name": "Siêu thị 621",
+        "haversine_m": 1003.4,
+        "road_distance_m_uv": 1813.6,
+        "road_distance_m_vu": 1382.8,
+        "road_duration_s_uv": 176.6,
+        "road_duration_s_vu": 186.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8108442,
+            10.8824153
+          ],
+          [
+            106.8076283,
+            10.8744655
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "tt_tdtt_dhqg",
+        "v": "ben_xe_buyt_khu_a",
+        "u_name": "TT TDTT",
+        "v_name": "Bến xe buýt Khu A",
+        "haversine_m": 951.2,
+        "road_distance_m_uv": 1294.3,
+        "road_distance_m_vu": 1283.8,
+        "road_duration_s_uv": 176.3,
+        "road_duration_s_vu": 178.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7945044,
+            10.8831712
+          ],
+          [
+            106.7978144,
+            10.8797549
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ho_da_01",
+        "v": "doc_shakespeare",
+        "u_name": "Hồ Đá",
+        "v_name": "Dốc Shakespeare",
+        "haversine_m": 524.3,
+        "road_distance_m_uv": 416.8,
+        "road_distance_m_vu": 369.5,
+        "road_duration_s_uv": 59.2,
+        "road_duration_s_vu": 46.2,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7945044,
+            10.8831712
+          ],
+          [
+            106.8007055,
+            10.8753824
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ho_da_01",
+        "v": "cinestar_sinh_vien",
+        "u_name": "Hồ Đá",
+        "v_name": "Cinestar NVHSV",
+        "haversine_m": 1099.4,
+        "road_distance_m_uv": 1267.9,
+        "road_distance_m_vu": 1285.9,
+        "road_duration_s_uv": 183.9,
+        "road_duration_s_vu": 186.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7978144,
+            10.8797549
+          ],
+          [
+            106.8007055,
+            10.8753824
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "doc_shakespeare",
+        "v": "cinestar_sinh_vien",
+        "u_name": "Dốc Shakespeare",
+        "v_name": "Cinestar NVHSV",
+        "haversine_m": 579.7,
+        "road_distance_m_uv": 851.0,
+        "road_distance_m_vu": 916.3,
+        "road_duration_s_uv": 124.7,
+        "road_duration_s_vu": 139.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7978144,
+            10.8797549
+          ],
+          [
+            106.7988693,
+            10.8749461
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "doc_shakespeare",
+        "v": "mi_cay_naga",
+        "u_name": "Dốc Shakespeare",
+        "v_name": "Mì Cay Naga",
+        "haversine_m": 547.0,
+        "road_distance_m_uv": 941.2,
+        "road_distance_m_vu": 906.9,
+        "road_duration_s_uv": 138.2,
+        "road_duration_s_vu": 121.2,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8007055,
+            10.8753824
+          ],
+          [
+            106.7994696,
+            10.8749379
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "cinestar_sinh_vien",
+        "v": "student_station_coffee",
+        "u_name": "Cinestar NVHSV",
+        "v_name": "Student Station",
+        "haversine_m": 143.7,
+        "road_distance_m_uv": 879.2,
+        "road_distance_m_vu": 551.6,
+        "road_duration_s_uv": 165.8,
+        "road_duration_s_vu": 99.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8007055,
+            10.8753824
+          ],
+          [
+            106.7994051,
+            10.8747588
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "cinestar_sinh_vien",
+        "v": "bobapop_lang_dai_hoc",
+        "u_name": "Cinestar NVHSV",
+        "v_name": "BoBaPop",
+        "haversine_m": 158.0,
+        "road_distance_m_uv": 858.7,
+        "road_distance_m_vu": 572.1,
+        "road_duration_s_uv": 160.8,
+        "road_duration_s_vu": 104.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8007055,
+            10.8753824
+          ],
+          [
+            106.7994093,
+            10.8743232
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "cinestar_sinh_vien",
+        "v": "dormitory_coffee",
+        "u_name": "Cinestar NVHSV",
+        "v_name": "Dormitory Coffee",
+        "haversine_m": 184.1,
+        "road_distance_m_uv": 814.1,
+        "road_distance_m_vu": 616.6,
+        "road_duration_s_uv": 150.1,
+        "road_duration_s_vu": 115.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8007055,
+            10.8753824
+          ],
+          [
+            106.7988693,
+            10.8749461
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "cinestar_sinh_vien",
+        "v": "mi_cay_naga",
+        "u_name": "Cinestar NVHSV",
+        "v_name": "Mì Cay Naga",
+        "haversine_m": 206.3,
+        "road_distance_m_uv": 1015.2,
+        "road_distance_m_vu": 915.5,
+        "road_duration_s_uv": 180.3,
+        "road_duration_s_vu": 144.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8007055,
+            10.8753824
+          ],
+          [
+            106.804079,
+            10.8725181
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "cinestar_sinh_vien",
+        "v": "com_chay_8k",
+        "u_name": "Cinestar NVHSV",
+        "v_name": "Cơm Chay 8k",
+        "haversine_m": 487.0,
+        "road_distance_m_uv": 775.6,
+        "road_distance_m_vu": 1107.7,
+        "road_duration_s_uv": 121.3,
+        "road_duration_s_vu": 152.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7765643,
+            10.8678187
+          ],
+          [
+            106.7760822,
+            10.8684502
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "galaxy_linh_trung",
+        "v": "highlands_linh_trung",
+        "u_name": "Galaxy Linh Trung",
+        "v_name": "Highlands Linh Trung",
+        "haversine_m": 87.8,
+        "road_distance_m_uv": 149.6,
+        "road_distance_m_vu": 149.6,
+        "road_duration_s_uv": 40.8,
+        "road_duration_s_vu": 37.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7765643,
+            10.8678187
+          ],
+          [
+            106.7782169,
+            10.8750778
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "galaxy_linh_trung",
+        "v": "tiem_lau_nha_boi",
+        "u_name": "Galaxy Linh Trung",
+        "v_name": "Tiệm lẩu nhà Bối",
+        "haversine_m": 827.1,
+        "road_distance_m_uv": 1131.7,
+        "road_distance_m_vu": 2543.8,
+        "road_duration_s_uv": 144.6,
+        "road_duration_s_vu": 216.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7765643,
+            10.8678187
+          ],
+          [
+            106.7762154,
+            10.8681059
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "galaxy_linh_trung",
+        "v": "coopxtra_linh_trung",
+        "u_name": "Galaxy Linh Trung",
+        "v_name": "Co.opXtra Linh Trung",
+        "haversine_m": 49.7,
+        "road_distance_m_uv": 118.1,
+        "road_distance_m_vu": 118.1,
+        "road_duration_s_uv": 33.3,
+        "road_duration_s_vu": 30.1,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7819323,
+            10.886052
+          ],
+          [
+            106.7825742,
+            10.8855789
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "jiangnam_coffee",
+        "v": "kophin_coffee",
+        "u_name": "Jiangnam Coffee",
+        "v_name": "Kôphin Coffee",
+        "haversine_m": 87.6,
+        "road_distance_m_uv": 997.7,
+        "road_distance_m_vu": 997.7,
+        "road_duration_s_uv": 128.8,
+        "road_duration_s_vu": 116.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7819323,
+            10.886052
+          ],
+          [
+            106.7828155,
+            10.8850785
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "jiangnam_coffee",
+        "v": "six_coffee",
+        "u_name": "Jiangnam Coffee",
+        "v_name": "Six Coffee",
+        "haversine_m": 145.0,
+        "road_distance_m_uv": 153.9,
+        "road_distance_m_vu": 153.9,
+        "road_duration_s_uv": 20.0,
+        "road_duration_s_vu": 18.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7819323,
+            10.886052
+          ],
+          [
+            106.7824598,
+            10.8854089
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "jiangnam_coffee",
+        "v": "bun_dau_thi_no_cs5",
+        "u_name": "Jiangnam Coffee",
+        "v_name": "Bún đậu Thị Nở",
+        "haversine_m": 91.8,
+        "road_distance_m_uv": 101.0,
+        "road_distance_m_vu": 101.0,
+        "road_duration_s_uv": 14.0,
+        "road_duration_s_vu": 12.8,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7819323,
+            10.886052
+          ],
+          [
+            106.7832242,
+            10.8844346
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "jiangnam_coffee",
+        "v": "bun_dau_ganh_cn2",
+        "u_name": "Jiangnam Coffee",
+        "v_name": "Bún đậu Gánh CN2",
+        "haversine_m": 228.6,
+        "road_distance_m_uv": 237.4,
+        "road_distance_m_vu": 237.4,
+        "road_duration_s_uv": 29.3,
+        "road_duration_s_vu": 28.1,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7819323,
+            10.886052
+          ],
+          [
+            106.7858197,
+            10.8902775
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "jiangnam_coffee",
+        "v": "cho_dong_hoa",
+        "u_name": "Jiangnam Coffee",
+        "v_name": "Chợ Đông Hòa",
+        "haversine_m": 633.2,
+        "road_distance_m_uv": 999.6,
+        "road_distance_m_vu": 1133.7,
+        "road_duration_s_uv": 150.6,
+        "road_duration_s_vu": 178.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7825742,
+            10.8855789
+          ],
+          [
+            106.7828155,
+            10.8850785
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "kophin_coffee",
+        "v": "six_coffee",
+        "u_name": "Kôphin Coffee",
+        "v_name": "Six Coffee",
+        "haversine_m": 61.6,
+        "road_distance_m_uv": 843.8,
+        "road_distance_m_vu": 843.8,
+        "road_duration_s_uv": 98.0,
+        "road_duration_s_vu": 108.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7825742,
+            10.8855789
+          ],
+          [
+            106.7824598,
+            10.8854089
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "kophin_coffee",
+        "v": "bun_dau_thi_no_cs5",
+        "u_name": "Kôphin Coffee",
+        "v_name": "Bún đậu Thị Nở",
+        "haversine_m": 22.7,
+        "road_distance_m_uv": 896.7,
+        "road_distance_m_vu": 896.7,
+        "road_duration_s_uv": 104.0,
+        "road_duration_s_vu": 114.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7825742,
+            10.8855789
+          ],
+          [
+            106.7832242,
+            10.8844346
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "kophin_coffee",
+        "v": "bun_dau_ganh_cn2",
+        "u_name": "Kôphin Coffee",
+        "v_name": "Bún đậu Gánh CN2",
+        "haversine_m": 145.7,
+        "road_distance_m_uv": 760.3,
+        "road_distance_m_vu": 760.3,
+        "road_duration_s_uv": 88.7,
+        "road_duration_s_vu": 99.5,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7825742,
+            10.8855789
+          ],
+          [
+            106.7858197,
+            10.8902775
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "kophin_coffee",
+        "v": "cho_dong_hoa",
+        "u_name": "Kôphin Coffee",
+        "v_name": "Chợ Đông Hòa",
+        "haversine_m": 631.3,
+        "road_distance_m_uv": 878.2,
+        "road_distance_m_vu": 1012.3,
+        "road_duration_s_uv": 96.9,
+        "road_duration_s_vu": 120.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7828155,
+            10.8850785
+          ],
+          [
+            106.7824598,
+            10.8854089
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "six_coffee",
+        "v": "bun_dau_thi_no_cs5",
+        "u_name": "Six Coffee",
+        "v_name": "Bún đậu Thị Nở",
+        "haversine_m": 53.5,
+        "road_distance_m_uv": 52.9,
+        "road_distance_m_vu": 52.9,
+        "road_duration_s_uv": 6.0,
+        "road_duration_s_vu": 6.0,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7828155,
+            10.8850785
+          ],
+          [
+            106.7812747,
+            10.886226
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "six_coffee",
+        "v": "bun_dau_thang_bom_3",
+        "u_name": "Six Coffee",
+        "v_name": "Bún đậu Thằng Bờm 3",
+        "haversine_m": 211.2,
+        "road_distance_m_uv": 1053.2,
+        "road_distance_m_vu": 1050.8,
+        "road_duration_s_uv": 184.1,
+        "road_duration_s_vu": 194.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7828155,
+            10.8850785
+          ],
+          [
+            106.7832242,
+            10.8844346
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "six_coffee",
+        "v": "bun_dau_ganh_cn2",
+        "u_name": "Six Coffee",
+        "v_name": "Bún đậu Gánh CN2",
+        "haversine_m": 84.4,
+        "road_distance_m_uv": 83.5,
+        "road_distance_m_vu": 83.5,
+        "road_duration_s_uv": 9.3,
+        "road_duration_s_vu": 9.3,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7828155,
+            10.8850785
+          ],
+          [
+            106.7782169,
+            10.8750778
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "six_coffee",
+        "v": "tiem_lau_nha_boi",
+        "u_name": "Six Coffee",
+        "v_name": "Tiệm lẩu nhà Bối",
+        "haversine_m": 1220.1,
+        "road_distance_m_uv": 1431.2,
+        "road_distance_m_vu": 1430.6,
+        "road_duration_s_uv": 169.8,
+        "road_duration_s_vu": 173.5,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7828155,
+            10.8850785
+          ],
+          [
+            106.778731,
+            10.8841829
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "six_coffee",
+        "v": "ben_xe_buyt_khu_b",
+        "u_name": "Six Coffee",
+        "v_name": "Bến xe buýt Khu B",
+        "haversine_m": 457.0,
+        "road_distance_m_uv": 1319.3,
+        "road_distance_m_vu": 1318.7,
+        "road_duration_s_uv": 180.4,
+        "road_duration_s_vu": 189.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7994696,
+            10.8749379
+          ],
+          [
+            106.7994051,
+            10.8747588
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "student_station_coffee",
+        "v": "bobapop_lang_dai_hoc",
+        "u_name": "Student Station",
+        "v_name": "BoBaPop",
+        "haversine_m": 21.1,
+        "road_distance_m_uv": 20.5,
+        "road_distance_m_vu": 20.5,
+        "road_duration_s_uv": 5.0,
+        "road_duration_s_vu": 5.0,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7994696,
+            10.8749379
+          ],
+          [
+            106.7994093,
+            10.8743232
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "student_station_coffee",
+        "v": "dormitory_coffee",
+        "u_name": "Student Station",
+        "v_name": "Dormitory Coffee",
+        "haversine_m": 68.7,
+        "road_distance_m_uv": 65.0,
+        "road_distance_m_vu": 65.0,
+        "road_duration_s_uv": 15.7,
+        "road_duration_s_vu": 15.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7994051,
+            10.8747588
+          ],
+          [
+            106.7994093,
+            10.8743232
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "bobapop_lang_dai_hoc",
+        "v": "dormitory_coffee",
+        "u_name": "BoBaPop",
+        "v_name": "Dormitory Coffee",
+        "haversine_m": 48.4,
+        "road_distance_m_uv": 44.5,
+        "road_distance_m_vu": 44.5,
+        "road_duration_s_uv": 10.7,
+        "road_duration_s_vu": 10.7,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7994093,
+            10.8743232
+          ],
+          [
+            106.804079,
+            10.8725181
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "dormitory_coffee",
+        "v": "com_chay_8k",
+        "u_name": "Dormitory Coffee",
+        "v_name": "Cơm Chay 8k",
+        "haversine_m": 548.0,
+        "road_distance_m_uv": 537.1,
+        "road_distance_m_vu": 1287.3,
+        "road_duration_s_uv": 85.6,
+        "road_duration_s_vu": 172.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7758909,
+            10.8891195
+          ],
+          [
+            106.7758166,
+            10.8897818
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "highlands_go_di_an",
+        "v": "kfc_go_di_an",
+        "u_name": "Highlands GO! Dĩ An",
+        "v_name": "KFC GO! Dĩ An",
+        "haversine_m": 74.1,
+        "road_distance_m_uv": 265.9,
+        "road_distance_m_vu": 330.9,
+        "road_duration_s_uv": 52.2,
+        "road_duration_s_vu": 66.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7758909,
+            10.8891195
+          ],
+          [
+            106.7754426,
+            10.8893495
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "highlands_go_di_an",
+        "v": "jollibee_go_di_an",
+        "u_name": "Highlands GO! Dĩ An",
+        "v_name": "Jollibee GO! Dĩ An",
+        "haversine_m": 55.2,
+        "road_distance_m_uv": 203.0,
+        "road_distance_m_vu": 274.5,
+        "road_duration_s_uv": 39.6,
+        "road_duration_s_vu": 57.5,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7758909,
+            10.8891195
+          ],
+          [
+            106.7755795,
+            10.889513
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "highlands_go_di_an",
+        "v": "king_bbq_go_di_an",
+        "u_name": "Highlands GO! Dĩ An",
+        "v_name": "King BBQ GO! Dĩ An",
+        "haversine_m": 55.4,
+        "road_distance_m_uv": 226.5,
+        "road_distance_m_vu": 298.0,
+        "road_duration_s_uv": 43.0,
+        "road_duration_s_vu": 60.9,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7758909,
+            10.8891195
+          ],
+          [
+            106.7756321,
+            10.8891428
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "highlands_go_di_an",
+        "v": "spicy_box_go_di_an",
+        "u_name": "Highlands GO! Dĩ An",
+        "v_name": "Spicy Box GO! Dĩ An",
+        "haversine_m": 28.4,
+        "road_distance_m_uv": 109.8,
+        "road_distance_m_vu": 153.1,
+        "road_duration_s_uv": 28.3,
+        "road_duration_s_vu": 42.8,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7758909,
+            10.8891195
+          ],
+          [
+            106.7858197,
+            10.8902775
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "highlands_go_di_an",
+        "v": "cho_dong_hoa",
+        "u_name": "Highlands GO! Dĩ An",
+        "v_name": "Chợ Đông Hòa",
+        "haversine_m": 1091.8,
+        "road_distance_m_uv": 1240.2,
+        "road_distance_m_vu": 1267.5,
+        "road_duration_s_uv": 109.8,
+        "road_duration_s_vu": 123.5,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7758909,
+            10.8891195
+          ],
+          [
+            106.7758266,
+            10.8894345
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "highlands_go_di_an",
+        "v": "go_di_an",
+        "u_name": "Highlands GO! Dĩ An",
+        "v_name": "GO! Dĩ An",
+        "haversine_m": 35.7,
+        "road_distance_m_uv": 128.0,
+        "road_distance_m_vu": 18.6,
+        "road_duration_s_uv": 46.5,
+        "road_duration_s_vu": 4.5,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7758909,
+            10.8891195
+          ],
+          [
+            106.7737544,
+            10.8877121
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "highlands_go_di_an",
+        "v": "bv_hoan_my_thu_duc",
+        "u_name": "Highlands GO! Dĩ An",
+        "v_name": "BV Hoàn Mỹ Thủ Đức",
+        "haversine_m": 280.9,
+        "road_distance_m_uv": 463.4,
+        "road_distance_m_vu": 1982.9,
+        "road_duration_s_uv": 74.7,
+        "road_duration_s_vu": 212.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7760822,
+            10.8684502
+          ],
+          [
+            106.7782169,
+            10.8750778
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "highlands_linh_trung",
+        "v": "tiem_lau_nha_boi",
+        "u_name": "Highlands Linh Trung",
+        "v_name": "Tiệm lẩu nhà Bối",
+        "haversine_m": 772.9,
+        "road_distance_m_uv": 961.0,
+        "road_distance_m_vu": 2373.1,
+        "road_duration_s_uv": 117.1,
+        "road_duration_s_vu": 189.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7760822,
+            10.8684502
+          ],
+          [
+            106.7762154,
+            10.8681059
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "highlands_linh_trung",
+        "v": "coopxtra_linh_trung",
+        "u_name": "Highlands Linh Trung",
+        "v_name": "Co.opXtra Linh Trung",
+        "haversine_m": 41.0,
+        "road_distance_m_uv": 31.5,
+        "road_distance_m_vu": 31.5,
+        "road_duration_s_uv": 7.5,
+        "road_duration_s_vu": 7.5,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7824598,
+            10.8854089
+          ],
+          [
+            106.7812747,
+            10.886226
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "bun_dau_thi_no_cs5",
+        "v": "bun_dau_thang_bom_3",
+        "u_name": "Bún đậu Thị Nở",
+        "v_name": "Bún đậu Thằng Bờm 3",
+        "haversine_m": 158.1,
+        "road_distance_m_uv": 1106.1,
+        "road_distance_m_vu": 1103.7,
+        "road_duration_s_uv": 190.1,
+        "road_duration_s_vu": 200.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7824598,
+            10.8854089
+          ],
+          [
+            106.7832242,
+            10.8844346
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "bun_dau_thi_no_cs5",
+        "v": "bun_dau_ganh_cn2",
+        "u_name": "Bún đậu Thị Nở",
+        "v_name": "Bún đậu Gánh CN2",
+        "haversine_m": 136.8,
+        "road_distance_m_uv": 136.4,
+        "road_distance_m_vu": 136.4,
+        "road_duration_s_uv": 15.3,
+        "road_duration_s_vu": 15.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7824598,
+            10.8854089
+          ],
+          [
+            106.7782169,
+            10.8750778
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "bun_dau_thi_no_cs5",
+        "v": "tiem_lau_nha_boi",
+        "u_name": "Bún đậu Thị Nở",
+        "v_name": "Tiệm lẩu nhà Bối",
+        "haversine_m": 1238.7,
+        "road_distance_m_uv": 1484.1,
+        "road_distance_m_vu": 1483.5,
+        "road_duration_s_uv": 175.8,
+        "road_duration_s_vu": 179.5,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7812747,
+            10.886226
+          ],
+          [
+            106.7832242,
+            10.8844346
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "bun_dau_thang_bom_3",
+        "v": "bun_dau_ganh_cn2",
+        "u_name": "Bún đậu Thằng Bờm 3",
+        "v_name": "Bún đậu Gánh CN2",
+        "haversine_m": 291.5,
+        "road_distance_m_uv": 967.4,
+        "road_distance_m_vu": 969.7,
+        "road_duration_s_uv": 185.0,
+        "road_duration_s_vu": 174.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7812747,
+            10.886226
+          ],
+          [
+            106.778731,
+            10.8841829
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "bun_dau_thang_bom_3",
+        "v": "ben_xe_buyt_khu_b",
+        "u_name": "Bún đậu Thằng Bờm 3",
+        "v_name": "Bến xe buýt Khu B",
+        "haversine_m": 358.8,
+        "road_distance_m_uv": 444.1,
+        "road_distance_m_vu": 444.1,
+        "road_duration_s_uv": 119.3,
+        "road_duration_s_vu": 111.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7832242,
+            10.8844346
+          ],
+          [
+            106.7782169,
+            10.8750778
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "bun_dau_ganh_cn2",
+        "v": "tiem_lau_nha_boi",
+        "u_name": "Bún đậu Gánh CN2",
+        "v_name": "Tiệm lẩu nhà Bối",
+        "haversine_m": 1175.4,
+        "road_distance_m_uv": 1347.8,
+        "road_distance_m_vu": 1347.1,
+        "road_duration_s_uv": 160.5,
+        "road_duration_s_vu": 164.2,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7832242,
+            10.8844346
+          ],
+          [
+            106.778731,
+            10.8841829
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "bun_dau_ganh_cn2",
+        "v": "ben_xe_buyt_khu_b",
+        "u_name": "Bún đậu Gánh CN2",
+        "v_name": "Bến xe buýt Khu B",
+        "haversine_m": 491.4,
+        "road_distance_m_uv": 1235.9,
+        "road_distance_m_vu": 1235.2,
+        "road_duration_s_uv": 171.1,
+        "road_duration_s_vu": 180.5,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7782169,
+            10.8750778
+          ],
+          [
+            106.7762154,
+            10.8681059
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "tiem_lau_nha_boi",
+        "v": "coopxtra_linh_trung",
+        "u_name": "Tiệm lẩu nhà Bối",
+        "v_name": "Co.opXtra Linh Trung",
+        "haversine_m": 805.5,
+        "road_distance_m_uv": 2404.6,
+        "road_distance_m_vu": 992.5,
+        "road_duration_s_uv": 197.2,
+        "road_duration_s_vu": 124.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7782169,
+            10.8750778
+          ],
+          [
+            106.778731,
+            10.8841829
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "tiem_lau_nha_boi",
+        "v": "ben_xe_buyt_khu_b",
+        "u_name": "Tiệm lẩu nhà Bối",
+        "v_name": "Bến xe buýt Khu B",
+        "haversine_m": 1014.0,
+        "road_distance_m_uv": 1364.8,
+        "road_distance_m_vu": 1364.8,
+        "road_duration_s_uv": 185.8,
+        "road_duration_s_vu": 187.9,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7758166,
+            10.8897818
+          ],
+          [
+            106.7754426,
+            10.8893495
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "kfc_go_di_an",
+        "v": "jollibee_go_di_an",
+        "u_name": "KFC GO! Dĩ An",
+        "v_name": "Jollibee GO! Dĩ An",
+        "haversine_m": 63.1,
+        "road_distance_m_uv": 62.9,
+        "road_distance_m_vu": 62.9,
+        "road_duration_s_uv": 15.8,
+        "road_duration_s_vu": 12.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7758166,
+            10.8897818
+          ],
+          [
+            106.7755795,
+            10.889513
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "kfc_go_di_an",
+        "v": "king_bbq_go_di_an",
+        "u_name": "KFC GO! Dĩ An",
+        "v_name": "King BBQ GO! Dĩ An",
+        "haversine_m": 39.5,
+        "road_distance_m_uv": 39.4,
+        "road_distance_m_vu": 39.4,
+        "road_duration_s_uv": 12.4,
+        "road_duration_s_vu": 9.2,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7758166,
+            10.8897818
+          ],
+          [
+            106.7756321,
+            10.8891428
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "kfc_go_di_an",
+        "v": "spicy_box_go_di_an",
+        "u_name": "KFC GO! Dĩ An",
+        "v_name": "Spicy Box GO! Dĩ An",
+        "haversine_m": 73.9,
+        "road_distance_m_uv": 184.3,
+        "road_distance_m_vu": 156.2,
+        "road_duration_s_uv": 30.5,
+        "road_duration_s_vu": 23.9,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7758166,
+            10.8897818
+          ],
+          [
+            106.7758266,
+            10.8894345
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "kfc_go_di_an",
+        "v": "go_di_an",
+        "u_name": "KFC GO! Dĩ An",
+        "v_name": "GO! Dĩ An",
+        "haversine_m": 38.6,
+        "road_distance_m_uv": 316.9,
+        "road_distance_m_vu": 284.5,
+        "road_duration_s_uv": 68.0,
+        "road_duration_s_vu": 56.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7754426,
+            10.8893495
+          ],
+          [
+            106.7755795,
+            10.889513
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "jollibee_go_di_an",
+        "v": "king_bbq_go_di_an",
+        "u_name": "Jollibee GO! Dĩ An",
+        "v_name": "King BBQ GO! Dĩ An",
+        "haversine_m": 23.5,
+        "road_distance_m_uv": 23.5,
+        "road_distance_m_vu": 23.5,
+        "road_duration_s_uv": 3.4,
+        "road_duration_s_vu": 3.4,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7754426,
+            10.8893495
+          ],
+          [
+            106.7756321,
+            10.8891428
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "jollibee_go_di_an",
+        "v": "spicy_box_go_di_an",
+        "u_name": "Jollibee GO! Dĩ An",
+        "v_name": "Spicy Box GO! Dĩ An",
+        "haversine_m": 30.9,
+        "road_distance_m_uv": 121.4,
+        "road_distance_m_vu": 93.3,
+        "road_duration_s_uv": 14.7,
+        "road_duration_s_vu": 11.3,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7754426,
+            10.8893495
+          ],
+          [
+            106.7758266,
+            10.8894345
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "jollibee_go_di_an",
+        "v": "go_di_an",
+        "u_name": "Jollibee GO! Dĩ An",
+        "v_name": "GO! Dĩ An",
+        "haversine_m": 43.0,
+        "road_distance_m_uv": 366.0,
+        "road_distance_m_vu": 221.6,
+        "road_duration_s_uv": 73.0,
+        "road_duration_s_vu": 44.1,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7754426,
+            10.8893495
+          ],
+          [
+            106.7737544,
+            10.8877121
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "jollibee_go_di_an",
+        "v": "bv_hoan_my_thu_duc",
+        "u_name": "Jollibee GO! Dĩ An",
+        "v_name": "BV Hoàn Mỹ Thủ Đức",
+        "haversine_m": 259.1,
+        "road_distance_m_uv": 571.3,
+        "road_distance_m_vu": 2019.3,
+        "road_duration_s_uv": 70.0,
+        "road_duration_s_vu": 191.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7755795,
+            10.889513
+          ],
+          [
+            106.7756321,
+            10.8891428
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "king_bbq_go_di_an",
+        "v": "spicy_box_go_di_an",
+        "u_name": "King BBQ GO! Dĩ An",
+        "v_name": "Spicy Box GO! Dĩ An",
+        "haversine_m": 41.6,
+        "road_distance_m_uv": 144.8,
+        "road_distance_m_vu": 116.7,
+        "road_duration_s_uv": 18.1,
+        "road_duration_s_vu": 14.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7755795,
+            10.889513
+          ],
+          [
+            106.7758266,
+            10.8894345
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "king_bbq_go_di_an",
+        "v": "go_di_an",
+        "u_name": "King BBQ GO! Dĩ An",
+        "v_name": "GO! Dĩ An",
+        "haversine_m": 28.4,
+        "road_distance_m_uv": 342.5,
+        "road_distance_m_vu": 245.1,
+        "road_duration_s_uv": 69.6,
+        "road_duration_s_vu": 47.5,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7755795,
+            10.889513
+          ],
+          [
+            106.7737544,
+            10.8877121
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "king_bbq_go_di_an",
+        "v": "bv_hoan_my_thu_duc",
+        "u_name": "King BBQ GO! Dĩ An",
+        "v_name": "BV Hoàn Mỹ Thủ Đức",
+        "haversine_m": 282.5,
+        "road_distance_m_uv": 594.8,
+        "road_distance_m_vu": 2042.8,
+        "road_duration_s_uv": 73.4,
+        "road_duration_s_vu": 195.2,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7756321,
+            10.8891428
+          ],
+          [
+            106.7758266,
+            10.8894345
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "spicy_box_go_di_an",
+        "v": "go_di_an",
+        "u_name": "Spicy Box GO! Dĩ An",
+        "v_name": "GO! Dĩ An",
+        "haversine_m": 38.8,
+        "road_distance_m_uv": 212.5,
+        "road_distance_m_vu": 128.4,
+        "road_duration_s_uv": 62.6,
+        "road_duration_s_vu": 32.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7756321,
+            10.8891428
+          ],
+          [
+            106.7737544,
+            10.8877121
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "spicy_box_go_di_an",
+        "v": "bv_hoan_my_thu_duc",
+        "u_name": "Spicy Box GO! Dĩ An",
+        "v_name": "BV Hoàn Mỹ Thủ Đức",
+        "haversine_m": 259.5,
+        "road_distance_m_uv": 449.9,
+        "road_distance_m_vu": 1926.0,
+        "road_duration_s_uv": 55.3,
+        "road_duration_s_vu": 180.5,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7858197,
+            10.8902775
+          ],
+          [
+            106.7758266,
+            10.8894345
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "cho_dong_hoa",
+        "v": "go_di_an",
+        "u_name": "Chợ Đông Hòa",
+        "v_name": "GO! Dĩ An",
+        "haversine_m": 1095.2,
+        "road_distance_m_uv": 1253.6,
+        "road_distance_m_vu": 1258.8,
+        "road_duration_s_uv": 124.9,
+        "road_duration_s_vu": 114.3,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.7758266,
+            10.8894345
+          ],
+          [
+            106.7737544,
+            10.8877121
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "go_di_an",
+        "v": "bv_hoan_my_thu_duc",
+        "u_name": "GO! Dĩ An",
+        "v_name": "BV Hoàn Mỹ Thủ Đức",
+        "haversine_m": 296.4,
+        "road_distance_m_uv": 482.0,
+        "road_distance_m_vu": 2042.2,
+        "road_duration_s_uv": 79.2,
+        "road_duration_s_vu": 231.8,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8080647,
+            10.8738144
+          ],
+          [
+            106.8011809,
+            10.8663007
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "sieu_thi_621",
+        "v": "ga_metro_dhqg",
+        "u_name": "Siêu thị 621",
+        "v_name": "Ga ĐHQG",
+        "haversine_m": 1123.9,
+        "road_distance_m_uv": 1214.0,
+        "road_distance_m_vu": 4332.0,
+        "road_duration_s_uv": 81.1,
+        "road_duration_s_vu": 287.2,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8080647,
+            10.8738144
+          ],
+          [
+            106.8076283,
+            10.8744655
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "sieu_thi_621",
+        "v": "ben_xe_buyt_khu_a",
+        "u_name": "Siêu thị 621",
+        "v_name": "Bến xe buýt Khu A",
+        "haversine_m": 86.7,
+        "road_distance_m_uv": 163.8,
+        "road_distance_m_vu": 163.8,
+        "road_duration_s_uv": 22.2,
+        "road_duration_s_vu": 18.9,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8080647,
+            10.8738144
+          ],
+          [
+            106.8162117,
+            10.879879
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "sieu_thi_621",
+        "v": "ben_xe_mien_dong_moi",
+        "u_name": "Siêu thị 621",
+        "v_name": "Bến xe Miền Đông Mới",
+        "haversine_m": 1116.3,
+        "road_distance_m_uv": 3047.9,
+        "road_distance_m_vu": 2862.7,
+        "road_duration_s_uv": 276.4,
+        "road_duration_s_vu": 291.4,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8080647,
+            10.8738144
+          ],
+          [
+            106.8093703,
+            10.8702519
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "sieu_thi_621",
+        "v": "bv_ung_buou_cs2",
+        "u_name": "Siêu thị 621",
+        "v_name": "BV Ung bướu CS2",
+        "haversine_m": 421.0,
+        "road_distance_m_uv": 1129.6,
+        "road_distance_m_vu": 1244.4,
+        "road_duration_s_uv": 144.7,
+        "road_duration_s_vu": 195.5,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8011809,
+            10.8663007
+          ],
+          [
+            106.8093703,
+            10.8702519
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ga_metro_dhqg",
+        "v": "bv_ung_buou_cs2",
+        "u_name": "Ga ĐHQG",
+        "v_name": "BV Ung bướu CS2",
+        "haversine_m": 996.4,
+        "road_distance_m_uv": 4091.7,
+        "road_distance_m_vu": 2263.0,
+        "road_duration_s_uv": 314.3,
+        "road_duration_s_vu": 249.0,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8076283,
+            10.8744655
+          ],
+          [
+            106.8162117,
+            10.879879
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ben_xe_buyt_khu_a",
+        "v": "ben_xe_mien_dong_moi",
+        "u_name": "Bến xe buýt Khu A",
+        "v_name": "Bến xe Miền Đông Mới",
+        "haversine_m": 1113.9,
+        "road_distance_m_uv": 3211.7,
+        "road_distance_m_vu": 3026.5,
+        "road_duration_s_uv": 295.3,
+        "road_duration_s_vu": 313.6,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8076283,
+            10.8744655
+          ],
+          [
+            106.8093703,
+            10.8702519
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ben_xe_buyt_khu_a",
+        "v": "bv_ung_buou_cs2",
+        "u_name": "Bến xe buýt Khu A",
+        "v_name": "BV Ung bướu CS2",
+        "haversine_m": 505.7,
+        "road_distance_m_uv": 1293.3,
+        "road_distance_m_vu": 1408.1,
+        "road_duration_s_uv": 163.6,
+        "road_duration_s_vu": 217.7,
+        "in_mst": false,
+        "stroke": "#94a3b8",
+        "stroke-width": 1.2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.8162117,
+            10.879879
+          ],
+          [
+            106.8093703,
+            10.8702519
+          ]
+        ]
+      },
+      "properties": {
+        "feature_kind": "edge",
+        "u": "ben_xe_mien_dong_moi",
+        "v": "bv_ung_buou_cs2",
+        "u_name": "Bến xe Miền Đông Mới",
+        "v_name": "BV Ung bướu CS2",
+        "haversine_m": 1305.4,
+        "road_distance_m_uv": 2491.1,
+        "road_distance_m_vu": 2564.3,
+        "road_duration_s_uv": 332.0,
+        "road_duration_s_vu": 300.1,
+        "in_mst": true,
+        "stroke": "#2563eb",
+        "stroke-width": 2.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8054904,
+          10.880265
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "hcmut_cs2",
+        "name": "Trường Đại học Bách khoa - ĐHQG-HCM (Cơ sở 2)",
+        "short_name": "HCMUT CS2",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.880265,
+        "longitude": 106.8054904,
+        "degree": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7968869,
+          10.8760932
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "hcmus_cs2",
+        "name": "Trường Đại học Khoa học Tự nhiên - ĐHQG-HCM (Cơ sở 2)",
+        "short_name": "HCMUS CS2",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8760932,
+        "longitude": 106.7968869,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8001463,
+          10.8705799
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "hcmussh_cs2",
+        "name": "Trường Đại học Khoa học Xã hội và Nhân văn - ĐHQG-HCM (Cơ sở 2)",
+        "short_name": "HCMUSSH CS2",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8705799,
+        "longitude": 106.8001463,
+        "degree": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8013783,
+          10.8776707
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "hcmiu",
+        "name": "Trường Đại học Quốc tế - ĐHQG-HCM",
+        "short_name": "HCMIU",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8776707,
+        "longitude": 106.8013783,
+        "degree": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8033328,
+          10.8700148
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "uit",
+        "name": "Trường Đại học Công nghệ Thông tin - ĐHQG-HCM",
+        "short_name": "UIT",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8700148,
+        "longitude": 106.8033328,
+        "degree": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7785263,
+          10.8711786
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "uel",
+        "name": "Trường Đại học Kinh tế - Luật - ĐHQG-HCM",
+        "short_name": "UEL",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8711786,
+        "longitude": 106.7785263,
+        "degree": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7976787,
+          10.8885456
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "uhs",
+        "name": "Trường Đại học Khoa học Sức khỏe - ĐHQG-HCM",
+        "short_name": "UHS",
+        "category": "member_university",
+        "category_vi": "Trường đại học thành viên ĐHQG-HCM",
+        "latitude": 10.8885456,
+        "longitude": 106.7976787,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7893323,
+          10.8725705
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "hcmuaf",
+        "name": "Trường Đại học Nông Lâm TP.HCM",
+        "short_name": "ĐH Nông Lâm",
+        "category": "nearby_university",
+        "category_vi": "Trường đại học lân cận trong/giáp Làng Đại học",
+        "latitude": 10.8725705,
+        "longitude": 106.7893323,
+        "degree": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.79575,
+          10.8720052
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "ush",
+        "name": "Trường Đại học Thể dục Thể thao TP.HCM",
+        "short_name": "ĐH TDTT",
+        "category": "nearby_university",
+        "category_vi": "Trường đại học lân cận trong/giáp Làng Đại học",
+        "latitude": 10.8720052,
+        "longitude": 106.79575,
+        "degree": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8050967,
+          10.872518
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "dhannd",
+        "name": "Trường Đại học An ninh Nhân dân",
+        "short_name": "ĐH An ninh",
+        "category": "nearby_university",
+        "category_vi": "Trường đại học lân cận trong/giáp Làng Đại học",
+        "latitude": 10.872518,
+        "longitude": 106.8050967,
+        "degree": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8077873,
+          10.8785713
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "ktx_khu_a",
+        "name": "Ký túc xá Khu A ĐHQG-HCM",
+        "short_name": "KTX Khu A",
+        "category": "dormitory",
+        "category_vi": "Ký túc xá",
+        "latitude": 10.8785713,
+        "longitude": 106.8077873,
+        "degree": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7809572,
+          10.8839626
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "ktx_khu_b",
+        "name": "Ký túc xá Khu B ĐHQG-HCM",
+        "short_name": "KTX Khu B",
+        "category": "dormitory",
+        "category_vi": "Ký túc xá",
+        "latitude": 10.8839626,
+        "longitude": 106.7809572,
+        "degree": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7901571,
+          10.8700673
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "ktx_co_may",
+        "name": "Ký túc xá Cỏ May",
+        "short_name": "KTX Cỏ May",
+        "category": "dormitory",
+        "category_vi": "Ký túc xá",
+        "latitude": 10.8700673,
+        "longitude": 106.7901571,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7856307,
+          10.8912435
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "phuc_dat_tower",
+        "name": "Phúc Đạt Tower (Phúc Đạt Connect 2)",
+        "short_name": "Phúc Đạt Tower",
+        "category": "residence",
+        "category_vi": "Chung cư / Địa điểm cá nhân",
+        "latitude": 10.8912435,
+        "longitude": 106.7856307,
+        "degree": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7869272,
+          10.8788714
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "ier",
+        "name": "Viện Môi trường và Tài nguyên - ĐHQG-HCM",
+        "short_name": "IER",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8788714,
+        "longitude": 106.7869272,
+        "degree": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7991557,
+          10.8780213
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "ptnk_cs2",
+        "name": "Trường Phổ thông Năng khiếu - ĐHQG-HCM (Cơ sở 2)",
+        "short_name": "PTNK CS2",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8780213,
+        "longitude": 106.7991557,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.796229,
+          10.8689558
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "nha_dieu_hanh_dhqg",
+        "name": "Nhà Điều hành ĐHQG-HCM",
+        "short_name": "Nhà Điều hành",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8689558,
+        "longitude": 106.796229,
+        "degree": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7962088,
+          10.8697775
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "thu_vien_trung_tam",
+        "name": "Thư viện Trung tâm ĐHQG-HCM",
+        "short_name": "Thư viện Trung tâm",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8697775,
+        "longitude": 106.7962088,
+        "degree": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8007165,
+          10.8751478
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "nha_van_hoa_sinh_vien",
+        "name": "Nhà Văn hóa Sinh viên (Khu đô thị ĐHQG-HCM)",
+        "short_name": "NVHSV",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8751478,
+        "longitude": 106.8007165,
+        "degree": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8016555,
+          10.889765
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "tt_gdqp_an",
+        "name": "Trung tâm Giáo dục Quốc phòng và An ninh ĐHQG-HCM",
+        "short_name": "TT GDQP-AN",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.889765,
+        "longitude": 106.8016555,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7941274,
+          10.8681221
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "itp",
+        "name": "Khu Công nghệ Phần mềm ĐHQG-HCM",
+        "short_name": "ITP",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8681221,
+        "longitude": 106.7941274,
+        "degree": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8108442,
+          10.8824153
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "tt_tdtt_dhqg",
+        "name": "Trung tâm Thể dục Thể thao ĐHQG-HCM",
+        "short_name": "TT TDTT",
+        "category": "vnu_unit",
+        "category_vi": "Đơn vị & công trình ĐHQG-HCM",
+        "latitude": 10.8824153,
+        "longitude": 106.8108442,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7945044,
+          10.8831712
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "ho_da_01",
+        "name": "Hồ Đá Làng Đại học (Hồ Đá 01)",
+        "short_name": "Hồ Đá",
+        "category": "landmark_and_entertainment",
+        "category_vi": "Địa điểm nổi bật & giải trí",
+        "latitude": 10.8831712,
+        "longitude": 106.7945044,
+        "degree": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7978144,
+          10.8797549
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "doc_shakespeare",
+        "name": "Dốc Shakespeare (Khu Hồ Đá)",
+        "short_name": "Dốc Shakespeare",
+        "category": "landmark_and_entertainment",
+        "category_vi": "Địa điểm nổi bật & giải trí",
+        "latitude": 10.8797549,
+        "longitude": 106.7978144,
+        "degree": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8007055,
+          10.8753824
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "cinestar_sinh_vien",
+        "name": "Rạp chiếu phim Cinestar Sinh viên (Bình Dương)",
+        "short_name": "Cinestar NVHSV",
+        "category": "landmark_and_entertainment",
+        "category_vi": "Địa điểm nổi bật & giải trí",
+        "latitude": 10.8753824,
+        "longitude": 106.8007055,
+        "degree": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7765643,
+          10.8678187
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "galaxy_linh_trung",
+        "name": "Rạp chiếu phim Galaxy Linh Trung",
+        "short_name": "Galaxy Linh Trung",
+        "category": "landmark_and_entertainment",
+        "category_vi": "Địa điểm nổi bật & giải trí",
+        "latitude": 10.8678187,
+        "longitude": 106.7765643,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7819323,
+          10.886052
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "jiangnam_coffee",
+        "name": "Jiangnam Coffee (Khu KTX Khu B)",
+        "short_name": "Jiangnam Coffee",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.886052,
+        "longitude": 106.7819323,
+        "degree": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7825742,
+          10.8855789
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "kophin_coffee",
+        "name": "Kôphin Coffee (Đường Lương Định Của - KTX Khu B)",
+        "short_name": "Kôphin Coffee",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8855789,
+        "longitude": 106.7825742,
+        "degree": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7828155,
+          10.8850785
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "six_coffee",
+        "name": "Six Coffee (Đường Lương Định Của - KTX Khu B)",
+        "short_name": "Six Coffee",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8850785,
+        "longitude": 106.7828155,
+        "degree": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7994696,
+          10.8749379
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "student_station_coffee",
+        "name": "Student Station Coffee",
+        "short_name": "Student Station",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8749379,
+        "longitude": 106.7994696,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7994051,
+          10.8747588
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "bobapop_lang_dai_hoc",
+        "name": "BoBaPop - Làng Đại học",
+        "short_name": "BoBaPop",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8747588,
+        "longitude": 106.7994051,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7994093,
+          10.8743232
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "dormitory_coffee",
+        "name": "DORMITORY COFFEE & TEA",
+        "short_name": "Dormitory Coffee",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8743232,
+        "longitude": 106.7994093,
+        "degree": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7758909,
+          10.8891195
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "highlands_go_di_an",
+        "name": "Highlands Coffee (GO! Dĩ An)",
+        "short_name": "Highlands GO! Dĩ An",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8891195,
+        "longitude": 106.7758909,
+        "degree": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7760822,
+          10.8684502
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "highlands_linh_trung",
+        "name": "Highlands Coffee (Co.opXtra Linh Trung)",
+        "short_name": "Highlands Linh Trung",
+        "category": "cafe",
+        "category_vi": "Quán cà phê & trà sữa nổi bật",
+        "latitude": 10.8684502,
+        "longitude": 106.7760822,
+        "degree": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7988693,
+          10.8749461
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "mi_cay_naga",
+        "name": "Mì Cay Naga (Làng Đại học)",
+        "short_name": "Mì Cay Naga",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8749461,
+        "longitude": 106.7988693,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7824598,
+          10.8854089
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "bun_dau_thi_no_cs5",
+        "name": "Bún đậu Thị Nở (Cơ sở 5 - Khu KTX Khu B)",
+        "short_name": "Bún đậu Thị Nở",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8854089,
+        "longitude": 106.7824598,
+        "degree": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7812747,
+          10.886226
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "bun_dau_thang_bom_3",
+        "name": "Bún đậu mắm tôm Thằng Bờm 3 (Khu KTX Khu B)",
+        "short_name": "Bún đậu Thằng Bờm 3",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.886226,
+        "longitude": 106.7812747,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7832242,
+          10.8844346
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "bun_dau_ganh_cn2",
+        "name": "Bún đậu mắm tôm Gánh - Chi nhánh II (Khu KTX Khu B)",
+        "short_name": "Bún đậu Gánh CN2",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8844346,
+        "longitude": 106.7832242,
+        "degree": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.804079,
+          10.8725181
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "com_chay_8k",
+        "name": "Nhà hàng Cơm Chay 8k",
+        "short_name": "Cơm Chay 8k",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8725181,
+        "longitude": 106.804079,
+        "degree": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7782169,
+          10.8750778
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "tiem_lau_nha_boi",
+        "name": "Tiệm lẩu nhà Bối",
+        "short_name": "Tiệm lẩu nhà Bối",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8750778,
+        "longitude": 106.7782169,
+        "degree": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7758166,
+          10.8897818
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "kfc_go_di_an",
+        "name": "KFC (GO! Dĩ An)",
+        "short_name": "KFC GO! Dĩ An",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8897818,
+        "longitude": 106.7758166,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7754426,
+          10.8893495
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "jollibee_go_di_an",
+        "name": "Jollibee (GO! Dĩ An)",
+        "short_name": "Jollibee GO! Dĩ An",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8893495,
+        "longitude": 106.7754426,
+        "degree": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7755795,
+          10.889513
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "king_bbq_go_di_an",
+        "name": "King BBQ (GO! Dĩ An)",
+        "short_name": "King BBQ GO! Dĩ An",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.889513,
+        "longitude": 106.7755795,
+        "degree": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7756321,
+          10.8891428
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "spicy_box_go_di_an",
+        "name": "Spicy Box (GO! Dĩ An)",
+        "short_name": "Spicy Box GO! Dĩ An",
+        "category": "food_and_dining",
+        "category_vi": "Quán ăn nổi tiếng & chuỗi ẩm thực",
+        "latitude": 10.8891428,
+        "longitude": 106.7756321,
+        "degree": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7858197,
+          10.8902775
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "cho_dong_hoa",
+        "name": "Chợ Đông Hòa",
+        "short_name": "Chợ Đông Hòa",
+        "category": "shopping_and_market",
+        "category_vi": "Chợ, siêu thị & mua sắm",
+        "latitude": 10.8902775,
+        "longitude": 106.7858197,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7758266,
+          10.8894345
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "go_di_an",
+        "name": "GO! Dĩ An (Big C Dĩ An)",
+        "short_name": "GO! Dĩ An",
+        "category": "shopping_and_market",
+        "category_vi": "Chợ, siêu thị & mua sắm",
+        "latitude": 10.8894345,
+        "longitude": 106.7758266,
+        "degree": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7762154,
+          10.8681059
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "coopxtra_linh_trung",
+        "name": "Co.opXtra Linh Trung",
+        "short_name": "Co.opXtra Linh Trung",
+        "category": "shopping_and_market",
+        "category_vi": "Chợ, siêu thị & mua sắm",
+        "latitude": 10.8681059,
+        "longitude": 106.7762154,
+        "degree": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8080647,
+          10.8738144
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "sieu_thi_621",
+        "name": "Siêu thị 621",
+        "short_name": "Siêu thị 621",
+        "category": "shopping_and_market",
+        "category_vi": "Chợ, siêu thị & mua sắm",
+        "latitude": 10.8738144,
+        "longitude": 106.8080647,
+        "degree": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8011809,
+          10.8663007
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "ga_metro_dhqg",
+        "name": "Ga Metro Đại học Quốc gia (Tuyến Metro số 1)",
+        "short_name": "Ga ĐHQG",
+        "category": "transit",
+        "category_vi": "Giao thông công cộng / Bến xe",
+        "latitude": 10.8663007,
+        "longitude": 106.8011809,
+        "degree": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8076283,
+          10.8744655
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "ben_xe_buyt_khu_a",
+        "name": "Bến xe buýt Khu A ĐHQG-HCM",
+        "short_name": "Bến xe buýt Khu A",
+        "category": "transit",
+        "category_vi": "Giao thông công cộng / Bến xe",
+        "latitude": 10.8744655,
+        "longitude": 106.8076283,
+        "degree": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.778731,
+          10.8841829
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "ben_xe_buyt_khu_b",
+        "name": "Bến xe buýt Đại học Quốc gia (Khu B)",
+        "short_name": "Bến xe buýt Khu B",
+        "category": "transit",
+        "category_vi": "Giao thông công cộng / Bến xe",
+        "latitude": 10.8841829,
+        "longitude": 106.778731,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8162117,
+          10.879879
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "ben_xe_mien_dong_moi",
+        "name": "Bến xe Miền Đông Mới",
+        "short_name": "Bến xe Miền Đông Mới",
+        "category": "transit",
+        "category_vi": "Giao thông công cộng / Bến xe",
+        "latitude": 10.879879,
+        "longitude": 106.8162117,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7737544,
+          10.8877121
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "bv_hoan_my_thu_duc",
+        "name": "Bệnh viện Đa khoa Quốc tế Hoàn Mỹ Thủ Đức",
+        "short_name": "BV Hoàn Mỹ Thủ Đức",
+        "category": "hospital",
+        "category_vi": "Y tế / Bệnh viện",
+        "latitude": 10.8877121,
+        "longitude": 106.7737544,
+        "degree": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8093703,
+          10.8702519
+        ]
+      },
+      "properties": {
+        "feature_kind": "node",
+        "id": "bv_ung_buou_cs2",
+        "name": "Bệnh viện Ung bướu TP.HCM - Cơ sở 2",
+        "short_name": "BV Ung bướu CS2",
+        "category": "hospital",
+        "category_vi": "Y tế / Bệnh viện",
+        "latitude": 10.8702519,
+        "longitude": 106.8093703,
+        "degree": 6
+      }
+    }
+  ]
+}
