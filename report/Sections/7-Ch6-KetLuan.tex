@@ -1,17 +1,23 @@
 \section{Kết luận và Hướng phát triển}\label{sec:ch6}
 
 \subsection{Kết luận}
-Báo cáo đã hoàn thành đầy đủ các mục tiêu đặt ra đối với bài toán tối ưu trên đồ thị và mạng lưu lượng trong khuôn khổ môn học Kỹ thuật Ra Quyết Định:
-\begin{enumerate}
-    \item \emph{Về cơ sở lý thuyết:} Đã hệ thống hóa chặt chẽ mô hình toán học của đồ thị có hướng, vô hướng, cấu trúc CSR, bài toán Đường đi ngắn nhất, bài toán Luồng cực đại và Định lý \textit{Max-Flow Min-Cut}, gắn liền với các bài toán thực tế trong Điện tử -- Viễn thông và định tuyến đường phố.
-    \item \emph{Về cài đặt lõi thuật toán:} Đã hiện thực hóa hoàn chỉnh thuật toán Dijkstra dùng hàng đợi ưu tiên 4 nhánh và thuật toán Ford--Fulkerson kèm cơ chế tự động trích xuất lát cắt cực tiểu cùng kiểm chứng bảo toàn luồng hoàn toàn bằng Rust, không phụ thuộc thư viện ngoài.
-    \item \emph{Về kiểm chứng và thực nghiệm:} Kết quả đối chứng trên $120$ đồ thị ngẫu nhiên đạt độ chính xác $100\%$. Trên bốn kịch bản Kỹ thuật -- Viễn thông và mạng Làng Đại học ĐHQG-HCM, thực nghiệm chỉ rõ biên giới ưu thế của từng giải thuật: Dijkstra vượt trội về tốc độ thuần trên các đồ thị lõi quy mô vừa từ $0{,}32$ đến $1{,}74\ \mu\text{s}$, còn Ford--Fulkerson gọn nhẹ nhất trên mạng dung lượng nhỏ ở mức $1{,}20\ \mu\text{s}$, trong khi các hệ thống quy mô lớn nên chuyển sang Dinic cho luồng cực đại hoặc $A^*$ dẫn hướng tọa độ cho tìm đường.
-\end{enumerate}
+Qua quá trình tìm hiểu lý thuyết và lập trình chạy thử, bài tập lớn đã hoàn thành phần cài đặt hai thuật toán nền tảng là Dijkstra dùng hàng đợi ưu tiên 4 nhánh và Ford--Fulkerson kèm bước tìm lát cắt cực tiểu bằng Rust chuẩn, không dùng thư viện đồ thị bên ngoài. Kết quả kiểm tra chéo trên $120$ đồ thị ngẫu nhiên và toàn bộ $2.862$ cặp điểm tại khu vực Làng Đại học ĐHQG-HCM đều khớp nhau hoàn toàn và thỏa mãn điều kiện bảo toàn luồng.
+
+Số liệu đo cho thấy mỗi thuật toán chỉ phù hợp với một nhóm bài toán nhất định. Khi đồ thị còn nhỏ và vừa với dưới $150$ đỉnh, Dijkstra chỉ mất khoảng $0{,}32$ đến $1{,}74\ \mu\text{s}$ còn Ford--Fulkerson mất $1{,}20\ \mu\text{s}$ trên mạng $12$ router, nhanh hơn các thuật toán có thêm bước tính heuristic hoặc dựng đồ thị tầng. Ngược lại, khi sang mạng lõi $400$ router hoặc bản đồ đường phố $13.174$ nút giao thông thì các thuật toán đơn giản chậm đi rõ rệt, lúc này cần chuyển sang Dinic cho luồng cực đại hoặc $A^*$ hai chiều cho tìm đường.
+
+\subsection{Hạn chế của bài làm}
+Bên cạnh kết quả chạy thử đạt yêu cầu, bài làm hiện tại vẫn còn một số điểm hạn chế:
+\begin{itemize}
+    \item Dữ liệu đường phố Làng Đại học lấy từ OpenStreetMap mới tính theo chiều dài đoạn đường và vận tốc trung bình cố định, chưa xét kẹt xe theo khung giờ, thời gian dừng đèn đỏ hay biển cấm rẽ thay đổi theo thực tế.
+    \item Thuật toán Ford--Fulkerson bản gốc dùng DFS phụ thuộc nhiều vào thứ tự duyệt cạnh và độ lớn dung lượng; khi thử trên mạng $400$ nút, thuật toán mất hơn $1.100$ bước tăng luồng và chậm hơn Dinic tới $38{,}1$ lần.
+    \item Các kịch bản mạng viễn thông trong bài mới dừng ở mô hình đồ thị tĩnh chạy trên máy tính cá nhân, chưa kết nối với bản tin định tuyến hay chạy đo trực tiếp trên phần cứng thiết bị mạng thật.
+    \item Phần ứng dụng giao diện mới chỉ nạp gọn cho đồ thị thử nghiệm vừa phải và bản đồ khu vực Làng Đại học, chưa có cơ chế chia ô nạp dần khi mở bản đồ rộng cỡ toàn thành phố.
+\end{itemize}
 
 \subsection{Hướng phát triển}
-Trong các nghiên cứu tiếp theo, hệ thống có thể mở rộng theo ba hướng có tính ứng dụng cao:
+Nếu tiếp tục phát triển thêm từ phần chương trình hiện có, bài làm có thể bổ sung một số nội dung sau:
 \begin{itemize}
-    \item \emph{Tối ưu luồng chi phí cực tiểu:} Kết hợp đồng thời giá cước hoặc độ trễ với giới hạn băng thông nhằm điều phối lưu lượng MPLS-TE vừa đạt thông lượng cực đại vừa tối thiểu hóa chi phí vận hành.
-    \item \emph{Định tuyến đa ràng buộc chất lượng dịch vụ:} Bổ sung ràng buộc đồng thời về độ trễ đầu-cuối tối đa và tỷ lệ mất gói cho lưu lượng thời gian thực trong mạng 5G.
-    \item \emph{Phân cấp đường trục tiền xử lý:} Áp dụng kỹ thuật rút gọn phân cấp đồ thị để rút ngắn hơn nữa thời gian phản hồi trên các mạng giao thông quy mô hàng trăm nghìn nút.
+    \item Kết hợp đồng thời bài toán luồng cực đại với chi phí hoặc độ trễ trên từng tuyến cáp để vừa đẩy được nhiều lưu lượng vừa giữ độ trễ thấp trong mạng MPLS-TE.
+    \item Bổ sung trọng số thay đổi theo khung giờ cho đồ thị đường phố và rút gọn bớt các nút giao trung gian không có ngã rẽ để tìm đường nhanh hơn trên bản đồ lớn.
+    \item Mở rộng thuật toán tìm đường có thêm ràng buộc ngưỡng độ trễ đầu cuối và tỷ lệ mất gói tối đa cho các luồng dữ liệu nhạy thời gian.
 \end{itemize}

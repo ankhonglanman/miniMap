@@ -5,14 +5,14 @@ Dự án cài đặt lõi thuật toán **Tìm đường đi ngắn nhất** (**
 ## Cấu trúc thư mục chính
 
 - `rust/crates/nav-core/`: Lõi thuật toán thuần Rust (`heap.rs`, `graph.rs`, `routing.rs`, `network_flow.rs`, `algo_demo.rs`, `spatial.rs`, `gps.rs`, `session.rs`).
-- `rust/crates/nav-bench/`: Bộ kiểm chứng bất biến toán học (`0` cấp phát heap động mỗi truy vấn CSR, `120` đồ thị ngẫu nhiên, benchmark Viễn thông `telecom_bench`, benchmark OSM `nav-bench`).
-- `rust/crates/nav-ffi/` & `rust/crates/nav-android-jni/`: Giao diện C-ABI và JNI cho công cụ trực quan hóa kiểm thử.
-- `desktop/linux/`: Ứng dụng demo trực quan hóa đồ thị và bản đồ thực địa trên Linux Desktop (GTK4/Cairo).
+- `rust/crates/nav-bench/`: Chương trình kiểm tra 120 đồ thị ngẫu nhiên, chạy đo thời gian mạng Viễn thông `telecom_bench` và bản đồ OSM `nav-bench` (`0` cấp phát heap động mỗi truy vấn CSR).
+- `rust/crates/nav-ffi/` & `rust/crates/nav-android-jni/`: Giao diện C-ABI và JNI cho ứng dụng minh họa.
+- `desktop/linux/`: Ứng dụng giao diện demo đồ thị và bản đồ thực tế trên Linux Desktop (GTK4/Cairo).
 - `mobile/android/`: Ứng dụng dẫn đường ngoại tuyến Android (Offline MBTiles + JNI).
 - `data/`: Đồ thị biên dịch `.navbin` và dữ liệu tọa độ/đường phố Làng Đại học ĐHQG-HCM.
 - `report/`: Mã nguồn LaTeX (`main.tex`, `hcmut.sty`, `Sections/*.tex`, `data/*.csv`) và báo cáo PDF hoàn chỉnh (`main.pdf`) môn **Kỹ thuật Ra Quyết Định (HCMUT)**.
 
-## Chạy ứng dụng trực quan trên Linux và Windows
+## Chạy ứng dụng minh họa trên Linux và Windows
 
 - **Linux (Ubuntu/Debian):**
   ```bash

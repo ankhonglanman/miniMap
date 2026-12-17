@@ -3,7 +3,7 @@
 \addcontentsline{toc}{section}{Phụ lục A: Kho mã nguồn GitHub}
 \section*{Phụ lục A: Kho mã nguồn GitHub}
 
-Toàn bộ mã nguồn hoàn chỉnh của dự án gồm lõi thuật toán \texttt{nav-core} bằng Rust, bộ thực nghiệm đối chứng \texttt{nav-bench}, dữ liệu đồ thị Làng Đại học ĐHQG-HCM, ứng dụng mô phỏng tương tác và mã nguồn báo cáo \LaTeX\ được lưu trữ công khai tại:
+Mã nguồn dự án gồm lõi thuật toán \texttt{nav-core} bằng Rust, chương trình đo hiệu năng \texttt{nav-bench}, dữ liệu đồ thị khu vực Làng Đại học ĐHQG-HCM, ứng dụng giao diện minh họa và mã nguồn \LaTeX\ của báo cáo được đặt công khai tại:
 
 \begin{center}
 \large \url{https://github.com/ankhonglanman/miniMap}
@@ -26,7 +26,7 @@ git clone https://github.com/ankhonglanman/miniMap.git
 cd miniMap
 ./run_linux_demo.sh
 \end{verbatim}
-Kịch bản \texttt{run\_linux\_demo.sh} tự động biên dịch thư viện lõi ở chế độ tối ưu nếu chưa tồn tại và mở trực tiếp giao diện ứng dụng.
+Kịch bản \texttt{run\_linux\_demo.sh} sẽ biên dịch thư viện lõi với cờ \texttt{--release} nếu chưa có rồi mở giao diện ứng dụng.
 
 \phantomsection
 \addcontentsline{toc}{subsection}{B.2. Chạy trên Windows 10 và Windows 11}
@@ -55,7 +55,7 @@ pacman -S --needed mingw-w64-ucrt-x86_64-gtk4 \
 \phantomsection
 \addcontentsline{toc}{subsection}{B.3. Chạy lại bộ kiểm chứng và thực nghiệm}
 \subsection*{B.3. Chạy lại bộ kiểm chứng và thực nghiệm}
-Để tái lập toàn bộ số liệu thực nghiệm trong Chương 5 trên cả Linux và Windows:
+Để chạy lại bộ kiểm thử và lấy lại các bảng số liệu trong Chương 5 trên Linux hoặc Windows:
 \begin{verbatim}
 cargo test --workspace --release --manifest-path rust/Cargo.toml
 cargo run --release --bin telecom_bench --manifest-path rust/Cargo.toml

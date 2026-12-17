@@ -1,21 +1,21 @@
 \section{Cơ sở lý thuyết}\label{sec:ch2}
 
 \subsection{Khái niệm về đồ thị}
-Một đồ thị có hướng có trọng số được định nghĩa bởi bộ ba $G = (V, E, w)$, trong đó $V$ là tập gồm $|V| = n$ đỉnh, $E \subseteq V \times V$ là tập gồm $|E| = m$ cung có hướng, và $w: E \to \mathbb{R}$ là hàm gán trọng số biểu diễn độ trễ, khoảng cách hoặc suy hao. Với đồ thị vô hướng, mỗi cạnh được biểu diễn tương đương bằng hai cung ngược chiều cùng trọng số. Đối với mạng lưu lượng, mỗi cung $(u, v) \in E$ mang thêm dung lượng không âm $c(u, v) \ge 0$, tạo thành mạng $G = (V, E, c)$ với đỉnh nguồn $s \in V$ và đỉnh đích $t \in V$, $s \neq t$.
+Một đồ thị có hướng có trọng số được viết dưới dạng $G = (V, E, w)$, trong đó $V$ là tập gồm $|V| = n$ đỉnh, $E \subseteq V \times V$ là tập gồm $|E| = m$ cung có hướng, còn $w: E \to \mathbb{R}$ là hàm gán trọng số cho mỗi cung như độ trễ, chiều dài hoặc suy hao. Nếu đồ thị là vô hướng thì mỗi cạnh được tách thành hai cung ngược chiều nhau có cùng trọng số. Với bài toán luồng, mỗi cung $(u, v) \in E$ mang thêm giá trị dung lượng không âm $c(u, v) \ge 0$, tạo thành mạng $G = (V, E, c)$ có đỉnh nguồn $s \in V$ và đỉnh đích $t \in V$, $s \neq t$.
 
-Bảng~\ref{tab:graph-repr} tóm tắt ba cách biểu diễn đồ thị phổ biến trong bộ nhớ: ma trận kề dùng $O(V^2)$ phù hợp đồ thị dày kích thước nhỏ; danh sách kề dùng $O(V + E)$ thuận tiện cho cập nhật động và mạng thặng dư; và cấu trúc hàng nén thưa CSR gom toàn bộ cạnh ra liên tiếp vào hai mảng phẳng để tối ưu truy cập tuần tự trên đồ thị tĩnh quy mô lớn.
+Bảng~\ref{tab:graph-repr} tóm tắt ba cách lưu đồ thị thường dùng trong bộ nhớ. Ma trận kề tốn $O(V^2)$ bộ nhớ nên chỉ hợp với đồ thị nhỏ và nhiều cạnh; danh sách kề dùng $O(V + E)$ và dễ thêm bớt cạnh khi dựng đồ thị hoặc cập nhật mạng thặng dư; còn cấu trúc hàng nén thưa CSR gom toàn bộ các cạnh ra của mọi đỉnh vào hai mảng nằm liền nhau trong bộ nhớ, đọc rất nhanh khi chạy trên đồ thị bản đồ cố định có nhiều đỉnh.
 
 \begin{table}[htbp]
 \centering\small
-\caption{So sánh ba cấu trúc biểu diễn đồ thị trong bộ nhớ.}
+\caption{So sánh ba cấu trúc lưu đồ thị trong bộ nhớ.}
 \label{tab:graph-repr}
 \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{3.2cm} >{\centering\arraybackslash}p{2.3cm} >{\centering\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}X}
 \toprule
 \textbf{Cấu trúc} & \textbf{Bộ nhớ} & \textbf{Duyệt kề nút $u$} & \textbf{Đặc điểm sử dụng} \\
 \midrule
-Ma trận kề & $O(V^2)$ & $O(V)$ & Phù hợp đồ thị dày, $|V|$ nhỏ. \\
+Ma trận kề & $O(V^2)$ & $O(V)$ & Hợp đồ thị dày và số đỉnh $|V|$ nhỏ. \\
 Danh sách kề & $O(V + E)$ & $O(\deg^+(u))$ & Dễ thêm bớt cạnh; phù hợp đồ thị tùy chỉnh và mạng thặng dư. \\
-Hàng nén thưa CSR & $O(V + E)$ phẳng & $O(\deg^+(u))$ liên tiếp & Truy cập tuần tự nhanh; phù hợp đồ thị bản đồ tĩnh quy mô lớn. \\
+Hàng nén thưa CSR & $O(V + E)$ phẳng & $O(\deg^+(u))$ liên tiếp & Đọc tuần tự nhanh; phù hợp đồ thị bản đồ cố định cỡ lớn. \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -28,29 +28,29 @@ Cho đồ thị $G = (V, E, w)$ và cặp đỉnh nguồn -- đích $(s, t) \in 
 w(P) = \sum_{i=1}^{k} w(v_{i-1}, v_i).
 \label{eq:sp-cost}
 \end{equation}
-Bài toán tìm đường đi ngắn nhất yêu cầu xác định đường đi $P^*$ từ $s$ đến $t$ sao cho chi phí $d(s, t) = \min_{P: s \leadsto t} w(P)$ là nhỏ nhất, hoặc kết luận $t$ không liên thông từ $s$. Mọi đường đi ngắn nhất đều thỏa mãn bất đẳng thức tam giác, tức điều kiện tối ưu Bellman: với mọi cung $(u, v) \in E$,
+Bài toán tìm đường đi ngắn nhất yêu cầu xác định đường đi $P^*$ từ $s$ đến $t$ sao cho chi phí $d(s, t) = \min_{P: s \leadsto t} w(P)$ đạt giá trị nhỏ nhất, hoặc kết luận không đi được từ $s$ đến $t$. Khi nghiệm tồn tại, khoảng cách ngắn nhất từ $s$ luôn thỏa mãn điều kiện tối ưu Bellman trên mọi cung $(u, v) \in E$:
 \begin{equation}
 d(s, v) \le d(s, u) + w(u, v).
 \label{eq:bellman-opt}
 \end{equation}
 
 \subsubsection{Bài toán luồng cực đại và Định lý Max-Flow Min-Cut}
-Cho mạng có hướng $G = (V, E, c)$ với dung lượng $c(u, v) \ge 0$, nguồn phát $s$ và đích thu $t$, $s \neq t$. Một hàm luồng $f: V \times V \to \mathbb{R}$ là hợp lệ nếu thỏa mãn đồng thời ba tiên đề \cite{clrs, ahuja1993}:
+Cho mạng có hướng $G = (V, E, c)$ với dung lượng $c(u, v) \ge 0$, nguồn phát $s$ và đích thu $t$, $s \neq t$. Một hàm luồng $f: V \times V \to \mathbb{R}$ là hợp lệ nếu thỏa mãn ba điều kiện cơ bản \cite{clrs, ahuja1993}:
 \begin{enumerate}
-    \item Ràng buộc dung lượng: $0 \le f(u, v) \le c(u, v)$ với mọi $(u, v) \in E$.
-    \item Bảo toàn luồng tại mọi nút trung gian $u \in V \setminus \{s, t\}$, tổng luồng đi vào bằng tổng luồng đi ra:
+    \item Giới hạn dung lượng: $0 \le f(u, v) \le c(u, v)$ với mọi $(u, v) \in E$.
+    \item Bảo toàn luồng tại mọi đỉnh trung gian $u \in V \setminus \{s, t\}$, tổng luồng đi vào đỉnh bằng tổng luồng đi ra khỏi đỉnh:
     \begin{equation}
     \sum_{v \in V} f(v, u) - \sum_{v \in V} f(u, v) = 0.
     \label{eq:flow-conservation}
     \end{equation}
-    \item Giá trị luồng tổng $|f|$ bằng tổng luồng ròng rời khỏi nguồn $s$:
+    \item Tổng giá trị luồng $|f|$ bằng lượng luồng ròng đi ra khỏi nguồn $s$:
     \begin{equation}
     |f| = \sum_{v \in V} f(s, v) - \sum_{v \in V} f(v, s).
     \label{eq:flow-value}
     \end{equation}
 \end{enumerate}
 
-Để tăng giá trị luồng từ một luồng $f$ hiện có, ta xây dựng mạng thặng dư $G_f = (V, E_f)$ với dung lượng thặng dư $c_f(u, v)$ định nghĩa cho cả chiều xuôi và chiều ngược nhằm cho phép điều chỉnh hoàn tác các phần luồng đã đẩy trước đó:
+Để tăng thêm luồng từ một trạng thái $f$ hiện có, ta lập mạng thặng dư $G_f = (V, E_f)$ với dung lượng còn dư $c_f(u, v)$ xét trên cả chiều thuận và chiều ngược. Cung ngược giúp rút bớt phần luồng đã đẩy ở bước trước để chuyển sang nhánh khác nếu cần:
 \begin{equation}
 c_f(u, v) = \begin{cases}
 c(u, v) - f(u, v), & \text{nếu } (u, v) \in E, \\
@@ -59,68 +59,68 @@ f(v, u), & \text{nếu } (v, u) \in E, \\
 \end{cases}
 \label{eq:residual-cap}
 \end{equation}
-Một đường đi đơn $p$ từ $s$ đến $t$ trên $G_f$ sao cho mọi cạnh trên $p$ đều có $c_f > 0$ gọi là đường tăng luồng với nút thắt cổ chai $c_f(p) = \min_{(u,v)\in p} c_f(u,v) > 0$.
+Một đường đi đơn $p$ từ $s$ đến $t$ trên $G_f$ có $c_f > 0$ tại mọi cung được gọi là đường tăng luồng với nút thắt cổ chai $c_f(p) = \min_{(u,v)\in p} c_f(u,v) > 0$.
 
-Một lát cắt $s$--$t$ là phân hoạch $(S, T)$ của tập đỉnh $V$ với $s \in S$ và $t \in T = V \setminus S$. Dung lượng lát cắt là $c(S, T) = \sum_{u \in S, v \in T} c(u, v)$. Theo Định lý Max-Flow Min-Cut của Ford và Fulkerson \cite{ford1956}, ba mệnh đề sau tương đương nhau:
+Một lát cắt $s$--$t$ là cách chia tập đỉnh $V$ thành hai tập $(S, T)$ sao cho $s \in S$ và $t \in T = V \setminus S$. Dung lượng lát cắt là $c(S, T) = \sum_{u \in S, v \in T} c(u, v)$. Theo Định lý Max-Flow Min-Cut của Ford và Fulkerson \cite{ford1956}, ba phát biểu sau tương đương với nhau:
 \begin{enumerate}
     \item $f$ là luồng cực đại trong mạng $G$;
-    \item Mạng thặng dư $G_f$ không còn bất kỳ đường tăng luồng nào từ $s$ đến $t$;
+    \item Mạng thặng dư $G_f$ không còn đường tăng luồng nào từ $s$ đến $t$;
     \item Giá trị luồng cực đại bằng đúng dung lượng của lát cắt cực tiểu: $\max |f| = \min_{(S,T)} c(S, T)$.
 \end{enumerate}
-Trong kỹ thuật mạng, lát cắt cực tiểu $(S^*, T^*)$ chỉ ra chính xác tập các liên kết bão hòa đang giới hạn thông lượng toàn hệ thống.
+Trên mạng truyền tải, các cạnh đi từ tập $S^*$ sang tập $T^*$ chính là những đường truyền đã chạy hết dung lượng và đang giới hạn tổng thông lượng giữa hai đầu nguồn -- đích.
 
 \subsection{Ứng dụng thực tế trong Kỹ thuật và Điện tử -- Viễn thông}
-Hai bài toán tối ưu trên đồ thị xuất hiện trực tiếp trong nhiều lớp hạ tầng của ngành Điện tử -- Viễn thông và kiến trúc mạng truyền tải hiện đại \cite{medhi2017}:
+Hai bài toán tìm đường đi ngắn nhất và luồng cực đại gặp khá nhiều trong kỹ thuật mạng truyền thông và hệ thống dẫn đường \cite{medhi2017}:
 \begin{itemize}
-    \item \emph{Định tuyến mạng IP / OSPF và IS-IS \cite{rfc2328}:} Mỗi bộ định tuyến duy trì cơ sở dữ liệu trạng thái liên kết dưới dạng đồ thị có trọng số tỷ lệ với độ trễ hoặc nghịch đảo băng thông. Giao thức OSPF chạy thuật toán Dijkstra để tính bảng định tuyến hội tụ nhanh và không vòng lặp; ngược lại, giao thức chỉ đếm bước nhảy như RIP dễ chọn nhầm tuyến băng thông thấp hoặc trễ cao.
-    \item \emph{Kỹ thuật lưu lượng MPLS-TE và mạng quang WDM \cite{rfc3209}:} Kỹ sư mạng mô hình hóa đường trục thành mạng dung lượng $c(u, v)$ theo $\text{Gbps}$ hoặc bước sóng. Bài toán Luồng cực đại xác định thông lượng đỉnh truyền được giữa hai nút lõi, còn Lát cắt cực tiểu định vị các tuyến nghẽn cổ chai khi đánh giá sự cố đứt tuyến $N-1$.
-    \item \emph{Mạng cảm biến không dây WSN và 5G Backhaul:} Các trạm có tọa độ địa lý trên mặt phẳng với suy hao truyền sóng tỷ lệ theo khoảng cách, là môi trường đối chứng rõ nét giữa tìm kiếm đẳng hướng của Dijkstra và tìm kiếm dẫn hướng tọa độ của $A^*$.
-    \item \emph{Truyền dẫn quang có khuếch đại và phát hiện vòng lặp định tuyến:} Tuyến quang gắn bộ khuếch đại EDFA tạo độ lợi âm theo $\text{dB}$ hoặc cấu hình sai tạo vòng lặp định tuyến sinh ra cạnh âm và chu trình âm, vượt ngoài điều kiện áp dụng $w \ge 0$ của Dijkstra.
-    \item \emph{Định tuyến giao thông đô thị thực địa:} Trên đồ thị đường phố hàng chục nghìn nút giao thông thực, hệ thống cần bảo đảm độ chính xác tuyệt đối về khoảng cách hoặc thời gian di chuyển.
+    \item Trong định tuyến mạng IP theo trạng thái liên kết như OSPF \cite{rfc2328} hoặc IS-IS, mỗi router lưu đồ thị liên kết của mạng với trọng số tính theo độ trễ hay nghịch đảo băng thông rồi chạy Dijkstra để lập bảng chuyển tiếp, tránh nhược điểm chỉ đếm số chặng mà bỏ qua băng thông của giao thức RIP.
+    \item Trong điều phối lưu lượng mạng trục MPLS-TE \cite{rfc3209} hoặc mạng quang ghép bước sóng WDM, mỗi tuyến cáp có giới hạn dung lượng theo $\text{Gbps}$. Bài toán luồng cực đại tính ra mức thông lượng lớn nhất truyền được giữa hai trạm lõi, còn lát cắt cực tiểu chỉ rõ nhóm tuyến cáp đang đầy tải dễ làm sụt mạng khi đứt cáp $N-1$.
+    \item Với mạng cảm biến không dây WSN hoặc mạng truyền dẫn trạm gốc 5G trên mặt phẳng 2D, các trạm đều có tọa độ vị trí và suy hao tỷ lệ theo khoảng cách. Đây là bài toán phù hợp để so sánh cách mở rộng đỉnh của Dijkstra với thuật toán có dẫn hướng tọa độ như $A^*$.
+    \item Trên tuyến truyền dẫn quang có lắp bộ khuếch đại EDFA, khi tính ngân sách công suất theo đơn vị $\text{dB}$, suy hao sợi quang mang dấu dương còn độ lợi khuếch đại mang dấu âm. Ngoài ra việc cấu hình nhầm bảng định tuyến có thể tạo thành vòng lặp với tổng trọng số âm, vượt ngoài điều kiện trọng số không âm của Dijkstra.
+    \item Mạng đường phố ngoài thực tế với hàng chục nghìn ngã rẽ cũng là dạng đồ thị thưa có trọng số dương tương tự mạng viễn thông, phù hợp để thử sức chịu tải và thời gian chạy khi tăng mạnh số đỉnh.
 \end{itemize}
 
 \subsection{Thuật toán Dijkstra, Ford--Fulkerson và các biến thể đối chứng}
 
 \subsubsection{Thuật toán Dijkstra}
-Được Edsger W. Dijkstra công bố năm 1959 \cite{dijkstra1959}, thuật toán giải quyết bài toán đường đi ngắn nhất đơn nguồn trên đồ thị có trọng số không âm $w(u, v) \ge 0$ theo chiến lược tham lam:
+Do Edsger W. Dijkstra đề xuất năm 1959 \cite{dijkstra1959}, thuật toán tìm đường đi ngắn nhất từ một đỉnh nguồn trên đồ thị có trọng số không âm $w(u, v) \ge 0$ theo các bước sau:
 \begin{enumerate}
-    \item Khởi tạo $d[s] = 0$, $d[v] = +\infty$ với mọi $v \neq s$, tập đỉnh đã chốt $S = \emptyset$ và đưa $(0, s)$ vào hàng đợi ưu tiên min-heap $Q$.
-    \item Lặp khi $Q$ chưa rỗng: rút đỉnh $u$ có khóa $d[u]$ nhỏ nhất; nếu $u$ đã thuộc $S$ thì bỏ qua, ngược lại đánh dấu $u \in S$. Nếu $u = t$, dừng sớm với nghiệm tối ưu $d[t]$.
-    \item Với mỗi cạnh kề $(u, v)$ chưa chốt, thực hiện phép giãn cạnh: nếu $d[u] + w(u, v) < d[v]$ thì cập nhật $d[v] = d[u] + w(u, v)$, ghi $\text{parent}[v] = u$ và đẩy $(d[v], v)$ vào $Q$.
+    \item Gán $d[s] = 0$, $d[v] = +\infty$ cho mọi $v \neq s$, tập đỉnh đã chốt $S = \emptyset$ và đưa cặp $(0, s)$ vào hàng đợi ưu tiên min-heap $Q$.
+    \item Khi $Q$ chưa rỗng, lấy ra đỉnh $u$ có khóa $d[u]$ nhỏ nhất. Nếu $u$ đã nằm trong $S$ thì bỏ qua; ngược lại thêm $u$ vào $S$, và nếu $u = t$ thì dừng lại ngay vì đã có khoảng cách nhỏ nhất $d[t]$.
+    \item Với từng cạnh kề $(u, v)$ mà $v$ chưa chốt, kiểm tra nếu $d[u] + w(u, v) < d[v]$ thì cập nhật $d[v] = d[u] + w(u, v)$, ghi lại $\text{parent}[v] = u$ và đẩy cặp $(d[v], v)$ vào $Q$.
 \end{enumerate}
-Khi cài đặt cùng hàng đợi ưu tiên 4 nhánh, thao tác cập nhật cần $O(\log_4 V)$ phép so sánh và đạt độ phức tạp tổng thể $O((V + E)\log V)$. Điều kiện bắt buộc của Dijkstra là mọi cạnh phải có $w \ge 0$ để bảo toàn tính đơn điệu của thứ tự rút đỉnh.
+Khi dùng hàng đợi ưu tiên 4 nhánh, thao tác đẩy và rút phần tử tốn $O(\log_4 V)$ phép so sánh, đưa độ phức tạp chung về $O((V + E)\log V)$. Thuật toán bắt buộc mọi cạnh phải thỏa $w \ge 0$: nếu tồn tại cạnh âm, một đỉnh đã đánh dấu chốt về sau vẫn có thể được giảm khoảng cách qua đường đi có cạnh âm đó, làm kết quả bị sai.
 
 \subsubsection{Thuật toán Ford--Fulkerson}
-Phương pháp Ford--Fulkerson công bố năm 1956 \cite{ford1956} khởi tạo luồng $f(u, v) = 0$ trên mọi cạnh và lặp lại quá trình tìm đường tăng luồng trên mạng thặng dư $G_f$:
+Phương pháp Ford--Fulkerson được công bố năm 1956 \cite{ford1956} bắt đầu với luồng $f(u, v) = 0$ trên toàn bộ cạnh rồi lặp lại việc tìm đường tăng luồng trên mạng thặng dư $G_f$:
 \begin{enumerate}
-    \item Khởi tạo mạng thặng dư ban đầu $c_f(u, v) = c(u, v)$ cho cung xuôi và $c_f(v, u) = 0$ cho cung ngược, hoặc cùng bằng $c(u, v)$ nếu liên kết vô hướng hai chiều.
-    \item Dùng tìm kiếm theo chiều sâu DFS từ nguồn $s$ trên các cung có $c_f > 0$ để tìm một đường tăng luồng $p$ tới đích $t$; dừng lại nếu không còn đường đi nào.
-    \item Xác định nút thắt $b = \min_{(u,v)\in p} c_f(u,v) > 0$, cộng $|f| \leftarrow |f| + b$, đồng thời trừ $c_f(u, v)$ đi $b$ và cộng $c_f(v, u)$ thêm $b$ dọc theo $p$.
-    \item Sau khi kết thúc, duyệt BFS trên $G_f$ từ $s$ qua các cung $c_f > 0$ để thu tập đỉnh $S^*$ và trích xuất lát cắt cực tiểu thỏa mãn $|f| = c(S^*, T^*)$.
+    \item Tạo mạng thặng dư ban đầu với $c_f(u, v) = c(u, v)$ cho cung thuận và $c_f(v, u) = 0$ cho cung ngược, hoặc gán cả hai chiều bằng $c(u, v)$ nếu cạnh ban đầu là vô hướng.
+    \item Chạy tìm kiếm theo chiều sâu DFS từ nguồn $s$ qua các cung có $c_f > 0$ để tìm một đường tăng luồng $p$ tới đích $t$; dừng vòng lặp nếu không tìm thấy đường nào nữa.
+    \item Lấy giá trị nút thắt $b = \min_{(u,v)\in p} c_f(u,v) > 0$, cộng tổng luồng $|f| \leftarrow |f| + b$, đồng thời dọc theo đường $p$ trừ $c_f(u, v)$ đi $b$ và cộng $c_f(v, u)$ thêm $b$.
+    \item Sau khi dừng, duyệt BFS trên mạng thặng dư $G_f$ từ $s$ qua các cung có $c_f > 0$ để gom tập đỉnh $S^*$ và suy ra các cạnh thuộc lát cắt cực tiểu thỏa mãn $|f| = c(S^*, T^*)$.
 \end{enumerate}
-Với dung lượng nguyên, mỗi lượt tăng ít nhất $1$ đơn vị nên độ phức tạp xấu nhất là $O(E \cdot |f^*|)$. Ưu điểm của Ford--Fulkerson là cấu trúc đơn giản, dễ cài đặt, nhưng tốc độ có thể chậm đi nếu $|f^*|$ lớn và DFS chọn các đường tăng luồng dài qua nhiều cạnh dung lượng nhỏ.
+Với dung lượng nguyên, mỗi lần tăng thêm ít nhất $1$ đơn vị nên số phép lặp không quá $|f^*|$, cho độ phức tạp xấu nhất là $O(E \cdot |f^*|)$. Thuật toán có cách cài đặt khá gọn và chạy nhanh trên mạng nhỏ, nhưng sẽ chậm dần nếu $|f^*|$ lớn và DFS đi vào nhiều đường vòng có dung lượng hẹp.
 
 \subsubsection{Các thuật toán đối chứng}
-Bảng~\ref{tab:algo-comparison} đối chiếu hai giải thuật trọng tâm với sáu biến thể phổ biến dùng làm mốc so sánh ở Chương~5: $A^*$ \cite{hart1968} và $A^*$ hai chiều \cite{goldberg2005} dẫn hướng bằng hàm ước lượng khoảng cách nhất quán; Bellman--Ford \cite{bellman1958} xử lý cạnh âm và phát hiện chu trình âm; BFS \cite{clrs} tìm đường ít bước nhảy; Edmonds--Karp \cite{edmonds1972} dùng BFS chọn đường tăng luồng ít cạnh nhất; và Dinic \cite{dinic1970} dùng đồ thị tầng kết hợp tối ưu con trỏ duyệt hiện hành.
+Bảng~\ref{tab:algo-comparison} tóm tắt hai thuật toán chính cùng sáu biến thể quen thuộc dùng làm mốc so sánh ở Chương~5: $A^*$ \cite{hart1968} và $A^*$ hai chiều \cite{goldberg2005} dùng thêm hàm ước lượng không vượt quá khoảng cách thực để hướng tìm kiếm về phía đích; Bellman--Ford \cite{bellman1958} giải được cạnh âm và phát hiện chu trình âm; BFS \cite{clrs} tìm đường ít bước nhảy nhất; Edmonds--Karp \cite{edmonds1972} dùng BFS thay DFS để luôn chọn đường tăng ít cạnh nhất; còn Dinic \cite{dinic1970} chia tầng mạng thặng dư kết hợp lưu chỉ số cạnh đang xét.
 
 \begin{table}[htbp]
 \centering\footnotesize
 \setlength{\tabcolsep}{4pt}
-\caption{Tổng hợp độ phức tạp và điều kiện áp dụng của nhóm thuật toán nghiên cứu và đối chứng.}
+\caption{Tóm tắt độ phức tạp và điều kiện dùng của nhóm thuật toán chính và đối chứng.}
 \label{tab:algo-comparison}
 \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{3.0cm} >{\centering\arraybackslash}p{2.3cm} >{\centering\arraybackslash}p{2.8cm} >{\raggedright\arraybackslash}X}
 \toprule
 \textbf{Thuật toán} & \textbf{Nhóm bài toán} & \textbf{Độ phức tạp} & \textbf{Điều kiện \& Đặc điểm chính} \\
 \midrule
-Dijkstra & Đường đi ngắn nhất & $O((V + E)\log V)$ & Yêu cầu $w \ge 0$; tối ưu tuyệt đối; rất nhanh trên đồ thị thưa quy mô vừa. \\
-$A^*$ & Đường đi ngắn nhất & $O((V + E)\log V)$ & Cần tọa độ đỉnh và hàm $h$ nhất quán; thu hẹp mạnh không gian tìm kiếm. \\
-$A^*$ hai chiều & Đường đi ngắn nhất & Giảm nửa bán kính & Tìm song song từ $s$ và $t$; hiệu quả cao trên bản đồ đường phố lớn. \\
-Bellman--Ford & Đường đi ngắn nhất & $O(V \cdot E)$ & Hỗ trợ cạnh âm $w < 0$ và phát hiện chu trình âm; chậm khi $|V|$ lớn. \\
-BFS ít hop & Ít cạnh nhất & $O(V + E)$ & Không xét trọng số cạnh; có thể chọn đường trễ cao nếu trọng số lệch. \\
+Dijkstra & Đường đi ngắn nhất & $O((V + E)\log V)$ & Cần $w \ge 0$; luôn ra đường ngắn nhất; nhanh trên đồ thị nhỏ và vừa. \\
+$A^*$ & Đường đi ngắn nhất & $O((V + E)\log V)$ & Cần tọa độ đỉnh và hàm ước lượng hợp lệ; giảm mạnh số đỉnh phải mở. \\
+$A^*$ hai chiều & Đường đi ngắn nhất & Giảm nửa bán kính & Tìm song song từ $s$ và $t$; chạy nhanh trên bản đồ đường phố lớn. \\
+Bellman--Ford & Đường đi ngắn nhất & $O(V \cdot E)$ & Xử lý được cạnh âm $w < 0$ và báo chu trình âm; chậm khi $|V|$ lớn. \\
+BFS ít hop & Ít cạnh nhất & $O(V + E)$ & Không tính trọng số cạnh; dễ chọn đường trễ cao nếu trọng số chênh lệch. \\
 \midrule
-Ford--Fulkerson & Luồng cực đại & $O(E \cdot |f^*|)$ & Dùng DFS trên $G_f$; đơn giản, nhanh trên mạng nhỏ; phụ thuộc $|f^*|$. \\
-Edmonds--Karp & Luồng cực đại & $O(V \cdot E^2)$ & Thay DFS bằng BFS chọn đường tăng ít cạnh; độc lập giá trị dung lượng. \\
-Dinic & Luồng cực đại & $O(V^2 \cdot E)$ & Dùng đồ thị tầng và con trỏ duyệt hiện hành; vượt trội trên mạng lớn. \\
+Ford--Fulkerson & Luồng cực đại & $O(E \cdot |f^*|)$ & Dùng DFS trên $G_f$; dễ cài, nhanh trên mạng nhỏ; phụ thuộc $|f^*|$. \\
+Edmonds--Karp & Luồng cực đại & $O(V \cdot E^2)$ & Thay DFS bằng BFS chọn đường tăng ngắn nhất; không phụ thuộc $|f^*|$. \\
+Dinic & Luồng cực đại & $O(V^2 \cdot E)$ & Chia tầng bằng BFS kết hợp lưu vị trí cạnh đang xét; chạy nhanh trên mạng lớn. \\
 \bottomrule
 \end{tabularx}
 \end{table}

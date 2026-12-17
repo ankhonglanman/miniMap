@@ -1,15 +1,15 @@
 \section{Phân tích và Thiết kế Hệ thống}\label{sec:ch3}
 
 \subsection{Mô hình dữ liệu}
-Để phục vụ đồng thời các bài toán mạng viễn thông tổng quát và mạng bản đồ đường phố kích thước lớn, phần lõi giải thuật được tổ chức trên ba mô hình dữ liệu chính:
+Để chạy chung được cho cả các bài toán mạng viễn thông tự dựng lẫn dữ liệu bản đồ đường phố cỡ lớn, chương trình sử dụng ba cấu trúc dữ liệu chính:
 \begin{enumerate}
-    \item \emph{Hàng đợi ưu tiên 4 nhánh \texttt{QuaternaryMinHeap}:} Lưu các cặp khóa và chỉ mục đỉnh trong một vector phẳng thay cho heap nhị phân. Hệ số phân nhánh bằng $4$ giúp giảm chiều cao cây tìm kiếm còn $\log_4 V$, giảm số lần hoán đổi vị trí khi đẩy và rút phần tử nhỏ nhất trong vòng lặp Dijkstra.
-    \item \emph{Đồ thị mạng \texttt{NetworkGraph} và biểu diễn hàng nén CSR:} \texttt{NetworkGraph} quản lý danh sách đỉnh, tọa độ hình học cùng danh sách liên kết mang cả trọng số $w$ lẫn dung lượng $c$. Đối với đồ thị đường phố tĩnh quy mô trên $13.000$ đỉnh, dữ liệu được lưu ở cấu trúc CSR phẳng để duyệt láng giềng liên tiếp nhanh hơn.
-    \item \emph{Mạng thặng dư \texttt{ResidualNetwork}:} Với mỗi cung $(u, v)$ có dung lượng $c \ge 0$, mạng thặng dư tạo ra một cặp cung đối ngẫu liên kết chéo thông qua chỉ mục \texttt{rev}. Cung xuôi tại \texttt{adj[u]} mang dung lượng ban đầu $c$, còn cung ngược tại \texttt{adj[v]} mang dung lượng $0$ cho cạnh có hướng hoặc $c$ cho cạnh vô hướng, giúp cập nhật luồng đảo chiều trong thời gian $O(1)$.
+    \item \emph{Hàng đợi ưu tiên 4 nhánh \texttt{QuaternaryMinHeap}:} Lưu cặp khóa khoảng cách và chỉ số đỉnh trên một mảng phẳng \texttt{Vec<(i64, u32)>}. So với heap nhị phân, cây 4 nhánh có chiều cao nhỏ hơn bằng $\log_4 V$ và xếp 4 nút con nằm kề nhau trong bộ nhớ, nhờ đó giảm số lần đổi chỗ khi rút đỉnh nhỏ nhất trong vòng lặp Dijkstra.
+    \item \emph{Đồ thị mạng \texttt{NetworkGraph} và biểu diễn hàng nén CSR:} \texttt{NetworkGraph} dùng danh sách kề để lưu tọa độ đỉnh, trọng số $w$ và dung lượng $c$, tiện cho việc thêm sửa đỉnh cạnh khi dựng đồ thị mẫu. Riêng dữ liệu đường phố Làng Đại học hơn $13.000$ đỉnh là đồ thị cố định nên được xếp lại vào hai mảng phẳng theo chuẩn CSR để đọc nhanh hơn khi duyệt cạnh kề.
+    \item \emph{Mạng thặng dư \texttt{ResidualNetwork}:} Mỗi cạnh $(u, v)$ có dung lượng $c \ge 0$ được tách thành một cung thuận lưu trong \texttt{adj[u]} và một cung ngược lưu trong \texttt{adj[v]}, gắn chéo với nhau qua chỉ số \texttt{rev}. Cung thuận giữ dung lượng ban đầu $c$, còn cung ngược giữ giá trị $0$ nếu cạnh có hướng hoặc $c$ nếu vô hướng. Nhờ lưu sẵn \texttt{rev}, bước cập nhật luồng trên cả hai chiều chỉ mất $O(1)$.
 \end{enumerate}
 
 \subsection{Sơ đồ khối thuật toán Dijkstra và Ford--Fulkerson}
-Hình~\ref{fig:flow-dijkstra} và Hình~\ref{fig:flow-ff} trình bày lưu đồ điều khiển chi tiết của hai giải thuật trọng tâm.
+Lưu đồ các bước xử lý của Dijkstra và Ford--Fulkerson được vẽ tại Hình~\ref{fig:flow-dijkstra} và Hình~\ref{fig:flow-ff}.
 
 \begin{figure}[htbp]
 \centering
@@ -82,4 +82,4 @@ Hình~\ref{fig:flow-dijkstra} và Hình~\ref{fig:flow-ff} trình bày lưu đồ
 \end{figure}
 
 \subsection{Thiết kế chương trình}
-Hệ thống được tách thành hai khối chính: khối lõi thuật toán viết bằng Rust độc lập hoàn toàn với giao diện người dùng, và khối thực nghiệm chạy kiểm chứng tính đúng đắn toán học cùng phép đo hiệu năng trực tiếp. Ngoài ra, một ứng dụng mô phỏng tương tác cũng được xây dựng riêng để quan sát từng bước thuật toán và thử nghiệm trên dữ liệu thực tế; phần giao diện này chỉ phục vụ kiểm thử và không trình bày mã nguồn trong báo cáo.
+Chương trình được chia làm ba phần tách rời gồm thư viện thuật toán \texttt{nav-core}, chương trình kiểm thử đo thời gian chạy \texttt{nav-bench} và phần giao diện đồ họa gọi vào thư viện lõi để xem từng bước thuật toán trên màn hình. Báo cáo chỉ trình bày mã nguồn của phần lõi giải thuật Dijkstra và Ford--Fulkerson trong \texttt{nav-core}, không đưa phần giao diện vào nội dung chính.

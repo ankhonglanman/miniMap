@@ -1,14 +1,14 @@
 \section{Chạy thử nghiệm, Demo và Đánh giá Kết quả}\label{sec:ch5}
 
 \subsection{Bộ dữ liệu kiểm thử và phương pháp thực nghiệm}
-Toàn bộ thực nghiệm được thực thi ở chế độ tối ưu phát hành trên bộ xử lý Intel Core i7-10850H tần số $2{,}70\text{ GHz}$. Trước khi ghi nhận số liệu hiệu năng, hệ thống chạy kiểm chứng chéo trên $120$ đồ thị ngẫu nhiên đa dạng gồm đồ thị có hướng, vô hướng, không liên thông, đa cạnh song song, cạnh âm hợp lệ và chu trình âm, bảo đảm toàn bộ thuật toán khớp $100\%$ chi phí tối ưu và thỏa mãn đẳng thức $\max |f| = c(S^*, T^*)$ cùng bảo toàn luồng. Mỗi điểm đo lặp nhiều lượt để lấy giá trị trung vị và phân vị thứ 95 theo đơn vị micro-giây.
+Các phép đo thời gian được chạy trên bản biên dịch \texttt{--release} dùng vi xử lý Intel Core i7-10850H xung nhịp $2{,}70\text{ GHz}$. Trước khi lấy số liệu thời gian, chương trình chạy kiểm tra chéo qua $120$ đồ thị ngẫu nhiên gồm đồ thị có hướng, vô hướng, không liên thông, có cạnh song song, cạnh âm hợp lệ và chu trình âm để chắc chắn các thuật toán cho cùng chi phí đường đi, thỏa mãn $\max |f| = c(S^*, T^*)$ và cân bằng luồng tại các đỉnh trung gian. Mỗi bài đo chạy lặp lại nhiều lượt để lấy giá trị trung vị và phân vị thứ 95 theo micro-giây.
 
-Bốn bộ dữ liệu thực nghiệm đại diện cho các bài toán kỹ thuật trọng điểm gồm:
+Bốn bộ dữ liệu dùng để chạy thử gồm:
 \begin{enumerate}
-    \item \emph{Mạng lõi IP/OSPF và kỹ thuật lưu lượng MPLS-TE:} Gồm mạng lõi 12 router phân cấp, kịch bản giả lập sự cố đứt tuyến cáp $N-1$, và chuỗi mạng lõi nhiều tầng mở rộng từ $N = 20$ đến $N = 400$ router.
-    \item \emph{Mạng cảm biến không dây WSN và 5G Backhaul 2D:} Các đồ thị hình học trên vùng $10\text{ km} \times 10\text{ km}$ với quy mô $N \in \{50, 150, 400, 1000\}$ trạm, mỗi quy mô lấy trung bình trên $20$ cặp nguồn -- đích cự ly xa.
-    \item \emph{Tuyến truyền dẫn quang có bộ khuếch đại và vòng lặp định tuyến:} Mạng $10$ nút có độ lợi âm theo $\text{dB}$ và kịch bản cấu hình sai tạo chu trình âm.
-    \item \emph{Mạng đường phố thực địa Làng Đại học ĐHQG-HCM:} Gồm mạng rút gọn $54$ địa điểm nổi bật với $378$ cạnh và mạng đường phố OpenStreetMap đầy đủ với $13.174$ nút giao thông và $26.019$ đoạn đường, kiểm chứng toàn bộ $2.862$ cặp điểm.
+    \item \emph{Mạng lõi IP/OSPF và kỹ thuật lưu lượng MPLS-TE:} Gồm mạng lõi 12 router phân cấp, kịch bản ngắt cáp $N-1$ và chuỗi mạng lõi nhiều tầng tăng dần từ $N = 20$ đến $N = 400$ router.
+    \item \emph{Mạng cảm biến không dây WSN và 5G Backhaul 2D:} Đồ thị hình học trên vùng $10\text{ km} \times 10\text{ km}$ với số lượng trạm $N \in \{50, 150, 400, 1000\}$, mỗi quy mô lấy trung bình trên $20$ cặp nguồn -- đích nằm xa nhau.
+    \item \emph{Tuyến truyền dẫn quang có bộ khuếch đại và vòng lặp định tuyến:} Mạng $10$ nút có độ lợi âm theo $\text{dB}$ và trường hợp cấu hình sai tạo ra chu trình âm.
+    \item \emph{Mạng đường phố khu vực Làng Đại học ĐHQG-HCM:} Gồm đồ thị rút gọn $54$ địa điểm nổi bật với $378$ cạnh và bản đồ đường phố OpenStreetMap đầy đủ với $13.174$ nút giao thông và $26.019$ đoạn đường, kiểm tra hết toàn bộ $2.862$ cặp điểm.
 \end{enumerate}
 
 \subsection{Kết quả chạy chương trình, Demo và So sánh hiệu năng}
@@ -79,11 +79,11 @@ Hình~\ref{fig:telecom-12router} minh họa cấu trúc mạng lõi 12 router g�
 \label{fig:telecom-12router}
 \end{figure}
 
-\begin{itemize}
-    \item \emph{Về định tuyến trễ cực tiểu:} Thuật toán Dijkstra cùng $A^*$, $A^*$ hai chiều và Bellman--Ford đều chọn chính xác tuyến \texttt{R0 -> R3 -> R10 -> R6 -> R9 -> R11} gồm $5$ bước nhảy với tổng độ trễ $26\text{ ms}$ và thời gian thực thi trung vị $0{,}32\ \mu\text{s}$. Ngược lại, chiến lược ít bước nhảy bằng BFS đi qua tuyến \texttt{R0 -> R2 -> R8 -> R11} tuy chỉ qua $3$ hop nhưng chịu độ trễ lên tới $75\text{ ms}$, cao gấp $2{,}88$ lần so với Dijkstra.
-    \item \emph{Về thông lượng cực đại và nghẽn cổ chai:} Ford--Fulkerson đạt cùng thông lượng cực đại $140\text{ Gbps}$ với Edmonds--Karp và Dinic, nhanh nhất trên quy mô nhỏ với $1{,}20\ \mu\text{s}$ sau $8$ lần tăng luồng theo thứ tự danh sách kề chuẩn; trên giao diện mô phỏng ưu tiên nhánh còn dư lớn nhất như Hình~\ref{fig:gui-telecom-maxflow}, thuật toán đạt cùng kết quả $140\text{ Gbps}$ trong $6$ bước. Lát cắt cực tiểu chỉ ra chính xác bốn liên kết bão hòa gồm \texttt{R2->R8} dung lượng $20\text{ Gbps}$, \texttt{R4->R7} dung lượng $40\text{ Gbps}$, \texttt{R5->R8} dung lượng $45\text{ Gbps}$ và \texttt{R6->R9} dung lượng $35\text{ Gbps}$.
-    \item \emph{Về sự cố đứt tuyến $N-1$:} Khi ngắt liên kết \texttt{R10 -> R6} trên đường đi ngắn nhất, Dijkstra tái định tuyến trong $0{,}33\ \mu\text{s}$ sang tuyến \texttt{R0 -> R3 -> R6 -> R9 -> R11} với độ trễ $34\text{ ms}$ và thông lượng đạt $130\text{ Gbps}$. Ngược lại, khi ngắt liên kết \texttt{R4 -> R7} thuộc lát cắt cực tiểu, độ trễ định tuyến giữ nguyên $26\text{ ms}$ nhưng thông lượng toàn mạng sụt $28{,}6\%$ xuống còn $100\text{ Gbps}$.
-\end{itemize}
+Ở bài toán tìm đường đi ngắn nhất, Dijkstra cùng $A^*$, $A^*$ hai chiều và Bellman--Ford đều trả về tuyến \texttt{R0 -> R3 -> R10 -> R6 -> R9 -> R11} gồm $5$ bước nhảy với tổng độ trễ $26\text{ ms}$. Trên đồ thị nhỏ này, Dijkstra chạy hết $0{,}32\ \mu\text{s}$, nhanh hơn nhẹ so với $A^*$ là $0{,}42\ \mu\text{s}$ và $A^*$ hai chiều là $0{,}68\ \mu\text{s}$ do không phải tính thêm hàm ước lượng tọa độ. Trong khi đó, BFS chỉ xét số bước nhảy nên đi theo đường \texttt{R0 -> R2 -> R8 -> R11} tuy qua $3$ hop nhưng độ trễ vọt lên $75\text{ ms}$, gấp $2{,}88$ lần tuyến tối ưu của Dijkstra.
+
+Với bài toán luồng cực đại, Ford--Fulkerson cho tổng thông lượng $140\text{ Gbps}$ bằng đúng kết quả của Edmonds--Karp và Dinic, đồng thời chạy gọn nhất ở mức $1{,}20\ \mu\text{s}$. Một chi tiết đáng chú ý khi đối chiếu giữa bộ đo dòng lệnh và cửa sổ mô phỏng ở Hình~\ref{fig:gui-telecom-maxflow} là bản dòng lệnh duyệt DFS theo đúng thứ tự nạp cạnh nên cần $8$ đường tăng luồng, còn bản giao diện ưu tiên đi vào nhánh còn dư lớn trước nên chỉ qua $6$ bước tăng luồng nhưng cả hai vẫn ra đúng $140\text{ Gbps}$. Phép trích xuất lát cắt cực tiểu tìm ra đúng bốn tuyến cáp bão hòa gồm \texttt{R2->R8} $20\text{ Gbps}$, \texttt{R4->R7} $40\text{ Gbps}$, \texttt{R5->R8} $45\text{ Gbps}$ và \texttt{R6->R9} $35\text{ Gbps}$.
+
+Khi thử ngắt từng tuyến cáp theo kịch bản sự cố $N-1$, nếu đứt liên kết \texttt{R10 -> R6} nằm trên đường đi ngắn nhất thì Dijkstra chuyển ngay sang tuyến dự phòng \texttt{R0 -> R3 -> R6 -> R9 -> R11} trong $0{,}33\ \mu\text{s}$, làm độ trễ tăng lên $34\text{ ms}$ và luồng cực đại giảm xuống $130\text{ Gbps}$. Ngược lại, nếu đứt liên kết \texttt{R4 -> R7} thuộc lát cắt cực tiểu thì tuyến trễ ngắn nhất vẫn giữ nguyên $26\text{ ms}$ nhưng tổng thông lượng mạng sụt mất $28{,}6\%$ xuống còn $100\text{ Gbps}$.
 
 \begin{table}[htbp]
 \centering\footnotesize
@@ -183,11 +183,11 @@ $400 / 1765$ & 1.182 Gbps & 13.111,43 & 1.104 & 2.255,75 & 202 & 344,16 & 202 \\
 \label{fig:maxflow-plot}
 \end{figure}
 
-Trên mạng nhỏ 12 nút, Ford--Fulkerson đạt thời gian nhanh nhất nhờ không tốn chi phí xây đồ thị tầng hoặc hàng đợi BFS. Tuy nhiên khi mở rộng lên $N = 400$ nút với $|f^*| = 1.182\text{ Gbps}$, số đường tăng luồng của Ford--Fulkerson tăng lên $1.104$ lượt, khiến thời gian đạt $13.111{,}43\ \mu\text{s}$. Ở cùng quy mô này, Dinic chỉ mất $344{,}16\ \mu\text{s}$ với $202$ đường tăng luồng qua $7$ pha phân tầng, nhanh hơn Ford--Fulkerson $38{,}1$ lần và nhanh hơn Edmonds--Karp $6{,}55$ lần.
+Trên mạng 12 nút ở mục trước, Ford--Fulkerson chạy nhanh nhất vì không tốn thời gian dựng đồ thị tầng hay hàng đợi BFS. Nhưng khi mở rộng lên $N = 400$ nút với luồng cực đại $|f^*| = 1.182\text{ Gbps}$, thuật toán này phải duyệt tới $1.104$ đường tăng luồng nhỏ lẻ nên mất $13.111{,}43\ \mu\text{s}$. Ở cùng bài toán đó, Dinic chỉ đi qua $202$ đường tăng luồng trong $7$ đợt chia tầng và hoàn thành sau $344{,}16\ \mu\text{s}$, nhanh hơn Ford--Fulkerson $38{,}1$ lần và nhanh hơn Edmonds--Karp $6{,}55$ lần.
 
 \FloatBarrier
 \subsubsection{So sánh Định tuyến trên Mạng cảm biến không dây WSN và 5G Backhaul}
-Bảng~\ref{tab:wsn-scale} và Hình~\ref{fig:wsn-plot} tổng hợp kết quả đo trung bình trên $20$ cặp nút cự ly xa ở mạng hình học 2D. Tất cả các thuật toán định tuyến có trọng số đều cho cùng chi phí tối ưu tuyệt đối.
+Bảng~\ref{tab:wsn-scale} và Hình~\ref{fig:wsn-plot} tổng hợp kết quả đo trung bình trên $20$ cặp nút xa nhau ở mạng hình học 2D. Các thuật toán có xét trọng số đều tìm ra đúng cùng một đường ngắn nhất.
 
 \begin{table}[htbp]
 \centering\scriptsize
@@ -234,7 +234,7 @@ $1.000 / 4.886$ & 161,74 / 997,4 & 111,50 / 386,6 & 99,52 / 281,6 & 487,30 $\mu\
 \label{fig:wsn-plot}
 \end{figure}
 
-Tại quy mô $N \le 150$, tuy Dijkstra mở rộng nhiều đỉnh hơn nhưng nhờ không tốn chi phí tính hàm ước lượng khoảng cách trên mỗi cạnh nên tốc độ vẫn nhanh hơn $A^*$. Từ $N \ge 400$ trở lên, chi phí thăm dò đẳng hướng tăng nhanh khiến Dijkstra chạm ngưỡng $997{,}4$ nút mở rộng và $161{,}74\ \mu\text{s}$ ở $N = 1.000$, trong khi $A^*$ hai chiều chỉ mở rộng $281{,}6$ nút và mất $99{,}52\ \mu\text{s}$, còn Bellman--Ford chậm hơn rõ rệt ở mức $487{,}30\ \mu\text{s}$. Hình~\ref{fig:gui-astar-dijkstra} minh họa cơ chế cắt tỉa nhánh bẫy của $A^*$ so với Dijkstra trên ứng dụng.
+Ở các mạng nhỏ có $N \le 150$ đỉnh, dù Dijkstra phải mở nhiều đỉnh hơn nhưng vẫn chạy nhanh hơn $A^*$ vì không tốn công tính khoảng cách chim bay ở từng cạnh kề. Từ ngưỡng $N \ge 400$ trở đi, việc mở rộng lan đều ra mọi hướng khiến Dijkstra mất thời gian hơn hẳn: tại $N = 1.000$ đỉnh, Dijkstra mở trung bình $997{,}4$ đỉnh và tốn $161{,}74\ \mu\text{s}$, trong khi $A^*$ hai chiều chỉ mở $281{,}6$ đỉnh trong $99{,}52\ \mu\text{s}$, còn Bellman--Ford chậm nhất ở mức $487{,}30\ \mu\text{s}$. Hình~\ref{fig:gui-astar-dijkstra} cho thấy sự khác biệt về số nút mở giữa $A^*$ và Dijkstra khi chạy trên ứng dụng minh họa.
 
 \begin{figure}[htbp]
 \centering
@@ -245,7 +245,7 @@ Tại quy mô $N \le 150$, tuy Dijkstra mở rộng nhiều đỉnh hơn nhưng 
 
 \FloatBarrier
 \subsubsection{Kiểm chứng trọng số âm và phát hiện vòng lặp định tuyến}
-Trên mạng truyền dẫn quang $10$ nút có đặt bộ khuếch đại tạo các cạnh độ lợi âm $-3\text{ dB}$, $-4\text{ dB}$ và $-2\text{ dB}$, bộ kiểm tra điều kiện đầu vào của Dijkstra chủ động từ chối cạnh âm để tránh kết quả sai, trong khi đối chứng Bellman--Ford tìm được tuyến tối ưu \texttt{0 -> 1 -> 2 -> 3 -> 4 -> 9} với suy hao ròng $14\text{ dB}$ như minh họa ở Hình~\ref{fig:gui-optical-edfa}. Khi chèn thêm liên kết cấu hình sai \texttt{4 -> 2} trọng số $-5\text{ dB}$, Bellman--Ford phát hiện chính xác chu trình âm \texttt{2 -> 3 -> 4 -> 2} tổng $-2\text{ dB}$.
+Trên mạng truyền dẫn quang $10$ nút có đặt bộ khuếch đại tạo các cạnh độ lợi âm $-3\text{ dB}$, $-4\text{ dB}$ và $-2\text{ dB}$, hàm \texttt{sp\_dijkstra} kiểm tra thấy cạnh âm nên dừng lại và báo lỗi ngay từ đầu để tránh trả về đường đi sai. Thuật toán đối chứng Bellman--Ford vẫn xử lý được bình thường và tìm ra tuyến \texttt{0 -> 1 -> 2 -> 3 -> 4 -> 9} có suy hao ròng $14\text{ dB}$ như trong Hình~\ref{fig:gui-optical-edfa}. Khi chèn thêm liên kết cấu hình sai \texttt{4 -> 2} mang trọng số $-5\text{ dB}$, Bellman--Ford phát hiện đúng chu trình âm \texttt{2 -> 3 -> 4 -> 2} có tổng $-2\text{ dB}$.
 
 \begin{figure}[!htbp]
 \centering
@@ -255,8 +255,8 @@ Trên mạng truyền dẫn quang $10$ nút có đặt bộ khuếch đại tạ
 \end{figure}
 
 \FloatBarrier
-\subsubsection{Thực nghiệm trên mạng đường phố thực Làng Đại học ĐHQG-HCM}
-Bảng~\ref{tab:osm-bench} tổng hợp kết quả chạy trên hai tập dữ liệu thực địa là mạng $54$ điểm nổi bật và mạng đường phố đầy đủ $13.174$ nút giao thông.
+\subsubsection{Thực nghiệm trên mạng đường phố khu vực Làng Đại học ĐHQG-HCM}
+Bảng~\ref{tab:osm-bench} ghi lại kết quả chạy thử trên hai bộ dữ liệu tại khu vực Làng Đại học: mạng rút gọn $54$ địa điểm gồm các trường thành viên, ký túc xá và chung cư xung quanh với $378$ cạnh, cùng bản đồ đường phố OpenStreetMap đầy đủ gồm $13.174$ nút giao thông.
 
 \begin{table}[!htbp]
 \centering\scriptsize
@@ -276,34 +276,34 @@ $13.174$V / $26.019$E & Thời gian đi & $0$ & 232,1 / 5.091,9 & 218,9 / 3.511,
 \end{tabularx}
 \end{table}
 
-Trên tuyến mẫu thực tế từ Phúc Đạt Tower đến Trường ĐH Công nghệ Thông tin, quãng đường tối ưu đo được dài $5.215{,}9\text{ m}$ tương ứng $629{,}4\text{ s}$ đi qua $169$ nút đường phố. Ở quy mô $54$ nút, Dijkstra vẫn đạt tốc độ cao nhất từ $0{,}96$ đến $1{,}46\ \mu\text{s}$; khi sang bản đồ đầy đủ $13.174$ nút, $A^*$ hai chiều giảm $67{,}1\%$ số đỉnh mở rộng và rút thời gian xuống còn $153{,}6\ \mu\text{s}$. Hình~\ref{fig:gui-osm-map} hiển thị kết quả định tuyến thực địa trực tiếp trên thẻ Bản đồ thực tế của ứng dụng.
+Khi thử tuyến đường thực tế từ Phúc Đạt Tower đến Trường ĐH Công nghệ Thông tin, quãng đường ngắn nhất đo được dài $5.215{,}9\text{ m}$ đi qua $169$ nút đường phố với thời gian di chuyển ước tính $629{,}4\text{ s}$. Ở đồ thị nhỏ $54$ nút, Dijkstra vẫn chạy nhanh nhất từ $0{,}96$ đến $1{,}46\ \mu\text{s}$; nhưng sang bản đồ đầy đủ $13.174$ nút thì $A^*$ hai chiều giảm được $67{,}1\%$ số đỉnh phải mở và rút thời gian tìm đường xuống còn $153{,}6\ \mu\text{s}$. Hình~\ref{fig:gui-osm-map} chụp lại kết quả tìm tuyến trên thẻ Bản đồ thực tế của ứng dụng.
 
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.95\linewidth]{Images/gui_05_osm_real_map.png}
-\caption{Giao diện định tuyến thực tế trên mạng đường phố Làng Đại học ĐHQG-HCM.}
+\caption{Giao diện tìm đường trên bản đồ khu vực Làng Đại học ĐHQG-HCM.}
 \label{fig:gui-osm-map}
 \end{figure}
 
 \FloatBarrier
-\subsubsection{Bảng khuyến nghị lựa chọn thuật toán}
-Từ toàn bộ kết quả thực nghiệm trên, Bảng~\ref{tab:decision-matrix} đúc kết hướng dẫn lựa chọn thuật toán phù hợp theo từng bài toán kỹ thuật.
+\subsubsection{Bảng tổng hợp phạm vi áp dụng các thuật toán}
+Từ số liệu đo được qua các bài thử trên, Bảng~\ref{tab:decision-matrix} tóm tắt trường hợp sử dụng hợp lý cho từng thuật toán theo quy mô và tính chất dữ liệu.
 
 \begin{table}[!htbp]
 \centering\footnotesize
 \setlength{\tabcolsep}{4pt}
-\caption{Khuyến nghị lựa chọn thuật toán trong kỹ thuật Điện tử -- Viễn thông và định tuyến.}
+\caption{Phạm vi sử dụng phù hợp của từng thuật toán theo kết quả thực nghiệm.}
 \label{tab:decision-matrix}
 \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{4.3cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}X}
 \toprule
-\textbf{Đặc trưng bài toán kỹ thuật} & \textbf{Thuật toán khuyến nghị} & \textbf{Căn cứ từ thực nghiệm} \\
+\textbf{Đặc điểm bài toán} & \textbf{Thuật toán phù hợp} & \textbf{Lý do từ số liệu đo} \\
 \midrule
-Mạng IP/OSPF lõi quy mô vừa $N \le 150$, không tọa độ địa lý, trọng số $w \ge 0$ & Dijkstra & Nhanh nhất trong nhóm từ $0{,}32$ đến $1{,}74\ \mu\text{s}$, không tốn chi phí tính hàm heuristic. \\
-Mạng WSN, 5G Backhaul hoặc bản đồ lớn $N \ge 400$ có tọa độ địa lý & $A^*$ hoặc $A^*$ hai chiều & Giảm $59\%$--$67\%$ số đỉnh mở rộng, giữ tốc độ $153{,}6\ \mu\text{s}$ trên $13.174$ nút. \\
-Tuyến quang có độ lợi âm hoặc cần phát hiện vòng lặp định tuyến & Bellman--Ford & Xử lý an toàn cạnh âm và phát hiện chu trình âm mà Dijkstra phải từ chối. \\
-Đếm chặng tối giản không phân biệt băng thông hay độ trễ & BFS & Chi phí $O(V+E)$ thấp, nhưng độ trễ tuyến có thể cao hơn Dijkstra tới $2{,}88$ lần. \\
-Mạng dung lượng nhỏ cần mô phỏng luồng và lát cắt nghẽn cổ chai & Ford--Fulkerson & Cấu trúc đơn giản, nhanh nhất trên mạng nhỏ $1{,}20\ \mu\text{s}$ ở $12$ router. \\
-Quy hoạch mạng lõi MPLS-TE/WDM lớn $N \ge 60$ hoặc băng thông rộng & Dinic hoặc Edmonds--Karp & Nhanh hơn Ford--Fulkerson tới $38{,}1$ lần ở $N = 400$, tránh phụ thuộc $|f^*|$. \\
+Mạng IP/OSPF cỡ vừa $N \le 150$, không có tọa độ, $w \ge 0$ & Dijkstra & Nhanh nhất ở nhóm nhỏ từ $0{,}32$ đến $1{,}74\ \mu\text{s}$, không tốn chi phí tính ước lượng. \\
+Mạng WSN, 5G Backhaul hoặc bản đồ lớn $N \ge 400$ có tọa độ & $A^*$ hoặc $A^*$ hai chiều & Giảm $59\%$--$67\%$ số đỉnh mở, giữ thời gian $153{,}6\ \mu\text{s}$ trên $13.174$ nút. \\
+Tuyến quang có độ lợi âm hoặc cần kiểm tra vòng lặp & Bellman--Ford & Chạy được cạnh âm và phát hiện chu trình âm mà Dijkstra không giải được. \\
+Chỉ đếm số chặng không xét độ trễ hay băng thông & BFS & Chạy nhanh với $O(V+E)$, nhưng độ trễ có thể cao hơn Dijkstra tới $2{,}88$ lần. \\
+Mạng dung lượng nhỏ cần tìm luồng và lát cắt cổ chai & Ford--Fulkerson & Cài đặt ngắn gọn, chạy nhanh nhất trên mạng nhỏ ở mức $1{,}20\ \mu\text{s}$ với $12$ router. \\
+Mạng lõi MPLS-TE/WDM lớn $N \ge 60$ hoặc băng thông lớn & Dinic hoặc Edmonds--Karp & Nhanh hơn Ford--Fulkerson tới $38{,}1$ lần tại $N = 400$, không phụ thuộc $|f^*|$. \\
 \bottomrule
 \end{tabularx}
 \end{table}

@@ -1,20 +1,20 @@
 \section{Cài đặt Chương trình}\label{sec:ch4}
 
 \subsection{Môi trường lập trình}
-Toàn bộ phần lõi thuật toán và chương trình thực nghiệm được cài đặt bằng ngôn ngữ Rust phiên bản \texttt{rustc 1.99.1} trên hệ điều hành Linux, biên dịch ở chế độ tối ưu phát hành và chỉ sử dụng thư viện chuẩn \texttt{std} của Rust, không phụ thuộc bất kỳ thư viện ngoài nào.
+Phần lõi thuật toán và chương trình đo hiệu năng được viết bằng ngôn ngữ Rust \texttt{rustc 1.99.1} trên Linux, biên dịch bằng cờ tối ưu \texttt{--release} và chỉ sử dụng thư viện chuẩn \texttt{std} để tự quản lý bộ nhớ cũng như giữ phép đo thời gian công bằng giữa các thuật toán.
 
 \subsection{Cài đặt thuật toán Dijkstra và Ford--Fulkerson}
-Trong \texttt{QuaternaryMinHeap} và hàm \texttt{sp\_dijkstra}, thuật toán sử dụng chiến lược đánh dấu đỉnh đã chốt kết hợp loại bỏ lười để tránh thao tác cập nhật khóa giữa mảng heap. Trước khi thực thi, hàm kiểm tra toàn bộ trọng số cạnh nhằm từ chối an toàn nếu đồ thị có cung âm.
+Trong hàm \texttt{sp\_dijkstra}, trước khi chạy vòng lặp chính, hàm kiểm tra toàn bộ danh sách cạnh và trả về lỗi nếu phát hiện trọng số âm. Thay vì phải cài thao tác giảm khóa phức tạp ngay trong mảng của \texttt{QuaternaryMinHeap}, mỗi khi tìm được khoảng cách tốt hơn tới đỉnh kề thì hàm đẩy thêm một bản ghi mới vào heap. Khi rút một đỉnh \texttt{u} ra khỏi đỉnh heap, nếu thấy \texttt{closed[u]} đã chốt hoặc khoảng cách vừa rút lớn hơn \texttt{dist[u]} hiện tại thì bản ghi cũ đó được bỏ qua.
 
-Trong cài đặt Ford--Fulkerson, \texttt{ResidualNetwork} lưu chỉ mục cạnh ngược \texttt{rev} ngay trong mỗi phần tử cung để cập nhật đồng thời cả hai chiều chỉ trong một bước truy cập $O(1)$. Hàm \texttt{mf\_ford\_fulkerson} sử dụng tìm kiếm theo chiều sâu DFS để đẩy luồng qua nút thắt nhỏ nhất dọc đường tăng, sau đó hàm \texttt{finalize} chạy BFS trên mạng thặng dư còn dung lượng dương để trích xuất lát cắt cực tiểu và kiểm tra tự động đẳng thức $|f| = c(S^*, T^*)$ cùng cân bằng luồng tại mọi đỉnh trung gian.
+Với Ford--Fulkerson, \texttt{ResidualNetwork::build} tạo sẵn cặp cung thuận và cung ngược gắn chéo qua trường \texttt{rev} nên việc cập nhật luồng đảo chiều ở mỗi bước chỉ cần truy cập trực tiếp theo chỉ số. Trong hàm \texttt{mf\_ford\_fulkerson}, hàm đệ quy \texttt{dfs\_augment} dùng mảng \texttt{visited} cùng biến đếm lượt \texttt{epoch} tăng dần qua mỗi vòng lặp để tránh phải xóa sạch mảng về \texttt{0} sau từng đường tăng luồng. Khi đẩy được lượng luồng \texttt{tr > 0} tới đích, quá trình quay lui trừ \texttt{cap} ở cung thuận và cộng \texttt{tr} vào cung ngược. Sau cùng, hàm \texttt{finalize} chạy BFS từ nguồn theo các cung còn dư dương để lấy tập $S^*$, tìm các cạnh cắt và tự kiểm tra lại xem tổng luồng vào và ra tại mọi đỉnh trung gian có cân bằng về $0$ cũng như tổng luồng có khớp dung lượng lát cắt hay không.
 
 \subsection{Mô tả chi tiết các hàm chính}
-Bảng~\ref{tab:main-funcs} tổng hợp chức năng và độ phức tạp của các cấu trúc cùng hàm lõi thuộc hai thuật toán trọng tâm.
+Bảng~\ref{tab:main-funcs} liệt kê chức năng và độ phức tạp của các cấu trúc cùng hàm chính thuộc hai thuật toán trong báo cáo.
 
 \begin{table}[htbp]
 \centering\footnotesize
 \setlength{\tabcolsep}{4pt}
-\caption{Đặc tả các cấu trúc và hàm lõi của thuật toán Dijkstra và Ford--Fulkerson.}
+\caption{Các cấu trúc và hàm chính cài đặt thuật toán Dijkstra và Ford--Fulkerson.}
 \label{tab:main-funcs}
 \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{4.45cm} >{\raggedright\arraybackslash}p{2.65cm} >{\raggedright\arraybackslash}X}
 \toprule
@@ -22,15 +22,15 @@ Bảng~\ref{tab:main-funcs} tổng hợp chức năng và độ phức tạp c�
 \midrule
 \texttt{QuaternaryMinHeap::push}, \texttt{pop} & \texttt{heap.rs} & Đẩy và rút cặp khóa -- đỉnh nhỏ nhất trên heap 4 nhánh; độ phức tạp $O(\log_4 n)$. \\
 \texttt{network\_flow::sp\_dijkstra} & \texttt{network\_flow.rs} & Tìm đường đi ngắn nhất trên \texttt{NetworkGraph}, trả lỗi nếu gặp trọng số âm; độ phức tạp $O((V+E)\log V)$. \\
-\texttt{ResidualNetwork::build} & \texttt{network\_flow.rs} & Khởi tạo mạng thặng dư liên kết cặp cung xuôi -- ngược cho cạnh có hướng và vô hướng; thời gian $O(V + E)$. \\
-\texttt{mf\_ford\_fulkerson}, \texttt{dfs\_augment} & \texttt{network\_flow.rs} & Tìm đường tăng luồng bằng DFS và cập nhật dung lượng thặng dư xuôi -- ngược; độ phức tạp $O(E \cdot |f^*|)$. \\
-\texttt{ResidualNetwork::finalize} & \texttt{network\_flow.rs} & Tổng hợp luồng từng cạnh, trích xuất lát cắt cực tiểu và kiểm chứng bảo toàn luồng cùng $|f| = c(S^*, T^*)$. \\
+\texttt{ResidualNetwork::build} & \texttt{network\_flow.rs} & Khởi tạo mạng thặng dư nối sẵn cung thuận và cung ngược cho cạnh có hướng lẫn vô hướng; thời gian $O(V + E)$. \\
+\texttt{mf\_ford\_fulkerson}, \texttt{dfs\_augment} & \texttt{network\_flow.rs} & Tìm đường tăng luồng bằng DFS và cập nhật dung lượng thặng dư hai chiều; độ phức tạp $O(E \cdot |f^*|)$. \\
+\texttt{ResidualNetwork::finalize} & \texttt{network\_flow.rs} & Tính luồng trên từng cạnh, lấy lát cắt cực tiểu rồi kiểm tra điều kiện bảo toàn luồng và $|f| = c(S^*, T^*)$. \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
 \subsection{Mã nguồn}\label{sec:source-code}
-Phần này trích dẫn mã nguồn lõi bằng Rust của riêng hai thuật toán trọng tâm: cấu trúc \texttt{QuaternaryMinHeap} và hàm \texttt{sp\_dijkstra} trong Listing~\ref{lst:heap}--\ref{lst:dijkstra-net}, cùng \texttt{ResidualNetwork} và \texttt{mf\_ford\_fulkerson} trong Listing~\ref{lst:residual}--\ref{lst:ford-fulkerson}.
+Dưới đây là mã nguồn Rust của hai thuật toán chính: \texttt{QuaternaryMinHeap} và \texttt{sp\_dijkstra} trong Listing~\ref{lst:heap}--\ref{lst:dijkstra-net}, cùng \texttt{ResidualNetwork} và \texttt{mf\_ford\_fulkerson} trong Listing~\ref{lst:residual}--\ref{lst:ford-fulkerson}.
 
 \begin{lstlisting}[style=RustStyle,caption={Cấu trúc hàng đợi ưu tiên 4 nhánh \texttt{QuaternaryMinHeap} tại \texttt{heap.rs}.},label={lst:heap}]
 #[derive(Debug, Clone)]
