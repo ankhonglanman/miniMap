@@ -1,6 +1,6 @@
 # miniMap — Rust Routing & Maximum-Flow Engine + KTRQD Project
 
-Dự án cài đặt lõi thuật toán **Tìm đường đi ngắn nhất** (**Dijkstra**, cùng đối chứng A\*, A\* hai chiều, Bellman-Ford, BFS) và **Luồng cực đại – Lát cắt cực tiểu** (**Ford-Fulkerson**, cùng đối chứng Edmonds-Karp, Dinic) hoàn toàn bằng **Rust** (không phụ thuộc crate ngoài), kèm bộ thực nghiệm đánh giá hiệu năng trong kỹ thuật **Điện tử – Viễn thông** và mạng đường phố thực tế khu vực **Làng Đại học ĐHQG-HCM**.
+Dự án cài đặt lõi thuật toán **Tìm đường đi ngắn nhất** (**Dijkstra**, cùng đối chứng A\*, Bi-A\*, Bellman-Ford, BFS) và **Max-Flow – Min-Cut** (**Ford-Fulkerson**, cùng đối chứng Edmonds-Karp, Dinic) hoàn toàn bằng **Rust** (không phụ thuộc crate ngoài), kèm bộ thực nghiệm đánh giá hiệu năng trong kỹ thuật **Điện tử – Viễn thông** và mạng đường phố thực tế khu vực **Làng Đại học ĐHQG-HCM**.
 
 ## Cấu trúc thư mục chính
 

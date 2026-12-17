@@ -1,15 +1,15 @@
 \section{Kết luận và Hướng phát triển}\label{sec:ch6}
 
 \subsection{Kết luận}
-Qua quá trình tìm hiểu lý thuyết và lập trình chạy thử, bài tập lớn đã hoàn thành phần cài đặt hai thuật toán nền tảng là Dijkstra dùng hàng đợi ưu tiên 4 nhánh và Ford--Fulkerson kèm bước tìm lát cắt cực tiểu bằng Rust chuẩn, không dùng thư viện đồ thị bên ngoài. Kết quả kiểm tra chéo trên $120$ đồ thị ngẫu nhiên và toàn bộ $2.862$ cặp điểm tại khu vực Làng Đại học ĐHQG-HCM đều khớp nhau hoàn toàn và thỏa mãn điều kiện bảo toàn luồng.
+Qua quá trình tìm hiểu lý thuyết và lập trình chạy thử, bài tập lớn đã hoàn thành phần cài đặt hai thuật toán nền tảng là Dijkstra dùng 4-ary Min-Heap và Ford--Fulkerson kèm bước tìm Min-Cut bằng Rust chuẩn, không dùng thư viện đồ thị bên ngoài. Kết quả kiểm tra chéo trên $120$ đồ thị ngẫu nhiên và toàn bộ $2.862$ cặp điểm tại khu vực Làng Đại học ĐHQG-HCM đều khớp nhau hoàn toàn và thỏa mãn điều kiện bảo toàn luồng.
 
-Số liệu đo cho thấy mỗi thuật toán chỉ phù hợp với một nhóm bài toán nhất định. Khi đồ thị còn nhỏ và vừa với dưới $150$ đỉnh, Dijkstra chỉ mất khoảng $0{,}32$ đến $1{,}74\ \mu\text{s}$ còn Ford--Fulkerson mất $1{,}20\ \mu\text{s}$ trên mạng $12$ router, nhanh hơn các thuật toán có thêm bước tính heuristic hoặc dựng đồ thị tầng. Ngược lại, khi sang mạng lõi $400$ router hoặc bản đồ đường phố $13.174$ nút giao thông thì các thuật toán đơn giản chậm đi rõ rệt, lúc này cần chuyển sang Dinic cho luồng cực đại hoặc $A^*$ hai chiều cho tìm đường.
+Số liệu đo cho thấy mỗi thuật toán chỉ phù hợp với một nhóm bài toán nhất định. Khi đồ thị còn nhỏ và vừa với dưới $150$ đỉnh, Dijkstra chỉ mất khoảng $0{,}32$ đến $1{,}74\ \mu\text{s}$ còn Ford--Fulkerson mất $1{,}20\ \mu\text{s}$ trên mạng $12$ router, nhanh hơn các thuật toán có thêm bước tính heuristic hoặc dựng Level Graph. Ngược lại, khi sang mạng lõi $400$ router hoặc bản đồ đường phố $13.174$ nút giao thông thì các thuật toán đơn giản chậm đi rõ rệt, lúc này cần chuyển sang Dinic cho Max-Flow hoặc Bi-$A^*$ cho tìm đường.
 
 \subsection{Hạn chế của bài làm}
 Bên cạnh kết quả chạy thử đạt yêu cầu, bài làm hiện tại vẫn còn một số điểm hạn chế:
 \begin{itemize}
-    \item Dữ liệu đường phố Làng Đại học lấy từ OpenStreetMap mới tính theo chiều dài đoạn đường và vận tốc trung bình cố định, chưa xét kẹt xe theo khung giờ, thời gian dừng đèn đỏ hay biển cấm rẽ thay đổi theo thực tế.
-    \item Thuật toán Ford--Fulkerson bản gốc dùng DFS phụ thuộc nhiều vào thứ tự duyệt cạnh và độ lớn dung lượng; khi thử trên mạng $400$ nút, thuật toán mất hơn $1.100$ bước tăng luồng và chậm hơn Dinic tới $38{,}1$ lần.
+    \item Dữ liệu đường phố Làng Đại học lấy từ OSM mới tính theo chiều dài đoạn đường và vận tốc trung bình cố định, chưa xét kẹt xe theo khung giờ, thời gian dừng đèn đỏ hay biển cấm rẽ thay đổi theo thực tế.
+    \item Thuật toán Ford--Fulkerson bản gốc dùng DFS phụ thuộc nhiều vào thứ tự duyệt cạnh và độ lớn dung lượng; khi thử trên mạng $400$ nút, thuật toán mất hơn $1.100$ Augmenting Path và chậm hơn Dinic tới $38{,}1$ lần.
     \item Các kịch bản mạng viễn thông trong bài mới dừng ở mô hình đồ thị tĩnh chạy trên máy tính cá nhân, chưa kết nối với bản tin định tuyến hay chạy đo trực tiếp trên phần cứng thiết bị mạng thật.
     \item Phần ứng dụng giao diện mới chỉ nạp gọn cho đồ thị thử nghiệm vừa phải và bản đồ khu vực Làng Đại học, chưa có cơ chế chia ô nạp dần khi mở bản đồ rộng cỡ toàn thành phố.
 \end{itemize}
@@ -17,7 +17,7 @@ Bên cạnh kết quả chạy thử đạt yêu cầu, bài làm hiện tại v
 \subsection{Hướng phát triển}
 Nếu tiếp tục phát triển thêm từ phần chương trình hiện có, bài làm có thể bổ sung một số nội dung sau:
 \begin{itemize}
-    \item Kết hợp đồng thời bài toán luồng cực đại với chi phí hoặc độ trễ trên từng tuyến cáp để vừa đẩy được nhiều lưu lượng vừa giữ độ trễ thấp trong mạng MPLS-TE.
+    \item Kết hợp đồng thời bài toán Max-Flow với chi phí hoặc độ trễ trên từng tuyến cáp để vừa đẩy được nhiều lưu lượng vừa giữ độ trễ thấp trong mạng MPLS-TE.
     \item Bổ sung trọng số thay đổi theo khung giờ cho đồ thị đường phố và rút gọn bớt các nút giao trung gian không có ngã rẽ để tìm đường nhanh hơn trên bản đồ lớn.
     \item Mở rộng thuật toán tìm đường có thêm ràng buộc ngưỡng độ trễ đầu cuối và tỷ lệ mất gói tối đa cho các luồng dữ liệu nhạy thời gian.
 \end{itemize}
